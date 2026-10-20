@@ -1,0 +1,6 @@
+{
+  "name": "FAUCIX Bathware",
+  "description": "Premium flushing and sanitary solutions. Designed for Performance. Crafted for Elegance. B2B bathware, sanitary products, and bathroom fittings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

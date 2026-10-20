@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #102A43;
+  --color-brand-aqua: #00CFC1;
+  --color-brand-cyan: #DDF8F6;
+  --color-brand-bg: #FFFFFF;
+  --color-brand-light: #F4F7F8;
+  --color-brand-text: #263238;
+  --color-brand-muted: #667085;
+  --color-brand-border: #E5EAEE;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+  --navy: #102A43;
+  --aqua: #00CFC1;
+  --cyan: #DDF8F6;
+  --bg-light: #F4F7F8;
+  --text-main: #263238;
+  --text-muted: #667085;
+  --border-color: #E5EAEE;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #263238;
+  background-color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for clean corporate aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F7F8;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Tabular figures for codes, MRPs, and packaging data */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
