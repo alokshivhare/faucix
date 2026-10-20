@@ -172,7 +172,7 @@ export function SiteFooter() {
                 <div>
                   <span className="text-[10px] text-[#DDF8F6]/60 block">Sales Desk:</span>
                   <a
-                    href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                    href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                     className="font-semibold text-white hover:text-[#00CFC1] transition-colors"
                   >
                     {BRAND_CONFIG.salesPhone}
@@ -185,7 +185,7 @@ export function SiteFooter() {
                 <div>
                   <span className="text-[10px] text-[#DDF8F6]/60 block">Legal & Support:</span>
                   <a
-                    href={`tel:${BRAND_CONFIG.supportPhoneClean}`}
+                    href={`tel:${BRAND_CONFIG.supportPhoneTel}`}
                     className="font-semibold text-white hover:text-[#00CFC1] transition-colors"
                   >
                     {BRAND_CONFIG.supportPhone}
@@ -231,6 +231,13 @@ export function SiteFooter() {
             </Link>
             <Link href="/terms" className="hover:text-white transition-colors">
               Terms and Conditions
+            </Link>
+            <Link
+              href="/admin"
+              className="text-[#00CFC1] hover:underline font-semibold flex items-center gap-1"
+            >
+              <ShieldCheck className="w-3.5 h-3.5" />
+              Admin Portal
             </Link>
           </div>
         </div>

@@ -1,9 +1,12 @@
 import React from 'react';
 import { Link } from '../context/RouterContext';
-import { COLLECTIONS, PRODUCTS } from '../data/bathwareData';
+import { useData } from '../context/DataContext';
+import { COLLECTIONS } from '../data/bathwareData';
 import { ArrowRight, Check, Sparkles } from 'lucide-react';
 
 export function CollectionsPage() {
+  const { products } = useData();
+
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
       {/* Header */}
@@ -27,7 +30,7 @@ export function CollectionsPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="space-y-12">
           {COLLECTIONS.map((col, idx) => {
-            const count = PRODUCTS.filter((p) => p.collectionSlug === col.slug).length;
+            const count = products.filter((p) => p.collectionSlug === col.slug).length;
             const isReversed = idx % 2 === 1;
 
             return (

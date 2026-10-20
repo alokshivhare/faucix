@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BRAND_CONFIG, PRODUCTS } from '../data/bathwareData';
+import { BRAND_CONFIG } from '../data/bathwareData';
 import {
   FileText,
   Download,
@@ -127,7 +127,7 @@ export function CataloguePage() {
                 Need high-resolution printed brochures for your showroom?
               </span>
               <a
-                href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                 className="text-xs font-semibold text-[#102A43] hover:text-[#00CFC1] flex items-center gap-1"
               >
                 <span>Call Sales Desk</span>
@@ -218,7 +218,7 @@ export function CataloguePage() {
                 </div>
                 <div className="flex items-center justify-between">
                   <span>Sales hotline:</span>
-                  <a href={`tel:${BRAND_CONFIG.salesPhoneClean}`} className="font-semibold text-[#102A43] hover:underline">
+                  <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="font-semibold text-[#102A43] hover:underline">
                     {BRAND_CONFIG.salesPhone}
                   </a>
                 </div>

@@ -225,7 +225,7 @@ export function ContactPage() {
                   <div>
                     <span className="text-[10px] text-[#DDF8F6]/60 block">For Sales & Dealership:</span>
                     <a
-                      href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                      href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                       className="text-base font-bold text-white hover:text-[#00CFC1] transition-colors"
                     >
                       {BRAND_CONFIG.salesPhone}
@@ -247,7 +247,7 @@ export function ContactPage() {
                   <div>
                     <span className="text-[10px] text-[#DDF8F6]/60 block">Legal and Support:</span>
                     <a
-                      href={`tel:${BRAND_CONFIG.supportPhoneClean}`}
+                      href={`tel:${BRAND_CONFIG.supportPhoneTel}`}
                       className="text-base font-bold text-white hover:text-[#00CFC1] transition-colors"
                     >
                       {BRAND_CONFIG.supportPhone}

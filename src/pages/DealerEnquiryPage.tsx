@@ -27,9 +27,11 @@ import {
   AlertCircle,
   HelpCircle,
 } from 'lucide-react';
+import { useData } from '../context/DataContext';
 
 export function DealerEnquiryPage() {
   const { queryParam } = useRouter();
+  const { addEnquiry } = useData();
 
   // Check for prefilled product or category from query params
   const productParam = queryParam('product') || '';
@@ -186,6 +188,26 @@ export function DealerEnquiryPage() {
     setDirectWhatsAppUrl(waUrl);
     setDirectEmailUrl(mailUrl);
 
+    // Save lead to local CRM database for Admin visibility
+    try {
+      addEnquiry({
+        fullName: cleanedData.fullName,
+        businessName: cleanedData.businessName,
+        phone: cleanedData.phone,
+        city: cleanedData.city,
+        state: cleanedData.state,
+        businessType: cleanedData.businessType,
+        selectedCategories: cleanedData.categories,
+        productName: cleanedData.productName,
+        productCode: cleanedData.productCode,
+        message: cleanedData.message,
+        source: 'dealer_enquiry_page',
+        estimatedValue: cleanedData.businessType === 'Distributor' ? 150000 : cleanedData.businessType === 'Wholesaler' ? 75000 : 35000,
+      });
+    } catch (e) {
+      console.error('Failed to log enquiry in local CRM', e);
+    }
+
     // Open WhatsApp in a new tab
     try {
       window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -226,7 +248,7 @@ export function DealerEnquiryPage() {
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#00CFC1]" />
                 <span>Sales Desk:</span>
-                <a href={`tel:${BRAND_CONFIG.salesPhoneClean}`} className="text-white font-bold hover:underline">
+                <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="text-white font-bold hover:underline">
                   {BRAND_CONFIG.salesPhone}
                 </a>
               </div>
@@ -660,7 +682,7 @@ export function DealerEnquiryPage() {
                 <div>
                   <span className="text-[10px] text-[#DDF8F6]/60 block mb-0.5">Sales WhatsApp & Phone:</span>
                   <a
-                    href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                    href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                     className="text-lg font-bold text-white hover:text-[#00CFC1] transition-colors flex items-center gap-2"
                   >
                     <Phone className="w-4 h-4 text-[#00CFC1]" />
@@ -680,7 +702,7 @@ export function DealerEnquiryPage() {
                 <div className="pt-3 border-t border-white/10">
                   <span className="text-[10px] text-[#DDF8F6]/60 block mb-0.5">Legal & Trade Support:</span>
                   <a
-                    href={`tel:${BRAND_CONFIG.supportPhoneClean}`}
+                    href={`tel:${BRAND_CONFIG.supportPhoneTel}`}
                     className="text-sm font-bold text-white hover:text-[#00CFC1] transition-colors flex items-center gap-2"
                   >
                     <Phone className="w-4 h-4 text-[#00CFC1]" />

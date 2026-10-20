@@ -1,5 +1,6 @@
 import React from 'react';
 import { RouterProvider, useRouter } from './context/RouterContext';
+import { DataProvider } from './context/DataContext';
 import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { FloatingWhatsAppButton } from './components/FloatingWhatsAppButton';
@@ -15,17 +16,23 @@ import { CataloguePage } from './pages/CataloguePage';
 import { DealerEnquiryPage } from './pages/DealerEnquiryPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPolicyPage, TermsPage } from './pages/LegalPages';
+import { AdminPage } from './pages/AdminPage';
 
 function AppContent() {
   const { currentPath } = useRouter();
 
-  // Route routing logic
-  const renderPage = () => {
-    // Normalise path (remove trailing slash except for root)
-    const normalized = currentPath.length > 1 && currentPath.endsWith('/')
-      ? currentPath.slice(0, -1)
-      : currentPath;
+  // Normalise path (remove trailing slash except for root)
+  const normalized = currentPath.length > 1 && currentPath.endsWith('/')
+    ? currentPath.slice(0, -1)
+    : currentPath;
 
+  // Dedicated full-screen admin portal route
+  if (normalized === '/admin' || normalized.startsWith('/admin')) {
+    return <AdminPage />;
+  }
+
+  // Public Website Pages
+  const renderPage = () => {
     if (normalized === '/') {
       return <HomePage />;
     }
@@ -80,8 +87,10 @@ function AppContent() {
 
 export default function App() {
   return (
-    <RouterProvider>
-      <AppContent />
-    </RouterProvider>
+    <DataProvider>
+      <RouterProvider>
+        <AppContent />
+      </RouterProvider>
+    </DataProvider>
   );
 }

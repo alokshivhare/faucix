@@ -49,7 +49,7 @@ export function DealerEnquiryCTA() {
               </Link>
 
               <a
-                href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                 className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-[#102A43] bg-white hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-all shadow-xs"
               >
                 <Phone className="w-4 h-4 text-[#00CFC1]" />

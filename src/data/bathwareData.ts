@@ -51,8 +51,11 @@ export const BRAND_CONFIG = {
   email: "info@faucix.com",
   salesPhone: "+91 9630899231",
   salesPhoneClean: "919630899231",
+  salesPhoneTel: "+919630899231",
   supportPhone: "+91 7566990637",
   supportPhoneClean: "917566990637",
+  supportPhoneTel: "+917566990637",
+  whatsappGreeting: "Hello FAUCIX Team, I am contacting you regarding bathware dealership and wholesale pricing.",
   privacyPolicyUrl: "/privacy-policy",
   officeAddress: {
     line1: "B-896, Behind Hotel Subh Mangal Grand",

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useRouter, Link } from '../context/RouterContext';
+import { useData } from '../context/DataContext';
 import { BRAND_CONFIG } from '../data/bathwareData';
 import { validateIndianPhone } from '../utils/enquiryUtils';
 import {
@@ -15,6 +16,7 @@ import {
 
 export function QuickEnquiryModal() {
   const { enquiryModalOpen, closeEnquiryModal, selectedEnquiryProduct } = useRouter();
+  const { addEnquiry } = useData();
 
   const [name, setName] = useState('');
   const [businessName, setBusinessName] = useState('');
@@ -133,6 +135,24 @@ export function QuickEnquiryModal() {
     setPreparedText(text);
     setWaUrl(generatedWaUrl);
     setMailUrl(generatedMailUrl);
+
+    // Save lead to local CRM for Admin visibility
+    try {
+      addEnquiry({
+        fullName: name.trim(),
+        businessName: businessName.trim() || 'Direct Enquiry',
+        phone: phoneCheck.cleaned,
+        city: city.trim(),
+        state: 'India',
+        businessType: enquiryType,
+        productName: selectedEnquiryProduct || undefined,
+        message: message.trim() || undefined,
+        source: 'quick_enquiry_modal',
+        estimatedValue: selectedEnquiryProduct ? 45000 : 60000,
+      });
+    } catch (e) {
+      console.error('Failed to log quick enquiry in CRM', e);
+    }
 
     try {
       if (channel === 'whatsapp') {

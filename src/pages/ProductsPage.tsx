@@ -1,6 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Link, useRouter } from '../context/RouterContext';
-import { PRODUCTS, PRODUCT_CATEGORIES, COLLECTIONS, BRAND_CONFIG, Product } from '../data/bathwareData';
+import { useData } from '../context/DataContext';
+import { PRODUCT_CATEGORIES, COLLECTIONS, BRAND_CONFIG, Product } from '../data/bathwareData';
 import { ProductImage } from '../components/ProductImage';
 import {
   Search,
@@ -16,6 +17,7 @@ import {
 
 export function ProductsPage() {
   const { queryParam, openEnquiryModal } = useRouter();
+  const { products } = useData();
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -48,7 +50,7 @@ export function ProductsPage() {
 
   // Filtered and sorted products
   const filteredProducts = useMemo(() => {
-    return PRODUCTS.filter((product) => {
+    return products.filter((product) => {
       const q = searchQuery.toLowerCase().trim();
       const matchesSearch =
         !q ||
@@ -204,11 +206,11 @@ export function ProductsPage() {
                     : 'bg-[#F4F7F8] text-[#667085] hover:text-[#102A43] hover:bg-[#E5EAEE]/60'
                 }`}
               >
-                All Products ({PRODUCTS.length})
+                All Products ({products.length})
               </button>
 
               {PRODUCT_CATEGORIES.map((cat) => {
-                const count = PRODUCTS.filter((p) => p.categorySlug === cat.slug).length;
+                const count = products.filter((p) => p.categorySlug === cat.slug).length;
                 const isSelected = selectedCategory === cat.slug;
 
                 return (
@@ -265,7 +267,7 @@ export function ProductsPage() {
               </button>
 
               {COLLECTIONS.map((col) => {
-                const count = PRODUCTS.filter((p) => p.collectionSlug === col.slug).length;
+                const count = products.filter((p) => p.collectionSlug === col.slug).length;
                 const isSelected = selectedCollection === col.slug;
 
                 return (
@@ -373,7 +375,7 @@ export function ProductsPage() {
           <span className="hidden sm:inline-block text-[11px]">
             Trade & wholesale carton assistance:{' '}
             <a
-              href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+              href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
               className="text-[#102A43] font-semibold hover:underline"
             >
               {BRAND_CONFIG.salesPhone}
@@ -518,7 +520,7 @@ export function ProductsPage() {
             </Link>
 
             <a
-              href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+              href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
               className="px-5 py-3 text-xs font-semibold text-[#102A43] bg-[#F4F7F8] hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
             >
               Call {BRAND_CONFIG.salesPhone}

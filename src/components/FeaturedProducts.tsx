@@ -1,15 +1,18 @@
 import React from 'react';
 import { Link } from '../context/RouterContext';
-import { PRODUCTS, BRAND_CONFIG } from '../data/bathwareData';
+import { useData } from '../context/DataContext';
+import { BRAND_CONFIG, Product } from '../data/bathwareData';
 import { ProductImage } from './ProductImage';
 import { ArrowRight, Check } from 'lucide-react';
 
 export function FeaturedProducts() {
+  const { products } = useData();
+
   // Diverse flagship selection: Royal, Royal Gold, Premium, Classic cisterns, Metro+ tap, Golden+ swan tap, Prime health faucet, 70° pipe
   const featuredCodes = ['401', '402', '403', '404', '101', '205', '3001-W', 'CP-24'];
   const featured = featuredCodes
-    .map((code) => PRODUCTS.find((p) => p.code === code))
-    .filter((p): p is (typeof PRODUCTS)[0] => Boolean(p));
+    .map((code) => products.find((p) => p.code === code))
+    .filter((p): p is Product => Boolean(p));
 
   return (
     <section className="py-16 lg:py-24 bg-[#F4F7F8] border-b border-[#E5EAEE]">

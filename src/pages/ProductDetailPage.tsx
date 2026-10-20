@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useRouter } from '../context/RouterContext';
-import { PRODUCTS, BRAND_CONFIG, PRODUCT_CATEGORIES, Product } from '../data/bathwareData';
+import { useData } from '../context/DataContext';
+import { BRAND_CONFIG, PRODUCT_CATEGORIES, Product } from '../data/bathwareData';
 import { ProductGallery } from '../components/ProductGallery';
 import { ProductImage } from '../components/ProductImage';
 import {
@@ -21,8 +22,9 @@ import {
 
 export function ProductDetailPage({ slug }: { slug: string }) {
   const { openEnquiryModal } = useRouter();
+  const { products } = useData();
 
-  const product = PRODUCTS.find((p) => p.slug === slug);
+  const product = products.find((p) => p.slug === slug);
   const [cartonCount, setCartonCount] = useState<number>(5);
 
   if (!product) {
@@ -47,7 +49,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
   }
 
   // Related products strictly from the same category
-  const related = PRODUCTS.filter(
+  const related = products.filter(
     (p) => p.categorySlug === product.categorySlug && p.id !== product.id
   ).slice(0, 4);
 

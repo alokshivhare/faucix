@@ -82,7 +82,7 @@ export function SiteHeader() {
           {/* Zone 3: 1 Primary CTA Button */}
           <div className="hidden sm:flex items-center gap-4 shrink-0">
             <a
-              href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+              href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
               className="hidden xl:inline-flex items-center gap-1.5 text-xs font-semibold text-[#667085] hover:text-[#102A43] transition-colors whitespace-nowrap"
             >
               <Phone className="w-3.5 h-3.5 text-[#00CFC1]" />
@@ -144,7 +144,7 @@ export function SiteHeader() {
             <div className="text-xs text-[#667085] flex items-center justify-between">
               <span>Trade & Dealer Hotline:</span>
               <a
-                href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                 className="font-semibold text-[#102A43] hover:text-[#00CFC1]"
               >
                 {BRAND_CONFIG.salesPhone}

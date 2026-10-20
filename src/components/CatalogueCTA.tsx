@@ -95,7 +95,7 @@ export function CatalogueCTA() {
             <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-[#DDF8F6]/60">
               <span>Direct Sales Desk:</span>
               <a
-                href={`tel:${BRAND_CONFIG.salesPhoneClean}`}
+                href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
                 className="text-[#00CFC1] font-semibold hover:underline"
               >
                 {BRAND_CONFIG.salesPhone}
