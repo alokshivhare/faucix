@@ -151,8 +151,10 @@ interface DataContextType {
 
   // Admin Auth
   isAdminAuthenticated: boolean;
+  adminPassword: string;
   adminLogin: (password: string) => boolean;
   adminLogout: () => void;
+  changeAdminPassword: (newPassword: string) => boolean;
 }
 
 const DataContext = createContext<DataContextType | undefined>(undefined);
@@ -162,6 +164,7 @@ const STORAGE_KEYS = {
   BRAND_CONFIG: 'faucix_brand_config_v2',
   ENQUIRIES: 'faucix_enquiries_v2',
   AUTH: 'faucix_admin_auth_v1',
+  PASSWORD: 'faucix_admin_password_v2',
 };
 
 export function DataProvider({ children }: { children: React.ReactNode }) {
@@ -375,11 +378,37 @@ export function DataProvider({ children }: { children: React.ReactNode }) {
     document.body.removeChild(link);
   };
 
+  // 5. Admin Password state
+  const [adminPassword, setAdminPassword] = useState<string>(() => {
+    if (typeof window !== 'undefined') {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS.PASSWORD);
+        if (saved && saved.trim()) return saved.trim();
+      } catch (e) {
+        console.error('Failed to load admin password from localStorage', e);
+      }
+    }
+    return 'alok3693';
+  });
+
+  const changeAdminPassword = (newPassword: string): boolean => {
+    if (!newPassword || newPassword.trim().length < 4) {
+      return false;
+    }
+    const clean = newPassword.trim();
+    setAdminPassword(clean);
+    try {
+      localStorage.setItem(STORAGE_KEYS.PASSWORD, clean);
+    } catch (e) {
+      console.error(e);
+    }
+    return true;
+  };
+
   // Admin Auth
   const adminLogin = (password: string): boolean => {
-    // Standard secure admin access: accepts 'admin' or 'faucix2026' or 'faucix@admin'
-    const validPasswords = ['admin', 'faucix2026', 'faucix@admin', 'faucix123'];
-    if (validPasswords.includes(password.trim())) {
+    const input = password.trim();
+    if (input === adminPassword) {
       setIsAdminAuthenticated(true);
       try {
         localStorage.setItem(STORAGE_KEYS.AUTH, 'true');
@@ -418,8 +447,10 @@ export function DataProvider({ children }: { children: React.ReactNode }) {
         clearAllEnquiries,
         exportEnquiriesCSV,
         isAdminAuthenticated,
+        adminPassword,
         adminLogin,
         adminLogout,
+        changeAdminPassword,
       }}
     >
       {children}

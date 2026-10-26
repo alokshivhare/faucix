@@ -19,6 +19,8 @@ import {
   Building2,
   Package,
 } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function ProductDetailPage({ slug }: { slug: string }) {
   const { openEnquiryModal } = useRouter();
@@ -30,10 +32,16 @@ export function ProductDetailPage({ slug }: { slug: string }) {
   if (!product) {
     return (
       <div className="max-w-7xl mx-auto px-4 py-24 text-center">
+        <SEOHead
+          title="Product Not Found | FAUCIX Bathware"
+          description="The requested bathware product could not be located in our product directory."
+          canonicalPath={`/products/${slug}`}
+          isPublic={false}
+        />
         <div className="w-16 h-16 rounded-2xl bg-[#F4F7F8] border border-[#E5EAEE] flex items-center justify-center mx-auto mb-4">
           <Package className="w-8 h-8 text-[#667085]" />
         </div>
-        <h2 className="text-2xl font-bold text-[#102A43] mb-2">Product Not Found</h2>
+        <h1 className="text-2xl font-bold text-[#102A43] mb-2">Product Not Found</h1>
         <p className="text-sm text-[#667085] mb-6 max-w-md mx-auto">
           The requested bathware product could not be located in the current product directory.
         </p>
@@ -88,8 +96,66 @@ export function ProductDetailPage({ slug }: { slug: string }) {
     window.open(`https://wa.me/${BRAND_CONFIG.salesPhoneClean}?text=${text}`, '_blank');
   };
 
+  const productSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.name,
+    image: product.image ? (product.image.startsWith('http') ? product.image : `${SITE_URL}${product.image}`) : undefined,
+    description: product.description,
+    sku: product.code,
+    mpn: product.code,
+    brand: {
+      '@type': 'Brand',
+      name: 'FAUCIX',
+    },
+    category: product.category,
+    ...(product.specifications?.Material ? { material: product.specifications.Material } : {}),
+    ...(product.modelFamily ? { model: product.modelFamily } : {}),
+  };
+
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Products',
+        item: `${SITE_URL}/products`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: product.category,
+        item: `${SITE_URL}/products?category=${product.categorySlug}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 4,
+        name: product.name,
+        item: `${SITE_URL}/products/${product.slug}`,
+      },
+    ],
+  };
+
+  const pageDescription = `${product.name} (Code: ${product.code}) by FAUCIX Bathware. ${product.description ? product.description.slice(0, 140) : 'Engineered sanitary solution'}. B2B dealer supply across India.`;
+
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen py-8 lg:py-12">
+      <SEOHead
+        title={`${product.name} (Code: ${product.code}) | FAUCIX Bathware`}
+        description={pageDescription}
+        canonicalPath={`/products/${product.slug}`}
+        ogImage={product.image}
+        ogType="product"
+        structuredData={[productSchema, breadcrumbsSchema]}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Category-Specific Breadcrumb Navigation */}
         <nav className="flex items-center gap-2 text-xs text-[#667085] mb-6 overflow-x-auto whitespace-nowrap">

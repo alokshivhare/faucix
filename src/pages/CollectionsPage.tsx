@@ -3,12 +3,39 @@ import { Link } from '../context/RouterContext';
 import { useData } from '../context/DataContext';
 import { COLLECTIONS } from '../data/bathwareData';
 import { ArrowRight, Check, Sparkles } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function CollectionsPage() {
   const { products } = useData();
 
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Collections',
+        item: `${SITE_URL}/collections`,
+      },
+    ],
+  };
+
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
+      <SEOHead
+        title="Bathware Collections (Royal, Metro+, Golden+, PTMT) | FAUCIX"
+        description="Explore FAUCIX Bathware design collections: Royal Cistern Series, Metro+ & Golden+ Faucets, and PTMT engineering polymer lines for B2B dealers and developers."
+        canonicalPath="/collections"
+        structuredData={breadcrumbsSchema}
+      />
       {/* Header */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

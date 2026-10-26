@@ -13,8 +13,28 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { Link } from '../context/RouterContext';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function CataloguePage() {
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Product Catalogue',
+        item: `${SITE_URL}/catalogue`,
+      },
+    ],
+  };
   const [requestSent, setRequestSent] = useState(false);
   const [mobileNum, setMobileNum] = useState('');
   const [name, setName] = useState('');
@@ -45,6 +65,12 @@ export function CataloguePage() {
 
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
+      <SEOHead
+        title="Official Bathware Product Catalogue 2026 (PDF) | FAUCIX"
+        description="Download or view the official 2026 FAUCIX Bathware product catalogue. Specifications, carton quantities, and technical details for flushing cisterns and taps."
+        canonicalPath="/catalogue"
+        structuredData={breadcrumbsSchema}
+      />
       {/* Top Banner */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

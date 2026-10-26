@@ -2,8 +2,29 @@ import React from 'react';
 import { Link } from '../context/RouterContext';
 import { BRAND_CONFIG, BRAND_VALUES } from '../data/bathwareData';
 import { ShieldCheck, Target, HeartHandshake, CheckCircle2, ArrowRight, Building, Award, Check } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function AboutPage() {
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'About Us',
+        item: `${SITE_URL}/about`,
+      },
+    ],
+  };
+
   const values = [
     {
       title: 'Ethical Standards',
@@ -33,6 +54,12 @@ export function AboutPage() {
 
   return (
     <div className="w-full">
+      <SEOHead
+        title="About FAUCIX Bathware | Indian B2B Bathware Brand & Values"
+        description="Learn about FAUCIX Bathware — an Indian B2B sanitary brand delivering commercial flushing cisterns, faucets, and plumbing fittings through disciplined OEM sourcing."
+        canonicalPath="/about"
+        structuredData={breadcrumbsSchema}
+      />
       {/* Page Header */}
       <section className="bg-[#102A43] text-white py-16 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

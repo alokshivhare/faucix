@@ -20,12 +20,20 @@ export function RouterProvider({ children }: { children: React.ReactNode }) {
     return '/';
   });
 
+  const [currentSearch, setCurrentSearch] = useState<string>(() => {
+    if (typeof window !== 'undefined') {
+      return window.location.search || '';
+    }
+    return '';
+  });
+
   const [enquiryModalOpen, setEnquiryModalOpen] = useState(false);
   const [selectedEnquiryProduct, setSelectedEnquiryProduct] = useState<string | null>(null);
 
   useEffect(() => {
     const handlePopState = () => {
       setCurrentPath(window.location.pathname || '/');
+      setCurrentSearch(window.location.search || '');
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
@@ -33,9 +41,11 @@ export function RouterProvider({ children }: { children: React.ReactNode }) {
 
   const navigate = (path: string) => {
     if (typeof window !== 'undefined') {
-      if (window.location.pathname !== path) {
+      const currentFull = window.location.pathname + window.location.search;
+      if (currentFull !== path) {
         window.history.pushState({}, '', path);
         setCurrentPath(path.split('?')[0]);
+        setCurrentSearch(path.includes('?') ? '?' + path.split('?')[1] : '');
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }

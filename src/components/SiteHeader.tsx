@@ -26,6 +26,7 @@ export function SiteHeader() {
     { label: 'About Us', href: '/about' },
     { label: 'Products', href: '/products' },
     { label: 'Collections', href: '/collections' },
+    { label: 'Guides', href: '/guides' },
     { label: 'Why FAUCIX', href: '/why-faucix' },
     { label: 'Catalogue', href: '/catalogue' },
     { label: 'Contact', href: '/contact' },

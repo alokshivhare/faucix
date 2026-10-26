@@ -14,9 +14,30 @@ import {
   Droplets,
   PackageCheck,
 } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function WhyFaucixPage() {
   const icons = [ShieldCheck, Wrench, Layers, Users, TrendingUp, Headphones];
+
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Why FAUCIX',
+        item: `${SITE_URL}/why-faucix`,
+      },
+    ],
+  };
 
   const pillars = [
     {
@@ -43,6 +64,12 @@ export function WhyFaucixPage() {
 
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
+      <SEOHead
+        title="Why Choose FAUCIX Bathware | B2B Quality & Trade Support"
+        description="Discover the FAUCIX advantage: rigorous OEM quality standards, 70°C heat-resistant connection pipes, robust carton packaging, and dealer-first trade policies."
+        canonicalPath="/why-faucix"
+        structuredData={breadcrumbsSchema}
+      />
       {/* Header */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

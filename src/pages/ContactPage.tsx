@@ -15,6 +15,8 @@ import {
   HelpCircle,
   AlertCircle,
 } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL, BRAND_SEO } from '../utils/seoConfig';
 
 export function ContactPage() {
   const [formData, setFormData] = useState({
@@ -140,8 +142,46 @@ export function ContactPage() {
     },
   ];
 
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Contact',
+        item: `${SITE_URL}/contact`,
+      },
+    ],
+  };
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.a,
+      },
+    })),
+  };
+
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
+      <SEOHead
+        title="Contact FAUCIX Bathware | Sales Desk & Gwalior Office"
+        description="Contact FAUCIX Bathware sales desk and head office in Gwalior. Phone: +91 96308 99231, Email: info@faucix.com. Dealer enquiries and product support."
+        canonicalPath="/contact"
+        structuredData={[breadcrumbsSchema, faqSchema]}
+      />
       {/* Header */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

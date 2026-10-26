@@ -14,6 +14,8 @@ import {
   ShieldCheck,
   Package,
 } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function ProductsPage() {
   const { queryParam, openEnquiryModal } = useRouter();
@@ -85,8 +87,87 @@ export function ProductsPage() {
 
   const hasActiveFilters = searchQuery !== '' || selectedCategory !== 'all' || selectedCollection !== 'all' || sortBy !== 'default';
 
+  const seoDetails = useMemo(() => {
+    if (selectedCategory === 'flushing-cisterns') {
+      return {
+        title: 'Flushing Cisterns (Side-Handle, Top-Push & Dual-Flush) | FAUCIX',
+        description: 'Explore FAUCIX flushing cisterns: Royal (8.5L with air freshener), Royal Gold (10L with air freshener), Premium (10L top-push), and Classic dual-flush cisterns for dealers.',
+        canonicalPath: '/products?category=flushing-cisterns',
+      };
+    }
+    if (selectedCategory === 'ptmt-taps-and-showers') {
+      return {
+        title: 'PTMT Taps, Faucets & Overhead Showers | FAUCIX Bathware',
+        description: 'High-grade engineering polymer PTMT taps, bib taps, pillar cocks, and overhead showers built for Indian water conditions and long-term leak-free service.',
+        canonicalPath: '/products?category=ptmt-taps-and-showers',
+      };
+    }
+    if (selectedCategory === 'toilet-seat-covers') {
+      return {
+        title: 'Toilet Seat Covers (EWC & Anglo-Indian) | FAUCIX Bathware',
+        description: 'Heavy-duty toilet seat covers for European Water Closets (EWC) and Anglo-Indian sanitary pans with durable hinge mounts and stain-resistant finishes.',
+        canonicalPath: '/products?category=toilet-seat-covers',
+      };
+    }
+    if (selectedCategory === 'connection-pipes-and-waste-pipes') {
+      return {
+        title: 'Heat Resistant Connection Pipes (70°C) & Waste Pipes | FAUCIX',
+        description: 'Braided connection pipes tested up to 70°C for geysers and washbasins, collapsible waste pipes, and stainless steel fasteners for professional plumbers.',
+        canonicalPath: '/products?category=connection-pipes-and-waste-pipes',
+      };
+    }
+    if (activeCategoryObj) {
+      return {
+        title: `${activeCategoryObj.name} | FAUCIX Bathware Product Directory`,
+        description: `Explore commercial-grade ${activeCategoryObj.name} by FAUCIX Bathware. B2B dealer packaging, competitive trade margins, and reliable delivery across India.`,
+        canonicalPath: `/products?category=${activeCategoryObj.slug}`,
+      };
+    }
+    return {
+      title: 'Bathware Products & Sanitary Fittings Directory | FAUCIX Bathware',
+      description: 'Browse the complete FAUCIX product directory. Over 55+ commercial-grade bathroom fittings, PTMT taps, flushing cisterns, connection pipes, and sanitary hardware.',
+      canonicalPath: '/products',
+    };
+  }, [selectedCategory, activeCategoryObj]);
+
+  const breadcrumbsSchema = useMemo(() => {
+    const list: any[] = [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Products',
+        item: `${SITE_URL}/products`,
+      },
+    ];
+    if (activeCategoryObj) {
+      list.push({
+        '@type': 'ListItem',
+        position: 3,
+        name: activeCategoryObj.name,
+        item: `${SITE_URL}/products?category=${activeCategoryObj.slug}`,
+      });
+    }
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: list,
+    };
+  }, [activeCategoryObj]);
+
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen pb-16">
+      <SEOHead
+        title={seoDetails.title}
+        description={seoDetails.description}
+        canonicalPath={seoDetails.canonicalPath}
+        structuredData={breadcrumbsSchema}
+      />
       {/* Premium Page Introduction */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

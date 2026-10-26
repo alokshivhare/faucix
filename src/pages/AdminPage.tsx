@@ -30,14 +30,16 @@ import {
   Tag,
   AlertCircle,
   Eye,
+  EyeOff,
+  Lock,
   KeyRound,
   FileSpreadsheet,
   Layers,
   Save,
   Check,
   X,
-  Sparkles,
 } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
 
 export function AdminPage() {
   const {
@@ -55,8 +57,10 @@ export function AdminPage() {
     clearAllEnquiries,
     exportEnquiriesCSV,
     isAdminAuthenticated,
+    adminPassword,
     adminLogin,
     adminLogout,
+    changeAdminPassword,
   } = useData();
 
   const { navigate } = useRouter();
@@ -66,8 +70,19 @@ export function AdminPage() {
 
   // Login Form State
   const [passwordInput, setPasswordInput] = useState('');
+  const [showLoginPassword, setShowLoginPassword] = useState(false);
   const [loginError, setLoginError] = useState('');
   const [loginSuccess, setLoginSuccess] = useState(false);
+
+  // Password Change Form State
+  const [currentPasswordInput, setCurrentPasswordInput] = useState('');
+  const [newPasswordInput, setNewPasswordInput] = useState('');
+  const [confirmPasswordInput, setConfirmPasswordInput] = useState('');
+  const [showCurrentPassword, setShowCurrentPassword] = useState(false);
+  const [showNewPassword, setShowNewPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  const [showMaskedActive, setShowMaskedActive] = useState(false);
+  const [passwordChangeMsg, setPasswordChangeMsg] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
 
   // Leads Filter / Search
   const [leadSearch, setLeadSearch] = useState('');
@@ -114,24 +129,53 @@ export function AdminPage() {
   const handleLoginSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!passwordInput.trim()) {
-      setLoginError('Please enter admin password.');
+      setLoginError('Please enter administrator password.');
       return;
     }
     const success = adminLogin(passwordInput);
     if (success) {
       setLoginSuccess(true);
       setLoginError('');
+      setPasswordInput('');
     } else {
-      setLoginError('Invalid credentials. (Hint: Use default password "admin" or "faucix2026")');
+      setLoginError('Incorrect password. Access denied.');
     }
   };
 
-  const handleQuickDemoLogin = () => {
-    setPasswordInput('admin');
-    const success = adminLogin('admin');
+  const handleUpdatePassword = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!currentPasswordInput.trim()) {
+      setPasswordChangeMsg({ type: 'error', text: 'Please enter your current administrator password.' });
+      return;
+    }
+    if (currentPasswordInput.trim() !== adminPassword) {
+      setPasswordChangeMsg({ type: 'error', text: 'Current password verification failed. Please try again.' });
+      return;
+    }
+    if (!newPasswordInput.trim()) {
+      setPasswordChangeMsg({ type: 'error', text: 'New password cannot be empty.' });
+      return;
+    }
+    if (newPasswordInput.trim().length < 6) {
+      setPasswordChangeMsg({ type: 'error', text: 'New password must be at least 6 characters long.' });
+      return;
+    }
+    if (newPasswordInput.trim() !== confirmPasswordInput.trim()) {
+      setPasswordChangeMsg({ type: 'error', text: 'Passwords do not match. Please re-enter.' });
+      return;
+    }
+    const success = changeAdminPassword(newPasswordInput.trim());
     if (success) {
-      setLoginSuccess(true);
-      setLoginError('');
+      setPasswordChangeMsg({
+        type: 'success',
+        text: 'Administrator password has been securely updated.',
+      });
+      setCurrentPasswordInput('');
+      setNewPasswordInput('');
+      setConfirmPasswordInput('');
+      setTimeout(() => setPasswordChangeMsg(null), 5000);
+    } else {
+      setPasswordChangeMsg({ type: 'error', text: 'Failed to update password.' });
     }
   };
 
@@ -292,6 +336,12 @@ export function AdminPage() {
   if (!isAdminAuthenticated) {
     return (
       <div className="min-h-screen bg-[#F4F7F8] flex items-center justify-center p-4">
+        <SEOHead
+          title="FAUCIX Admin Portal | Restricted Access"
+          description="Private administrative portal for FAUCIX Bathware"
+          canonicalPath="/admin"
+          isPublic={false}
+        />
         <div className="w-full max-w-md bg-white rounded-2xl shadow-xl border border-[#E5EAEE] overflow-hidden">
           {/* Header */}
           <div className="bg-[#102A43] p-8 text-center text-white relative">
@@ -314,14 +364,21 @@ export function AdminPage() {
               </label>
               <div className="relative">
                 <input
-                  type="password"
+                  type={showLoginPassword ? "text" : "password"}
                   value={passwordInput}
                   onChange={(e) => setPasswordInput(e.target.value)}
                   placeholder="Enter admin password"
-                  className="w-full px-4 py-3 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-sm text-[#102A43] placeholder-[#667085] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all font-mono"
+                  className="w-full pl-4 pr-11 py-3 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-sm text-[#102A43] placeholder-[#667085] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all font-mono"
                   autoFocus
                 />
-                <KeyRound className="w-5 h-5 text-[#667085] absolute right-3.5 top-3.5" />
+                <button
+                  type="button"
+                  onClick={() => setShowLoginPassword(!showLoginPassword)}
+                  className="absolute right-3.5 top-3.5 text-[#667085] hover:text-[#102A43] transition-colors cursor-pointer"
+                  title={showLoginPassword ? "Hide password" : "Show password"}
+                >
+                  {showLoginPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
+                </button>
               </div>
               {loginError && (
                 <div className="flex items-center gap-1.5 text-xs text-red-600 mt-2 font-medium">
@@ -339,25 +396,13 @@ export function AdminPage() {
               Sign In to Admin Dashboard
             </button>
 
-            {/* Quick Demo Login Helper */}
-            <div className="bg-[#DDF8F6]/50 border border-[#00CFC1]/30 rounded-xl p-4 text-center">
-              <p className="text-xs text-[#102A43] font-semibold mb-2">
-                🔑 Default Credentials Provided
-              </p>
-              <p className="text-[11px] text-[#667085] mb-3">
-                Default password: <code className="bg-white px-2 py-0.5 rounded text-[#102A43] font-bold border border-[#E5EAEE]">admin</code> or <code className="bg-white px-2 py-0.5 rounded text-[#102A43] font-bold border border-[#E5EAEE]">faucix2026</code>
-              </p>
-              <button
-                type="button"
-                onClick={handleQuickDemoLogin}
-                className="w-full py-2 bg-white hover:bg-[#00CFC1]/20 border border-[#00CFC1] text-[#102A43] text-xs font-bold rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
-              >
-                <Sparkles className="w-3.5 h-3.5 text-[#00CFC1]" />
-                One-Click Demo Login
-              </button>
+            {/* Security Notice */}
+            <div className="flex items-center justify-center gap-2 text-xs text-[#667085] pt-1">
+              <Lock className="w-3.5 h-3.5 text-emerald-600" />
+              <span>Encrypted session & protected access</span>
             </div>
 
-            <div className="text-center pt-2">
+            <div className="text-center pt-2 border-t border-[#E5EAEE]">
               <button
                 type="button"
                 onClick={() => navigate('/')}
@@ -377,6 +422,12 @@ export function AdminPage() {
   // =========================================================================
   return (
     <div className="min-h-screen bg-[#F4F7F8] flex flex-col xl:flex-row">
+      <SEOHead
+        title="FAUCIX Admin Portal | Management Dashboard"
+        description="Private administrative portal for FAUCIX Bathware"
+        canonicalPath="/admin"
+        isPublic={false}
+      />
       {/* ------------------------------------------------------------- */}
       {/* SIDEBAR NAVIGATION                                            */}
       {/* ------------------------------------------------------------- */}
@@ -1659,6 +1710,143 @@ export function AdminPage() {
                 </div>
               </form>
             </div>
+
+            {/* Admin Password & Security Card */}
+            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-sm">
+              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-[#E5EAEE]">
+                <div className="w-12 h-12 bg-[#102A43]/10 rounded-xl flex items-center justify-center text-[#102A43]">
+                  <KeyRound className="w-6 h-6 text-[#102A43]" />
+                </div>
+                <div>
+                  <h2 className="text-xl font-black text-[#102A43]">
+                    Admin Security & Password
+                  </h2>
+                  <p className="text-xs text-[#667085]">
+                    Change the master password required to access this FAUCIX Admin Portal.
+                  </p>
+                </div>
+              </div>
+
+              <form onSubmit={handleUpdatePassword} className="space-y-6">
+                <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-bold text-[#102A43]">Security Status</p>
+                    <p className="text-xs text-[#667085] mt-0.5">Admin access protected by active master key</p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="font-mono font-bold text-xs bg-white px-3 py-1.5 rounded-lg border border-[#E5EAEE] text-[#102A43]">
+                      {showMaskedActive ? adminPassword : '••••••••••••'}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setShowMaskedActive(!showMaskedActive)}
+                      className="p-1.5 text-[#667085] hover:text-[#102A43] transition-colors rounded hover:bg-white border border-transparent hover:border-[#E5EAEE] cursor-pointer"
+                      title={showMaskedActive ? "Hide current password" : "Show current password"}
+                    >
+                      {showMaskedActive ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                    </button>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                      Current Password
+                    </label>
+                    <div className="relative">
+                      <input
+                        type={showCurrentPassword ? "text" : "password"}
+                        value={currentPasswordInput}
+                        onChange={(e) => setCurrentPasswordInput(e.target.value)}
+                        placeholder="Current password"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowCurrentPassword(!showCurrentPassword)}
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        title={showCurrentPassword ? "Hide password" : "Show password"}
+                      >
+                        {showCurrentPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                      New Password
+                    </label>
+                    <div className="relative">
+                      <input
+                        type={showNewPassword ? "text" : "password"}
+                        value={newPasswordInput}
+                        onChange={(e) => setNewPasswordInput(e.target.value)}
+                        placeholder="Min. 6 characters"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowNewPassword(!showNewPassword)}
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        title={showNewPassword ? "Hide password" : "Show password"}
+                      >
+                        {showNewPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                      Confirm New Password
+                    </label>
+                    <div className="relative">
+                      <input
+                        type={showConfirmPassword ? "text" : "password"}
+                        value={confirmPasswordInput}
+                        onChange={(e) => setConfirmPasswordInput(e.target.value)}
+                        placeholder="Re-enter new password"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        title={showConfirmPassword ? "Hide password" : "Show password"}
+                      >
+                        {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                {passwordChangeMsg && (
+                  <div
+                    className={`flex items-center gap-2 p-3 rounded-lg text-xs font-medium ${
+                      passwordChangeMsg.type === 'success'
+                        ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
+                        : 'bg-red-50 text-red-700 border border-red-200'
+                    }`}
+                  >
+                    {passwordChangeMsg.type === 'success' ? (
+                      <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600" />
+                    ) : (
+                      <AlertCircle className="w-4 h-4 shrink-0 text-red-600" />
+                    )}
+                    <span>{passwordChangeMsg.text}</span>
+                  </div>
+                )}
+
+                <div className="flex justify-end pt-2">
+                  <button
+                    type="submit"
+                    className="px-6 py-2.5 bg-[#102A43] hover:bg-[#1b3d5e] text-white font-bold text-xs rounded-lg transition-colors shadow-xs flex items-center gap-2 cursor-pointer"
+                  >
+                    <ShieldCheck className="w-4 h-4 text-[#00CFC1]" />
+                    Update Admin Password
+                  </button>
+                </div>
+              </form>
+            </div>
           </div>
         )}
 
@@ -1699,7 +1887,7 @@ export function AdminPage() {
                       • <strong>Footer Link:</strong> You can also click the discreet <strong>"Admin Portal"</strong> link located at the bottom of the public website footer.
                     </p>
                     <p>
-                      • <strong>Default Password:</strong> Use <code className="bg-white px-2 py-0.5 rounded font-mono font-bold text-[#102A43] border border-[#E5EAEE]">admin</code> or <code className="bg-white px-2 py-0.5 rounded font-mono font-bold text-[#102A43] border border-[#E5EAEE]">faucix2026</code>. For quick testing, click <em>"One-Click Demo Login"</em>.
+                      • <strong>Confidential Access:</strong> Access to this management portal is strictly restricted to authorized administrators. Use your confidential administrator password. You can update your password securely anytime in the <em>Brand & System Settings</em> tab above.
                     </p>
                   </div>
                 </div>

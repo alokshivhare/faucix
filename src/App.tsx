@@ -16,6 +16,9 @@ import { CataloguePage } from './pages/CataloguePage';
 import { DealerEnquiryPage } from './pages/DealerEnquiryPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPolicyPage, TermsPage } from './pages/LegalPages';
+import { GuidesPage } from './pages/GuidesPage';
+import { GuideDetailPage } from './pages/GuideDetailPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { AdminPage } from './pages/AdminPage';
 
 function AppContent() {
@@ -26,13 +29,16 @@ function AppContent() {
     ? currentPath.slice(0, -1)
     : currentPath;
 
-  // Dedicated full-screen admin portal route
+  // Dedicated full-screen admin portal route (private, noindex)
   if (normalized === '/admin' || normalized.startsWith('/admin')) {
     return <AdminPage />;
   }
 
   // Public Website Pages
   const renderPage = () => {
+    if (normalized === '') {
+      return <HomePage />;
+    }
     if (normalized === '/') {
       return <HomePage />;
     }
@@ -67,9 +73,16 @@ function AppContent() {
     if (normalized === '/terms') {
       return <TermsPage />;
     }
+    if (normalized === '/guides') {
+      return <GuidesPage />;
+    }
+    if (normalized.startsWith('/guides/')) {
+      const slug = normalized.replace('/guides/', '');
+      return <GuideDetailPage slug={slug} />;
+    }
 
-    // Default to Home if unknown
-    return <HomePage />;
+    // Explicit 404 for any unrecognized route
+    return <NotFoundPage />;
   };
 
   return (

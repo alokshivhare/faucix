@@ -2,10 +2,16 @@ import React from 'react';
 import { BRAND_CONFIG } from '../data/bathwareData';
 import { Link } from '../context/RouterContext';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
+import { SEOHead } from '../components/SEOHead';
 
 export function PrivacyPolicyPage() {
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen py-12 lg:py-16">
+      <SEOHead
+        title="Privacy Policy | FAUCIX Bathware"
+        description="Official privacy policy of FAUCIX Bathware. Learn how we handle dealer applications, trade enquiries, and client data confidentiality."
+        canonicalPath="/privacy-policy"
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -70,6 +76,11 @@ export function PrivacyPolicyPage() {
 export function TermsPage() {
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen py-12 lg:py-16">
+      <SEOHead
+        title="Terms and Conditions | FAUCIX Bathware"
+        description="Official terms of trade and website usage for FAUCIX Bathware dealers, distributors, and buyers."
+        canonicalPath="/terms"
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           href="/"

@@ -91,6 +91,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/guides" className="hover:text-[#00CFC1] transition-colors">
+                  Technical Guides
+                </Link>
+              </li>
+              <li>
                 <Link href="/why-faucix" className="hover:text-[#00CFC1] transition-colors">
                   Why FAUCIX
                 </Link>

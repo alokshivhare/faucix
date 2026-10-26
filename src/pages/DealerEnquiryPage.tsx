@@ -28,10 +28,31 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { useData } from '../context/DataContext';
+import { SEOHead } from '../components/SEOHead';
+import { SITE_URL } from '../utils/seoConfig';
 
 export function DealerEnquiryPage() {
   const { queryParam } = useRouter();
   const { addEnquiry } = useData();
+
+  const breadcrumbsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE_URL}/`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Dealer Enquiry',
+        item: `${SITE_URL}/dealer-enquiry`,
+      },
+    ],
+  };
 
   // Check for prefilled product or category from query params
   const productParam = queryParam('product') || '';
@@ -230,6 +251,12 @@ export function DealerEnquiryPage() {
 
   return (
     <div className="w-full bg-[#F4F7F8] min-h-screen">
+      <SEOHead
+        title="Bathware Dealership & Wholesale Distributor Enquiries | FAUCIX"
+        description="Partner with FAUCIX Bathware. Competitive distributor margins, structured carton packaging, reliable supply, and marketing support for sanitary retailers in India."
+        canonicalPath="/dealer-enquiry"
+        structuredData={breadcrumbsSchema}
+      />
       {/* Top Header */}
       <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
