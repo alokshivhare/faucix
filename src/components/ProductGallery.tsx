@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { ProductImage } from './ProductImage';
-import { Maximize2 } from 'lucide-react';
 
 interface ProductGalleryProps {
   images?: string[];
@@ -24,7 +23,7 @@ export function ProductGallery({
   return (
     <div className="flex flex-col gap-4 w-full">
       {/* Main Image Stage */}
-      <div className="relative aspect-square w-full bg-[#F4F7F8] rounded-2xl border border-[#E5EAEE] p-6 sm:p-10 flex items-center justify-center overflow-hidden group">
+      <div className="relative aspect-square w-full bg-[#FAFAFA] rounded-2xl border border-[#E2E8F0] p-6 sm:p-10 flex items-center justify-center overflow-hidden group">
         <ProductImage
           src={activeImage}
           alt={`${productName} view ${selectedIndex + 1}`}
@@ -34,7 +33,7 @@ export function ProductGallery({
         />
 
         {code && (
-          <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-2.5 py-1 rounded-md border border-[#E5EAEE] text-xs font-mono font-bold text-[#102A43] shadow-2xs">
+          <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-2.5 py-1 rounded-md border border-[#E2E8F0] text-xs font-mono font-bold text-[#0F172A] shadow-2xs">
             CODE: {code}
           </div>
         )}
@@ -50,8 +49,8 @@ export function ProductGallery({
               onClick={() => setSelectedIndex(idx)}
               className={`relative w-20 h-20 rounded-xl bg-white border p-1.5 shrink-0 overflow-hidden transition-all ${
                 selectedIndex === idx
-                  ? 'border-[#00CFC1] ring-2 ring-[#00CFC1]/20 shadow-xs'
-                  : 'border-[#E5EAEE] hover:border-[#102A43]/40 opacity-75 hover:opacity-100'
+                  ? 'border-[#0D9488] ring-2 ring-[#0D9488]/20 shadow-xs'
+                  : 'border-[#E2E8F0] hover:border-[#0F172A]/40 opacity-75 hover:opacity-100'
               }`}
             >
               <ProductImage

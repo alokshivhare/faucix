@@ -41,8 +41,8 @@ export function SiteHeader() {
     <header
       className={`sticky top-0 z-50 transition-all duration-200 ${
         scrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-xs border-b border-[#E5EAEE]'
-          : 'bg-white border-b border-[#E5EAEE]'
+          ? 'bg-white/95 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.03)] border-b border-[#E2E8F0]'
+          : 'bg-white border-b border-[#E2E8F0]'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -58,7 +58,7 @@ export function SiteHeader() {
           </Link>
 
           {/* Zone 2: Desktop Navigation (Single-line, unboxed, subtle hover states) */}
-          <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#263238]">
+          <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#1E293B]">
             {navLinks.map((link) => {
               const active = isActive(link.href);
               return (
@@ -67,13 +67,13 @@ export function SiteHeader() {
                   href={link.href}
                   className={`whitespace-nowrap transition-colors py-1 relative ${
                     active
-                      ? 'text-[#102A43] font-semibold'
-                      : 'text-[#667085] hover:text-[#102A43]'
+                      ? 'text-[#0F172A] font-semibold'
+                      : 'text-[#64748B] hover:text-[#0F172A]'
                   }`}
                 >
                   {link.label}
                   {active && (
-                    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#00CFC1] rounded-full" />
+                    <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#0F172A] rounded-full" />
                   )}
                 </Link>
               );
@@ -84,17 +84,17 @@ export function SiteHeader() {
           <div className="hidden sm:flex items-center gap-4 shrink-0">
             <a
               href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
-              className="hidden xl:inline-flex items-center gap-1.5 text-xs font-semibold text-[#667085] hover:text-[#102A43] transition-colors whitespace-nowrap"
+              className="hidden xl:inline-flex items-center gap-1.5 text-xs font-semibold text-[#64748B] hover:text-[#0F172A] transition-colors whitespace-nowrap"
             >
-              <Phone className="w-3.5 h-3.5 text-[#00CFC1]" />
+              <Phone className="w-3.5 h-3.5 text-[#0F172A]" />
               <span>{BRAND_CONFIG.salesPhone}</span>
             </a>
             <Link
               href="/dealer-enquiry"
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#102A43] hover:bg-[#102A43]/90 active:scale-[0.99] rounded-lg transition-all shadow-xs whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] active:scale-[0.99] rounded-lg transition-all shadow-xs whitespace-nowrap"
             >
               <span>Become a Dealer</span>
-              <ArrowUpRight className="w-4 h-4 text-[#00CFC1]" />
+              <ArrowUpRight className="w-4 h-4 text-white/80" />
             </Link>
           </div>
 
@@ -102,14 +102,14 @@ export function SiteHeader() {
           <div className="flex items-center gap-3 lg:hidden">
             <Link
               href="/dealer-enquiry"
-              className="px-3 py-1.5 text-xs font-semibold text-white bg-[#102A43] rounded-md sm:hidden whitespace-nowrap"
+              className="px-3 py-1.5 text-xs font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-md sm:hidden whitespace-nowrap"
             >
               Dealer Enquiry
             </Link>
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#263238] hover:text-[#102A43] hover:bg-[#F4F7F8] rounded-lg focus:outline-hidden transition-colors"
+              className="p-2 text-[#1E293B] hover:text-[#0F172A] hover:bg-[#FAFAFA] rounded-lg focus:outline-hidden transition-colors"
               aria-label="Toggle navigation menu"
               aria-expanded={mobileMenuOpen}
             >
@@ -121,7 +121,7 @@ export function SiteHeader() {
 
       {/* Mobile drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b border-[#E5EAEE] px-4 pt-3 pb-6 shadow-lg animate-in fade-in slide-in-from-top-2 duration-150">
+        <div className="lg:hidden bg-white border-b border-[#E2E8F0] px-4 pt-3 pb-6 shadow-[0_4px_12px_rgba(0,0,0,0.04)] animate-in fade-in slide-in-from-top-2 duration-150">
           <nav className="flex flex-col gap-1">
             {navLinks.map((link) => {
               const active = isActive(link.href);
@@ -129,10 +129,10 @@ export function SiteHeader() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`px-3 py-2.5 rounded-md text-base font-medium transition-colors ${
+                  className={`px-3 py-2.5 rounded-lg text-base font-medium transition-colors ${
                     active
-                      ? 'bg-[#DDF8F6] text-[#102A43] font-semibold'
-                      : 'text-[#263238] hover:bg-[#F4F7F8]'
+                      ? 'bg-[#FAFAFA] text-[#0F172A] font-semibold'
+                      : 'text-[#1E293B] hover:bg-[#FAFAFA]'
                   }`}
                 >
                   {link.label}
@@ -141,19 +141,19 @@ export function SiteHeader() {
             })}
           </nav>
 
-          <div className="mt-4 pt-4 border-t border-[#E5EAEE] flex flex-col gap-3">
-            <div className="text-xs text-[#667085] flex items-center justify-between">
+          <div className="mt-4 pt-4 border-t border-[#E2E8F0] flex flex-col gap-3">
+            <div className="text-xs text-[#64748B] flex items-center justify-between">
               <span>Trade & Dealer Hotline:</span>
               <a
                 href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
-                className="font-semibold text-[#102A43] hover:text-[#00CFC1]"
+                className="font-semibold text-[#0F172A] hover:text-[#0D9488]"
               >
                 {BRAND_CONFIG.salesPhone}
               </a>
             </div>
             <Link
               href="/dealer-enquiry"
-              className="w-full text-center py-3 text-sm font-semibold text-white bg-[#102A43] rounded-lg shadow-xs"
+              className="w-full text-center py-3 text-sm font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg shadow-xs"
             >
               Become a Dealer / Distributor
             </Link>

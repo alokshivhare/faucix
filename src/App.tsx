@@ -86,7 +86,7 @@ function AppContent() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#263238] font-sans">
+    <div className="min-h-screen flex flex-col bg-white text-[#1E293B] font-sans antialiased">
       <SiteHeader />
       <main className="flex-grow">
         {renderPage()}

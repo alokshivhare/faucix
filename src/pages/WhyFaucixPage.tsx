@@ -63,7 +63,7 @@ export function WhyFaucixPage() {
   ];
 
   return (
-    <div className="w-full bg-[#F4F7F8] min-h-screen">
+    <div className="w-full bg-white text-[#1E293B] min-h-screen">
       <SEOHead
         title="Why Choose FAUCIX Bathware | B2B Quality & Trade Support"
         description="Discover the FAUCIX advantage: rigorous OEM quality standards, 70°C heat-resistant connection pipes, robust carton packaging, and dealer-first trade policies."
@@ -71,17 +71,17 @@ export function WhyFaucixPage() {
         structuredData={breadcrumbsSchema}
       />
       {/* Header */}
-      <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
+      <section className="bg-white py-14 lg:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               THE FAUCIX PROMISE
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4 text-balance">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] mb-4 text-balance">
               Quality in Focus.{' '}
-              <span className="text-[#00CFC1]">Trust in Every Connection.</span>
+              <span className="text-[#0D9488]">Trust in Every Connection.</span>
             </h1>
-            <p className="text-base sm:text-lg text-[#DDF8F6]/80 leading-relaxed">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed">
               Why leading bathware retailers, sanitary showrooms, and plumbing contractors partner with FAUCIX Bathware for their everyday installations.
             </p>
           </div>
@@ -89,16 +89,16 @@ export function WhyFaucixPage() {
       </section>
 
       {/* The 6 Core Benefits */}
-      <section className="py-16 bg-white border-b border-[#E5EAEE]">
+      <section className="py-16 bg-white border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
               SIX KEY PILLARS
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#102A43]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A]">
               The Core Differentiators
             </h2>
-            <p className="text-sm text-[#667085] mt-2">
+            <p className="text-sm text-[#64748B] mt-2">
               Transparent, measurable business practices designed for trade longevity.
             </p>
           </div>
@@ -109,17 +109,17 @@ export function WhyFaucixPage() {
               return (
                 <div
                   key={idx}
-                  className="bg-[#F4F7F8] p-8 rounded-2xl border border-[#E5EAEE] hover:border-[#00CFC1]/60 transition-all flex flex-col justify-between"
+                  className="bg-[#FAFAFA] p-8 rounded-2xl border border-[#E2E8F0] hover:border-[#0F172A]/30 transition-all flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-lg bg-white border border-[#E5EAEE] flex items-center justify-center mb-5">
-                      <Icon className="w-5 h-5 text-[#00CFC1]" />
+                    <div className="w-10 h-10 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center mb-5 shadow-2xs">
+                      <Icon className="w-5 h-5 text-[#0D9488]" />
                     </div>
-                    <div className="text-xs font-mono font-bold text-[#667085] mb-2">0{idx + 1}</div>
-                    <h3 className="text-base font-bold text-[#102A43] mb-2">
+                    <div className="text-xs font-mono font-bold text-[#64748B] mb-2">0{idx + 1}</div>
+                    <h3 className="text-base font-bold text-[#0F172A] mb-2">
                       {val.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#667085] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
                       {val.description}
                     </p>
                   </div>
@@ -131,13 +131,13 @@ export function WhyFaucixPage() {
       </section>
 
       {/* Detailed Technical Pillars */}
-      <section className="py-16 lg:py-20 bg-[#F4F7F8] border-b border-[#E5EAEE]">
+      <section className="py-16 lg:py-20 bg-[#FAFAFA] border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
               TECHNICAL & COMMERCIAL RIGOR
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#102A43]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A]">
               Built for Indian Water Realities
             </h2>
           </div>
@@ -146,16 +146,16 @@ export function WhyFaucixPage() {
             {pillars.map((item, idx) => {
               const Icon = item.icon;
               return (
-                <div key={idx} className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-xs">
+                <div key={idx} className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-2xs">
                   <div className="flex items-start gap-4">
-                    <div className="w-11 h-11 rounded-xl bg-[#DDF8F6] flex items-center justify-center shrink-0">
-                      <Icon className="w-5 h-5 text-[#00CFC1]" />
+                    <div className="w-11 h-11 rounded-xl bg-[#FAFAFA] border border-[#E2E8F0] flex items-center justify-center shrink-0">
+                      <Icon className="w-5 h-5 text-[#0D9488]" />
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-[#102A43] mb-2">
+                      <h3 className="text-base font-bold text-[#0F172A] mb-2">
                         {item.title}
                       </h3>
-                      <p className="text-sm text-[#667085] leading-relaxed">
+                      <p className="text-sm text-[#64748B] leading-relaxed">
                         {item.desc}
                       </p>
                     </div>
@@ -168,18 +168,18 @@ export function WhyFaucixPage() {
       </section>
 
       {/* Conversion Banner */}
-      <section className="py-16 bg-[#102A43] text-white">
+      <section className="py-16 bg-[#0F172A] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             Ready to Build a Rewarding Bathware Business?
           </h2>
-          <p className="text-sm text-[#DDF8F6]/80 max-w-lg mx-auto mb-8">
+          <p className="text-sm text-[#94A3B8] max-w-lg mx-auto mb-8">
             Connect with our sales department to receive sample kits, regional dealership slots, and trade catalogues.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/dealer-enquiry"
-              className="px-7 py-3 text-xs font-bold uppercase tracking-wider text-[#102A43] bg-[#00CFC1] hover:bg-[#00CFC1]/90 rounded-lg shadow-xs"
+              className="px-7 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0D9488] hover:bg-[#0D9488]/90 rounded-lg shadow-xs"
             >
               Apply as Dealer / Distributor
             </Link>

@@ -250,7 +250,7 @@ export function DealerEnquiryPage() {
   };
 
   return (
-    <div className="w-full bg-[#F4F7F8] min-h-screen">
+    <div className="w-full bg-[#FAFAFA] min-h-screen">
       <SEOHead
         title="Bathware Dealership & Wholesale Distributor Enquiries | FAUCIX"
         description="Partner with FAUCIX Bathware. Competitive distributor margins, structured carton packaging, reliable supply, and marketing support for sanitary retailers in India."
@@ -258,32 +258,32 @@ export function DealerEnquiryPage() {
         structuredData={breadcrumbsSchema}
       />
       {/* Top Header */}
-      <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
+      <section className="bg-white text-[#1E293B] py-14 lg:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               DEALER & DISTRIBUTOR NETWORK
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4 text-balance">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] mb-4 text-balance">
               Partner with FAUCIX Bathware
             </h1>
-            <p className="text-base sm:text-lg text-[#DDF8F6]/80 leading-relaxed mb-6">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed mb-6">
               Connect with our commercial sales desk to explore dealership, distributorship, retail stockist, or project supply partnerships across India.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 text-xs text-[#DDF8F6]/80 pt-2 border-t border-white/10">
+            <div className="flex flex-wrap items-center gap-4 text-xs text-[#64748B] pt-2 border-t border-[#E2E8F0]">
               <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-[#00CFC1]" />
+                <Phone className="w-4 h-4 text-[#0D9488]" />
                 <span>Sales Desk:</span>
-                <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="text-white font-bold hover:underline">
+                <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="text-[#0F172A] font-bold hover:underline">
                   {BRAND_CONFIG.salesPhone}
                 </a>
               </div>
-              <span className="text-white/20" aria-hidden="true">·</span>
+              <span className="text-[#CBD5E1]" aria-hidden="true">·</span>
               <div className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-[#00CFC1]" />
+                <Mail className="w-4 h-4 text-[#0D9488]" />
                 <span>Email:</span>
-                <a href={`mailto:${BRAND_CONFIG.email}`} className="text-white font-bold hover:underline">
+                <a href={`mailto:${BRAND_CONFIG.email}`} className="text-[#0F172A] font-bold hover:underline">
                   {BRAND_CONFIG.email}
                 </a>
               </div>
@@ -296,19 +296,19 @@ export function DealerEnquiryPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Form Column */}
-          <div className="lg:col-span-8 bg-white p-7 sm:p-10 rounded-3xl border border-[#E5EAEE] shadow-xs">
+          <div className="lg:col-span-8 bg-white p-7 sm:p-10 rounded-3xl border border-[#E2E8F0] shadow-2xs">
             {/* Context notification if arriving from a specific product */}
             {formData.productName && (
-              <div className="mb-6 p-4 rounded-xl bg-[#DDF8F6]/50 border border-[#00CFC1]/30 flex items-start justify-between gap-3 text-xs">
+              <div className="mb-6 p-4 rounded-xl bg-[#FAFAFA] border border-[#E2E8F0] flex items-start justify-between gap-3 text-xs">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#00CFC1] block">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#0D9488] block">
                     Pre-selected Product Enquiry
                   </span>
-                  <div className="text-sm font-bold text-[#102A43] mt-0.5">
+                  <div className="text-sm font-bold text-[#0F172A] mt-0.5">
                     {formData.productName}
                     {formData.productCode && ` (Code: ${formData.productCode})`}
                   </div>
-                  <p className="text-[#667085] text-[11px] mt-0.5">
+                  <p className="text-[#64748B] text-[11px] mt-0.5">
                     This product's details will be automatically included in your enquiry message.
                   </p>
                 </div>
@@ -322,52 +322,52 @@ export function DealerEnquiryPage() {
                       productModel: '',
                     }))
                   }
-                  className="text-xs text-[#667085] hover:text-[#102A43] underline shrink-0 font-medium"
+                  className="text-xs text-[#64748B] hover:text-[#0F172A] underline shrink-0 font-medium"
                 >
                   Clear product
                 </button>
               </div>
             )}
 
-            <div className="mb-8 pb-4 border-b border-[#E5EAEE]">
-              <h2 className="text-xl sm:text-2xl font-bold text-[#102A43]">
+            <div className="mb-8 pb-4 border-b border-[#E2E8F0]">
+              <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A]">
                 Commercial Dealership & Trade Form
               </h2>
-              <p className="text-xs sm:text-sm text-[#667085] mt-1">
+              <p className="text-xs sm:text-sm text-[#64748B] mt-1">
                 Fill in your trade details. Your enquiry will be formatted and opened directly in WhatsApp with our sales team.
               </p>
             </div>
 
             {/* Post-Submit Honest Feedback Banner (No false database / email claims) */}
             {submissionCompleted ? (
-              <div className="p-6 sm:p-8 rounded-2xl bg-[#F4F7F8] border border-[#00CFC1]/40 mb-8 animate-in fade-in duration-200">
+              <div className="p-6 sm:p-8 rounded-2xl bg-[#FAFAFA] border border-[#E2E8F0] mb-8 animate-in fade-in duration-200">
                 <div className="flex items-start gap-3.5 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-[#00CFC1]/10 flex items-center justify-center shrink-0">
-                    <MessageCircle className="w-6 h-6 text-[#00CFC1]" />
+                  <div className="w-10 h-10 rounded-xl bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0">
+                    <MessageCircle className="w-6 h-6 text-[#0D9488]" />
                   </div>
                   <div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#102A43]">
+                    <h3 className="text-base sm:text-lg font-bold text-[#0F172A]">
                       WhatsApp Enquiry Window Prepared
                     </h3>
-                    <p className="text-xs text-[#667085] mt-1 leading-relaxed">
+                    <p className="text-xs text-[#64748B] mt-1 leading-relaxed">
                       We have prepared your pre-formatted enquiry addressed to{' '}
-                      <strong className="text-[#102A43]">{BRAND_CONFIG.salesPhone}</strong>. If WhatsApp did not open automatically, please use the direct actions below:
+                      <strong className="text-[#0F172A]">{BRAND_CONFIG.salesPhone}</strong>. If WhatsApp did not open automatically, please use the direct actions below:
                     </p>
                   </div>
                 </div>
 
                 {/* Prepared Enquiry Text Preview & Copy */}
                 <div className="mt-4 mb-5">
-                  <div className="flex items-center justify-between text-xs font-semibold text-[#667085] mb-1.5">
+                  <div className="flex items-center justify-between text-xs font-semibold text-[#64748B] mb-1.5">
                     <span>Prepared Message Content:</span>
                     <button
                       type="button"
                       onClick={handleCopyText}
-                      className="inline-flex items-center gap-1.5 text-[#102A43] hover:text-[#00CFC1] font-bold text-xs"
+                      className="inline-flex items-center gap-1.5 text-[#0F172A] hover:text-[#0D9488] font-bold text-xs"
                     >
                       {copied ? (
                         <>
-                          <Check className="w-3.5 h-3.5 text-[#00CFC1]" />
+                          <Check className="w-3.5 h-3.5 text-[#0D9488]" />
                           <span>Copied to Clipboard!</span>
                         </>
                       ) : (
@@ -379,7 +379,7 @@ export function DealerEnquiryPage() {
                     </button>
                   </div>
 
-                  <pre className="p-4 rounded-xl bg-white border border-[#E5EAEE] text-xs font-mono text-[#263238] whitespace-pre-wrap leading-relaxed overflow-x-auto max-h-48">
+                  <pre className="p-4 rounded-xl bg-white border border-[#E2E8F0] text-xs font-mono text-[#1E293B] whitespace-pre-wrap leading-relaxed overflow-x-auto max-h-48">
                     {preparedEnquiryText}
                   </pre>
                 </div>
@@ -390,25 +390,25 @@ export function DealerEnquiryPage() {
                     href={directWhatsAppUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg shadow-xs transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg shadow-xs transition-colors"
                   >
-                    <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                    <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                     <span>Open in WhatsApp</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-60" />
                   </a>
 
                   <a
                     href={directEmailUrl}
-                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold text-[#102A43] bg-white hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold text-[#0F172A] bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg transition-colors"
                   >
-                    <Mail className="w-4 h-4 text-[#00CFC1]" />
+                    <Mail className="w-4 h-4 text-[#0D9488]" />
                     <span>Send via Email to info@faucix.com</span>
                   </a>
 
                   <button
                     type="button"
                     onClick={() => setSubmissionCompleted(false)}
-                    className="text-xs text-[#667085] hover:text-[#102A43] underline ml-auto py-2"
+                    className="text-xs text-[#64748B] hover:text-[#0F172A] underline ml-auto py-2"
                   >
                     Edit Form Data
                   </button>
@@ -421,7 +421,7 @@ export function DealerEnquiryPage() {
               {/* Full Name & Business Name */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="fullName" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="fullName" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     Full Name <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -436,10 +436,10 @@ export function DealerEnquiryPage() {
                     value={formData.fullName}
                     onChange={(e) => handleChange('fullName', e.target.value)}
                     onBlur={() => handleBlur('fullName')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.fullName && touched.fullName
                         ? 'border-red-400 bg-red-50/20 focus:ring-red-400'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1] focus:ring-[#00CFC1]'
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A] focus:ring-[#0F172A]'
                     } focus:outline-hidden focus:ring-2`}
                   />
                   {errors.fullName && touched.fullName && (
@@ -451,7 +451,7 @@ export function DealerEnquiryPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="businessName" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="businessName" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     Business or Shop Name <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -466,10 +466,10 @@ export function DealerEnquiryPage() {
                     value={formData.businessName}
                     onChange={(e) => handleChange('businessName', e.target.value)}
                     onBlur={() => handleBlur('businessName')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.businessName && touched.businessName
                         ? 'border-red-400 bg-red-50/20 focus:ring-red-400'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1] focus:ring-[#00CFC1]'
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A] focus:ring-[#0F172A]'
                     } focus:outline-hidden focus:ring-2`}
                   />
                   {errors.businessName && touched.businessName && (
@@ -484,11 +484,11 @@ export function DealerEnquiryPage() {
               {/* Mobile Number & Business Type */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="phone" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="phone" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     Mobile Number (WhatsApp Preferred) <span className="text-red-500">*</span>
                   </label>
                   <div className="relative">
-                    <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#667085]">
+                    <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#64748B]">
                       +91
                     </span>
                     <input
@@ -504,10 +504,10 @@ export function DealerEnquiryPage() {
                       value={formData.phone}
                       onChange={(e) => handleChange('phone', e.target.value)}
                       onBlur={() => handleBlur('phone')}
-                      className={`w-full pl-12 pr-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                      className={`w-full pl-12 pr-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                         errors.phone && touched.phone
                           ? 'border-red-400 bg-red-50/20 focus:ring-red-400'
-                          : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1] focus:ring-[#00CFC1]'
+                          : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A] focus:ring-[#0F172A]'
                       } focus:outline-hidden focus:ring-2`}
                     />
                   </div>
@@ -517,14 +517,14 @@ export function DealerEnquiryPage() {
                       <span>{errors.phone}</span>
                     </p>
                   ) : (
-                    <p id="phone-hint" className="text-[10px] text-[#667085] mt-1">
+                    <p id="phone-hint" className="text-[10px] text-[#64748B] mt-1">
                       10 digits without leading +91 or 0
                     </p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="businessType" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="businessType" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     Business Type <span className="text-red-500">*</span>
                   </label>
                   <select
@@ -534,7 +534,7 @@ export function DealerEnquiryPage() {
                     aria-required="true"
                     value={formData.businessType}
                     onChange={(e) => handleChange('businessType', e.target.value)}
-                    className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-2 focus:ring-[#00CFC1]"
+                    className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-2 focus:ring-[#0F172A]"
                   >
                     {BUSINESS_TYPES.map((type) => (
                       <option key={type} value={type}>
@@ -548,7 +548,7 @@ export function DealerEnquiryPage() {
               {/* City and State */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label htmlFor="city" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="city" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     City / Town <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -563,10 +563,10 @@ export function DealerEnquiryPage() {
                     value={formData.city}
                     onChange={(e) => handleChange('city', e.target.value)}
                     onBlur={() => handleBlur('city')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.city && touched.city
                         ? 'border-red-400 bg-red-50/20 focus:ring-red-400'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1] focus:ring-[#00CFC1]'
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A] focus:ring-[#0F172A]'
                     } focus:outline-hidden focus:ring-2`}
                   />
                   {errors.city && touched.city && (
@@ -578,7 +578,7 @@ export function DealerEnquiryPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="state" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                  <label htmlFor="state" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                     State <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -593,10 +593,10 @@ export function DealerEnquiryPage() {
                     value={formData.state}
                     onChange={(e) => handleChange('state', e.target.value)}
                     onBlur={() => handleBlur('state')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.state && touched.state
                         ? 'border-red-400 bg-red-50/20 focus:ring-red-400'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1] focus:ring-[#00CFC1]'
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A] focus:ring-[#0F172A]'
                     } focus:outline-hidden focus:ring-2`}
                   />
                   {errors.state && touched.state && (
@@ -610,7 +610,7 @@ export function DealerEnquiryPage() {
 
               {/* Product Categories of Interest (Multi-select) */}
               <div>
-                <label className="text-xs font-semibold text-[#102A43] block mb-2">
+                <label className="text-xs font-semibold text-[#0F172A] block mb-2">
                   Product Categories of Interest
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
@@ -623,13 +623,13 @@ export function DealerEnquiryPage() {
                         onClick={() => toggleCategory(cat.name)}
                         className={`p-3 rounded-xl border text-xs font-medium text-left transition-all flex items-center justify-between ${
                           isSelected
-                            ? 'bg-[#102A43] text-white border-[#102A43] shadow-xs'
-                            : 'bg-[#F4F7F8] text-[#263238] border-[#E5EAEE] hover:bg-white hover:border-[#102A43]/30'
+                            ? 'bg-[#0F172A] text-white border-[#0F172A] shadow-2xs'
+                            : 'bg-[#FAFAFA] text-[#1E293B] border-[#E2E8F0] hover:bg-white hover:border-[#0F172A]/30'
                         }`}
                         aria-pressed={isSelected}
                       >
                         <span className="truncate">{cat.name}</span>
-                        {isSelected && <Check className="w-3.5 h-3.5 text-[#00CFC1] shrink-0 ml-1.5" />}
+                        {isSelected && <Check className="w-3.5 h-3.5 text-[#0D9488] shrink-0 ml-1.5" />}
                       </button>
                     );
                   })}
@@ -638,7 +638,7 @@ export function DealerEnquiryPage() {
 
               {/* Optional Message */}
               <div>
-                <label htmlFor="message" className="text-xs font-semibold text-[#102A43] block mb-1.5">
+                <label htmlFor="message" className="text-xs font-semibold text-[#0F172A] block mb-1.5">
                   Optional Message / Project Requirements
                 </label>
                 <textarea
@@ -648,18 +648,18 @@ export function DealerEnquiryPage() {
                   placeholder="Tell us about your estimated initial stock, counter location, or questions..."
                   value={formData.message}
                   onChange={(e) => handleChange('message', e.target.value)}
-                  className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-2 focus:ring-[#00CFC1]"
+                  className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-2 focus:ring-[#0F172A]"
                 />
               </div>
 
               {/* Privacy Notice (Honest feedback, configurable privacy link) */}
-              <div className="pt-2 text-[11px] text-[#667085] leading-relaxed">
+              <div className="pt-2 text-[11px] text-[#64748B] leading-relaxed">
                 <span>
                   🔒 <strong>Privacy Notice:</strong> Your details will be strictly used by the FAUCIX Bathware sales team to evaluate and respond to your trade enquiry. No data is shared with third parties. Learn more in our{' '}
                 </span>
                 <Link
                   href={BRAND_CONFIG.privacyPolicyUrl}
-                  className="text-[#102A43] font-semibold underline hover:text-[#00CFC1]"
+                  className="text-[#0F172A] font-semibold underline hover:text-[#0D9488]"
                 >
                   Privacy Policy
                 </Link>
@@ -667,12 +667,12 @@ export function DealerEnquiryPage() {
               </div>
 
               {/* Submit Buttons */}
-              <div className="pt-4 border-t border-[#E5EAEE] flex flex-col sm:flex-row items-center gap-3">
+              <div className="pt-4 border-t border-[#E2E8F0] flex flex-col sm:flex-row items-center gap-3">
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 active:scale-[0.99] rounded-lg transition-all shadow-xs"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] active:scale-[0.99] rounded-lg transition-all shadow-xs"
                 >
-                  <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                  <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                   <span>Send Enquiry via WhatsApp</span>
                 </button>
 
@@ -685,9 +685,9 @@ export function DealerEnquiryPage() {
                       window.open(mailUrl, '_blank');
                     }
                   }}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-semibold text-[#102A43] bg-[#F4F7F8] hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-semibold text-[#0F172A] bg-[#FAFAFA] hover:bg-white border border-[#E2E8F0] rounded-lg transition-colors"
                 >
-                  <Mail className="w-4 h-4 text-[#00CFC1]" />
+                  <Mail className="w-4 h-4 text-[#0D9488]" />
                   <span>Send via Email Fallback</span>
                 </button>
               </div>
@@ -697,29 +697,29 @@ export function DealerEnquiryPage() {
           {/* Right Column: Verified Contact Details & Direct Call */}
           <div className="lg:col-span-4 space-y-6">
             {/* Sales Phone & WhatsApp Card */}
-            <div className="bg-[#102A43] text-white p-7 rounded-3xl border border-white/10 shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <div className="bg-[#0F172A] text-white p-7 rounded-3xl border border-white/10 shadow-xs">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
                 VERIFIED COMMERCIAL DESK
               </span>
               <h3 className="text-lg font-bold text-white mb-4">
                 Direct Contact Channels
               </h3>
 
-              <div className="space-y-4 text-xs text-[#DDF8F6]/85">
+              <div className="space-y-4 text-xs text-[#94A3B8]">
                 <div>
-                  <span className="text-[10px] text-[#DDF8F6]/60 block mb-0.5">Sales WhatsApp & Phone:</span>
+                  <span className="text-[10px] text-[#94A3B8]/80 block mb-0.5">Sales WhatsApp & Phone:</span>
                   <a
                     href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
-                    className="text-lg font-bold text-white hover:text-[#00CFC1] transition-colors flex items-center gap-2"
+                    className="text-lg font-bold text-white hover:text-[#0D9488] transition-colors flex items-center gap-2"
                   >
-                    <Phone className="w-4 h-4 text-[#00CFC1]" />
+                    <Phone className="w-4 h-4 text-[#0D9488]" />
                     <span>{BRAND_CONFIG.salesPhone}</span>
                   </a>
                   <a
                     href={`https://wa.me/${BRAND_CONFIG.salesPhoneClean}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-[11px] text-[#00CFC1] mt-1 hover:underline"
+                    className="inline-flex items-center gap-1.5 text-[11px] text-[#0D9488] mt-1 hover:underline"
                   >
                     <MessageCircle className="w-3.5 h-3.5" />
                     <span>Chat directly on WhatsApp</span>
@@ -727,29 +727,29 @@ export function DealerEnquiryPage() {
                 </div>
 
                 <div className="pt-3 border-t border-white/10">
-                  <span className="text-[10px] text-[#DDF8F6]/60 block mb-0.5">Legal & Trade Support:</span>
+                  <span className="text-[10px] text-[#94A3B8]/80 block mb-0.5">Legal & Trade Support:</span>
                   <a
                     href={`tel:${BRAND_CONFIG.supportPhoneTel}`}
-                    className="text-sm font-bold text-white hover:text-[#00CFC1] transition-colors flex items-center gap-2"
+                    className="text-sm font-bold text-white hover:text-[#0D9488] transition-colors flex items-center gap-2"
                   >
-                    <Phone className="w-4 h-4 text-[#00CFC1]" />
+                    <Phone className="w-4 h-4 text-[#0D9488]" />
                     <span>{BRAND_CONFIG.supportPhone}</span>
                   </a>
                 </div>
 
                 <div className="pt-3 border-t border-white/10">
-                  <span className="text-[10px] text-[#DDF8F6]/60 block mb-0.5">General Enquiries:</span>
+                  <span className="text-[10px] text-[#94A3B8]/80 block mb-0.5">General Enquiries:</span>
                   <a
                     href={`mailto:${BRAND_CONFIG.email}`}
-                    className="text-sm font-semibold text-white hover:text-[#00CFC1] transition-colors flex items-center gap-2"
+                    className="text-sm font-semibold text-white hover:text-[#0D9488] transition-colors flex items-center gap-2"
                   >
-                    <Mail className="w-4 h-4 text-[#00CFC1]" />
+                    <Mail className="w-4 h-4 text-[#0D9488]" />
                     <span>{BRAND_CONFIG.email}</span>
                   </a>
                 </div>
 
-                <div className="pt-3 border-t border-white/10 flex items-start gap-2.5 text-[11px] text-[#DDF8F6]/70 leading-relaxed">
-                  <MapPin className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
+                <div className="pt-3 border-t border-white/10 flex items-start gap-2.5 text-[11px] text-[#94A3B8]/80 leading-relaxed">
+                  <MapPin className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
                   <address className="not-italic">
                     {BRAND_CONFIG.officeAddress.line1}, {BRAND_CONFIG.officeAddress.line2}, {BRAND_CONFIG.officeAddress.city} ({BRAND_CONFIG.officeAddress.pincode}), {BRAND_CONFIG.officeAddress.state}
                   </address>
@@ -758,35 +758,35 @@ export function DealerEnquiryPage() {
             </div>
 
             {/* Dealer Benefits */}
-            <div className="bg-white p-7 rounded-3xl border border-[#E5EAEE] shadow-xs space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-1">
+            <div className="bg-white p-7 rounded-3xl border border-[#E2E8F0] shadow-2xs space-y-4">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-1">
                 COMMERCIAL TERMS
               </span>
-              <h4 className="text-base font-bold text-[#102A43]">
+              <h4 className="text-base font-bold text-[#0F172A]">
                 What FAUCIX Offers Partners
               </h4>
 
-              <div className="space-y-3.5 text-xs text-[#667085]">
+              <div className="space-y-3.5 text-xs text-[#64748B]">
                 <div className="flex items-start gap-2.5">
-                  <Package className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
+                  <Package className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
                   <span>
-                    <strong className="text-[#102A43] block">Sturdy Master Cartons:</strong>
+                    <strong className="text-[#0F172A] block">Sturdy Master Cartons:</strong>
                     Sealed packaging designed for zero transport breakage.
                   </span>
                 </div>
 
                 <div className="flex items-start gap-2.5">
-                  <TrendingUp className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
+                  <TrendingUp className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
                   <span>
-                    <strong className="text-[#102A43] block">Healthy Trade Margins:</strong>
+                    <strong className="text-[#0F172A] block">Healthy Trade Margins:</strong>
                     Competitive distributor and dealer margins on high-moving models.
                   </span>
                 </div>
 
                 <div className="flex items-start gap-2.5">
-                  <ShieldCheck className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
+                  <ShieldCheck className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
                   <span>
-                    <strong className="text-[#102A43] block">Reliable Dispatch:</strong>
+                    <strong className="text-[#0F172A] block">Reliable Dispatch:</strong>
                     Prompt order turnaround with direct factory-audited stock.
                   </span>
                 </div>

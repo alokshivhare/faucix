@@ -335,23 +335,23 @@ export function AdminPage() {
   // =========================================================================
   if (!isAdminAuthenticated) {
     return (
-      <div className="min-h-screen bg-[#F4F7F8] flex items-center justify-center p-4">
+      <div className="min-h-screen bg-[#FAFAFA] flex items-center justify-center p-4">
         <SEOHead
           title="FAUCIX Admin Portal | Restricted Access"
           description="Private administrative portal for FAUCIX Bathware"
           canonicalPath="/admin"
           isPublic={false}
         />
-        <div className="w-full max-w-md bg-white rounded-2xl shadow-xl border border-[#E5EAEE] overflow-hidden">
+        <div className="w-full max-w-md bg-white rounded-2xl shadow-xl border border-[#E2E8F0] overflow-hidden">
           {/* Header */}
-          <div className="bg-[#102A43] p-8 text-center text-white relative">
-            <div className="w-14 h-14 bg-[#00CFC1]/20 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-[#00CFC1]/40">
-              <ShieldCheck className="w-8 h-8 text-[#00CFC1]" />
+          <div className="bg-[#0F172A] p-8 text-center text-white relative">
+            <div className="w-14 h-14 bg-[#0D9488]/20 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-[#0D9488]/40">
+              <ShieldCheck className="w-8 h-8 text-[#0D9488]" />
             </div>
             <h1 className="text-2xl font-black tracking-tight text-white">
-              FAUCIX <span className="text-[#00CFC1]">Admin Portal</span>
+              FAUCIX <span className="text-[#0D9488]">Admin Portal</span>
             </h1>
-            <p className="text-xs text-[#DDF8F6]/80 mt-1">
+            <p className="text-xs text-[#F0FDFA]/80 mt-1">
               B2B Lead Management & Catalogue Control Center
             </p>
           </div>
@@ -359,7 +359,7 @@ export function AdminPage() {
           {/* Form */}
           <form onSubmit={handleLoginSubmit} className="p-8 space-y-6">
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-[#102A43] mb-2">
+              <label className="block text-xs font-bold uppercase tracking-wider text-[#0F172A] mb-2">
                 Administrator Password
               </label>
               <div className="relative">
@@ -368,13 +368,13 @@ export function AdminPage() {
                   value={passwordInput}
                   onChange={(e) => setPasswordInput(e.target.value)}
                   placeholder="Enter admin password"
-                  className="w-full pl-4 pr-11 py-3 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-sm text-[#102A43] placeholder-[#667085] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all font-mono"
+                  className="w-full pl-4 pr-11 py-3 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-sm text-[#0F172A] placeholder-[#667085] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all font-mono"
                   autoFocus
                 />
                 <button
                   type="button"
                   onClick={() => setShowLoginPassword(!showLoginPassword)}
-                  className="absolute right-3.5 top-3.5 text-[#667085] hover:text-[#102A43] transition-colors cursor-pointer"
+                  className="absolute right-3.5 top-3.5 text-[#667085] hover:text-[#0F172A] transition-colors cursor-pointer"
                   title={showLoginPassword ? "Hide password" : "Show password"}
                 >
                   {showLoginPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
@@ -390,7 +390,7 @@ export function AdminPage() {
 
             <button
               type="submit"
-              className="w-full py-3.5 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] font-bold text-sm rounded-lg transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-3.5 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] font-bold text-sm rounded-lg transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer"
             >
               <ShieldCheck className="w-4 h-4" />
               Sign In to Admin Dashboard
@@ -402,11 +402,11 @@ export function AdminPage() {
               <span>Encrypted session & protected access</span>
             </div>
 
-            <div className="text-center pt-2 border-t border-[#E5EAEE]">
+            <div className="text-center pt-2 border-t border-[#E2E8F0]">
               <button
                 type="button"
                 onClick={() => navigate('/')}
-                className="text-xs text-[#667085] hover:text-[#102A43] font-medium transition-colors"
+                className="text-xs text-[#667085] hover:text-[#0F172A] font-medium transition-colors"
               >
                 ← Return to Public Website
               </button>
@@ -421,7 +421,7 @@ export function AdminPage() {
   // VIEW: AUTHENTICATED ADMIN DASHBOARD
   // =========================================================================
   return (
-    <div className="min-h-screen bg-[#F4F7F8] flex flex-col xl:flex-row">
+    <div className="min-h-screen bg-[#FAFAFA] flex flex-col xl:flex-row">
       <SEOHead
         title="FAUCIX Admin Portal | Management Dashboard"
         description="Private administrative portal for FAUCIX Bathware"
@@ -431,23 +431,23 @@ export function AdminPage() {
       {/* ------------------------------------------------------------- */}
       {/* SIDEBAR NAVIGATION                                            */}
       {/* ------------------------------------------------------------- */}
-      <aside className="w-full xl:w-72 bg-[#102A43] text-white flex flex-col shrink-0 shadow-lg">
+      <aside className="w-full xl:w-72 bg-[#0F172A] text-white flex flex-col shrink-0 shadow-lg">
         {/* Brand Header */}
         <div className="p-6 border-b border-white/10 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-[#00CFC1] rounded-xl flex items-center justify-center text-[#102A43] font-black text-xl shadow-md">
+            <div className="w-10 h-10 bg-[#0D9488] rounded-xl flex items-center justify-center text-[#0F172A] font-black text-xl shadow-md">
               F
             </div>
             <div>
               <div className="font-black tracking-wider text-base text-white">
                 FAUCIX
               </div>
-              <div className="text-[10px] text-[#00CFC1] font-bold uppercase tracking-wider">
+              <div className="text-[10px] text-[#0D9488] font-bold uppercase tracking-wider">
                 Admin Control Center
               </div>
             </div>
           </div>
-          <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#00CFC1]/20 text-[#00CFC1] border border-[#00CFC1]/40">
+          <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#0D9488]/20 text-[#0D9488] border border-[#0D9488]/40">
             v2.4
           </span>
         </div>
@@ -458,7 +458,7 @@ export function AdminPage() {
             onClick={() => setActiveTab('dashboard')}
             className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
               activeTab === 'dashboard'
-                ? 'bg-[#00CFC1] text-[#102A43] shadow-md font-bold'
+                ? 'bg-[#0D9488] text-[#0F172A] shadow-md font-bold'
                 : 'text-white/80 hover:bg-white/5 hover:text-white'
             }`}
           >
@@ -468,7 +468,7 @@ export function AdminPage() {
             </div>
             {newLeadsCount > 0 && (
               <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                activeTab === 'dashboard' ? 'bg-[#102A43] text-white' : 'bg-[#00CFC1] text-[#102A43]'
+                activeTab === 'dashboard' ? 'bg-[#0F172A] text-white' : 'bg-[#0D9488] text-[#0F172A]'
               }`}>
                 {newLeadsCount} new
               </span>
@@ -479,7 +479,7 @@ export function AdminPage() {
             onClick={() => setActiveTab('leads')}
             className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
               activeTab === 'leads'
-                ? 'bg-[#00CFC1] text-[#102A43] shadow-md font-bold'
+                ? 'bg-[#0D9488] text-[#0F172A] shadow-md font-bold'
                 : 'text-white/80 hover:bg-white/5 hover:text-white'
             }`}
           >
@@ -488,7 +488,7 @@ export function AdminPage() {
               <span>Dealer & Trade CRM</span>
             </div>
             <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-              activeTab === 'leads' ? 'bg-[#102A43] text-white' : 'bg-white/10 text-white'
+              activeTab === 'leads' ? 'bg-[#0F172A] text-white' : 'bg-white/10 text-white'
             }`}>
               {enquiries.length}
             </span>
@@ -498,7 +498,7 @@ export function AdminPage() {
             onClick={() => setActiveTab('products')}
             className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
               activeTab === 'products'
-                ? 'bg-[#00CFC1] text-[#102A43] shadow-md font-bold'
+                ? 'bg-[#0D9488] text-[#0F172A] shadow-md font-bold'
                 : 'text-white/80 hover:bg-white/5 hover:text-white'
             }`}
           >
@@ -507,7 +507,7 @@ export function AdminPage() {
               <span>Product Catalogue</span>
             </div>
             <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-              activeTab === 'products' ? 'bg-[#102A43] text-white' : 'bg-white/10 text-white'
+              activeTab === 'products' ? 'bg-[#0F172A] text-white' : 'bg-white/10 text-white'
             }`}>
               {products.length}
             </span>
@@ -517,7 +517,7 @@ export function AdminPage() {
             onClick={() => setActiveTab('settings')}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
               activeTab === 'settings'
-                ? 'bg-[#00CFC1] text-[#102A43] shadow-md font-bold'
+                ? 'bg-[#0D9488] text-[#0F172A] shadow-md font-bold'
                 : 'text-white/80 hover:bg-white/5 hover:text-white'
             }`}
           >
@@ -529,7 +529,7 @@ export function AdminPage() {
             onClick={() => setActiveTab('guide')}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
               activeTab === 'guide'
-                ? 'bg-[#00CFC1] text-[#102A43] shadow-md font-bold'
+                ? 'bg-[#0D9488] text-[#0F172A] shadow-md font-bold'
                 : 'text-white/80 hover:bg-white/5 hover:text-white'
             }`}
           >
@@ -544,7 +544,7 @@ export function AdminPage() {
             onClick={() => navigate('/')}
             className="w-full flex items-center justify-center gap-2 px-3 py-2.5 bg-white/5 hover:bg-white/10 text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
           >
-            <ExternalLink className="w-3.5 h-3.5 text-[#00CFC1]" />
+            <ExternalLink className="w-3.5 h-3.5 text-[#0D9488]" />
             View Live Website
           </button>
           <button
@@ -564,10 +564,10 @@ export function AdminPage() {
         {/* Top Header Bar */}
         <header className="mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#00CFC1]">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#0D9488]">
               Management Console
             </div>
-            <h1 className="text-2xl md:text-3xl font-black text-[#102A43]">
+            <h1 className="text-2xl md:text-3xl font-black text-[#0F172A]">
               {activeTab === 'dashboard' && 'Executive Dashboard'}
               {activeTab === 'leads' && 'Dealer & Trade Enquiry CRM'}
               {activeTab === 'products' && 'Product Catalogue Manager'}
@@ -579,14 +579,14 @@ export function AdminPage() {
           <div className="flex items-center gap-3">
             <button
               onClick={exportEnquiriesCSV}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-white hover:bg-[#F4F7F8] border border-[#E5EAEE] text-[#102A43] text-xs font-bold rounded-lg shadow-sm transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] text-[#0F172A] text-xs font-bold rounded-lg shadow-sm transition-all cursor-pointer"
             >
-              <Download className="w-3.5 h-3.5 text-[#00CFC1]" />
+              <Download className="w-3.5 h-3.5 text-[#0D9488]" />
               Export Leads CSV
             </button>
             <button
               onClick={handleOpenAddProduct}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] text-xs font-black rounded-lg shadow-sm transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] text-xs font-black rounded-lg shadow-sm transition-all cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               Add Product
@@ -601,34 +601,34 @@ export function AdminPage() {
           <div className="space-y-8">
             {/* KPI Metrics */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              <div className="bg-white p-6 rounded-2xl border border-[#E5EAEE] shadow-sm">
+              <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-sm">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-bold text-[#667085] uppercase tracking-wider">
                     Total Enquiries
                   </span>
-                  <div className="w-9 h-9 rounded-xl bg-[#DDF8F6] text-[#00CFC1] flex items-center justify-center font-bold">
-                    <Users className="w-4 h-4 text-[#102A43]" />
+                  <div className="w-9 h-9 rounded-xl bg-[#F0FDFA] text-[#0D9488] flex items-center justify-center font-bold">
+                    <Users className="w-4 h-4 text-[#0F172A]" />
                   </div>
                 </div>
-                <div className="text-3xl font-black text-[#102A43]">
+                <div className="text-3xl font-black text-[#0F172A]">
                   {enquiries.length}
                 </div>
-                <div className="text-xs text-[#00CFC1] font-semibold mt-2 flex items-center gap-1">
+                <div className="text-xs text-[#0D9488] font-semibold mt-2 flex items-center gap-1">
                   <ArrowUpRight className="w-3.5 h-3.5" />
                   <span>{newLeadsCount} awaiting first response</span>
                 </div>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-[#E5EAEE] shadow-sm">
+              <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-sm">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-bold text-[#667085] uppercase tracking-wider">
                     Active Catalogue
                   </span>
-                  <div className="w-9 h-9 rounded-xl bg-[#DDF8F6] text-[#00CFC1] flex items-center justify-center font-bold">
-                    <Package className="w-4 h-4 text-[#102A43]" />
+                  <div className="w-9 h-9 rounded-xl bg-[#F0FDFA] text-[#0D9488] flex items-center justify-center font-bold">
+                    <Package className="w-4 h-4 text-[#0F172A]" />
                   </div>
                 </div>
-                <div className="text-3xl font-black text-[#102A43]">
+                <div className="text-3xl font-black text-[#0F172A]">
                   {products.length}
                 </div>
                 <div className="text-xs text-[#667085] font-semibold mt-2">
@@ -636,7 +636,7 @@ export function AdminPage() {
                 </div>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-[#E5EAEE] shadow-sm">
+              <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-sm">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-bold text-[#667085] uppercase tracking-wider">
                     In Discussion
@@ -645,7 +645,7 @@ export function AdminPage() {
                     <Clock className="w-4 h-4" />
                   </div>
                 </div>
-                <div className="text-3xl font-black text-[#102A43]">
+                <div className="text-3xl font-black text-[#0F172A]">
                   {inDiscussionCount}
                 </div>
                 <div className="text-xs text-amber-600 font-semibold mt-2">
@@ -653,7 +653,7 @@ export function AdminPage() {
                 </div>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-[#E5EAEE] shadow-sm">
+              <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-sm">
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-bold text-[#667085] uppercase tracking-wider">
                     Est. Pipeline Value
@@ -662,7 +662,7 @@ export function AdminPage() {
                     ₹
                   </div>
                 </div>
-                <div className="text-3xl font-black text-[#102A43]">
+                <div className="text-3xl font-black text-[#0F172A]">
                   ₹{(totalPipelineValue / 100000).toFixed(2)}L
                 </div>
                 <div className="text-xs text-emerald-600 font-semibold mt-2">
@@ -674,10 +674,10 @@ export function AdminPage() {
             {/* Quick Actions & Recent Leads */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               {/* Recent Leads Feed */}
-              <div className="lg:col-span-2 bg-white rounded-2xl border border-[#E5EAEE] shadow-sm p-6">
-                <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#E5EAEE]">
+              <div className="lg:col-span-2 bg-white rounded-2xl border border-[#E2E8F0] shadow-sm p-6">
+                <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#E2E8F0]">
                   <div>
-                    <h2 className="text-lg font-black text-[#102A43]">
+                    <h2 className="text-lg font-black text-[#0F172A]">
                       Recent Incoming Enquiries
                     </h2>
                     <p className="text-xs text-[#667085]">
@@ -686,13 +686,13 @@ export function AdminPage() {
                   </div>
                   <button
                     onClick={() => setActiveTab('leads')}
-                    className="text-xs font-bold text-[#00CFC1] hover:text-[#00b5a8] flex items-center gap-1 cursor-pointer"
+                    className="text-xs font-bold text-[#0D9488] hover:text-[#00b5a8] flex items-center gap-1 cursor-pointer"
                   >
                     View All CRM Leads <ChevronRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
 
-                <div className="divide-y divide-[#E5EAEE]">
+                <div className="divide-y divide-[#E2E8F0]">
                   {enquiries.slice(0, 5).map((lead) => (
                     <div
                       key={lead.id}
@@ -700,11 +700,11 @@ export function AdminPage() {
                         setActiveTab('leads');
                         handleOpenLead(lead);
                       }}
-                      className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#F4F7F8] p-3 rounded-xl transition-colors cursor-pointer"
+                      className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#FAFAFA] p-3 rounded-xl transition-colors cursor-pointer"
                     >
                       <div className="space-y-1">
                         <div className="flex items-center gap-2">
-                          <span className="font-bold text-sm text-[#102A43]">
+                          <span className="font-bold text-sm text-[#0F172A]">
                             {lead.fullName}
                           </span>
                           <span className="text-xs text-[#667085]">
@@ -712,12 +712,12 @@ export function AdminPage() {
                           </span>
                         </div>
                         <div className="flex flex-wrap items-center gap-2 text-xs text-[#667085]">
-                          <span className="inline-flex items-center gap-1 text-[#102A43] font-medium">
-                            <MapPin className="w-3 h-3 text-[#00CFC1]" />
+                          <span className="inline-flex items-center gap-1 text-[#0F172A] font-medium">
+                            <MapPin className="w-3 h-3 text-[#0D9488]" />
                             {lead.city}, {lead.state}
                           </span>
                           <span>•</span>
-                          <span className="px-2 py-0.5 bg-[#F4F7F8] text-[#102A43] font-semibold rounded text-[11px] border border-[#E5EAEE]">
+                          <span className="px-2 py-0.5 bg-[#FAFAFA] text-[#0F172A] font-semibold rounded text-[11px] border border-[#E2E8F0]">
                             {lead.businessType}
                           </span>
                         </div>
@@ -746,78 +746,78 @@ export function AdminPage() {
 
               {/* Quick Admin Actions & Hotline Card */}
               <div className="space-y-6">
-                <div className="bg-[#102A43] text-white p-6 rounded-2xl shadow-sm border border-white/10">
-                  <div className="w-10 h-10 bg-[#00CFC1]/20 rounded-xl flex items-center justify-center text-[#00CFC1] mb-4">
+                <div className="bg-[#0F172A] text-white p-6 rounded-2xl shadow-sm border border-white/10">
+                  <div className="w-10 h-10 bg-[#0D9488]/20 rounded-xl flex items-center justify-center text-[#0D9488] mb-4">
                     <Phone className="w-5 h-5" />
                   </div>
                   <h3 className="font-black text-base text-white mb-1">
                     Direct Sales & Trade Hotline
                   </h3>
-                  <p className="text-xs text-[#DDF8F6]/80 mb-4">
+                  <p className="text-xs text-[#F0FDFA]/80 mb-4">
                     All dialer and WhatsApp clicks from the public site route to your configured numbers.
                   </p>
 
                   <div className="bg-white/10 rounded-xl p-3.5 space-y-2 mb-4 text-xs">
                     <div className="flex items-center justify-between">
-                      <span className="text-[#DDF8F6]/60">Sales Desk:</span>
-                      <a href={`tel:${brandConfig.salesPhoneTel}`} className="font-bold text-[#00CFC1] hover:underline">
+                      <span className="text-[#F0FDFA]/60">Sales Desk:</span>
+                      <a href={`tel:${brandConfig.salesPhoneTel}`} className="font-bold text-[#0D9488] hover:underline">
                         {brandConfig.salesPhone}
                       </a>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-[#DDF8F6]/60">Legal / Support:</span>
+                      <span className="text-[#F0FDFA]/60">Legal / Support:</span>
                       <a href={`tel:${brandConfig.supportPhoneTel}`} className="font-bold text-white hover:underline">
                         {brandConfig.supportPhone}
                       </a>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-[#DDF8F6]/60">Email:</span>
+                      <span className="text-[#F0FDFA]/60">Email:</span>
                       <span className="font-mono text-white">{brandConfig.email}</span>
                     </div>
                   </div>
 
                   <button
                     onClick={() => setActiveTab('settings')}
-                    className="w-full py-2.5 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] text-xs font-bold rounded-lg transition-colors cursor-pointer"
+                    className="w-full py-2.5 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] text-xs font-bold rounded-lg transition-colors cursor-pointer"
                   >
                     Edit Contact Numbers
                   </button>
                 </div>
 
                 {/* Operations Checklist */}
-                <div className="bg-white p-6 rounded-2xl border border-[#E5EAEE] shadow-sm">
-                  <h3 className="font-bold text-sm text-[#102A43] mb-3 flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-[#00CFC1]" />
+                <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-sm">
+                  <h3 className="font-bold text-sm text-[#0F172A] mb-3 flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0D9488]" />
                     Quick Admin Tasks
                   </h3>
                   <div className="space-y-2.5 text-xs">
                     <button
                       onClick={() => setActiveTab('leads')}
-                      className="w-full p-2.5 bg-[#F4F7F8] hover:bg-[#DDF8F6] rounded-xl text-left font-semibold text-[#102A43] transition-colors flex items-center justify-between cursor-pointer"
+                      className="w-full p-2.5 bg-[#FAFAFA] hover:bg-[#F0FDFA] rounded-xl text-left font-semibold text-[#0F172A] transition-colors flex items-center justify-between cursor-pointer"
                     >
                       <span>Review & reply to new leads</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#00CFC1]" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#0D9488]" />
                     </button>
                     <button
                       onClick={handleOpenAddProduct}
-                      className="w-full p-2.5 bg-[#F4F7F8] hover:bg-[#DDF8F6] rounded-xl text-left font-semibold text-[#102A43] transition-colors flex items-center justify-between cursor-pointer"
+                      className="w-full p-2.5 bg-[#FAFAFA] hover:bg-[#F0FDFA] rounded-xl text-left font-semibold text-[#0F172A] transition-colors flex items-center justify-between cursor-pointer"
                     >
                       <span>Add new product / SKU</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#00CFC1]" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#0D9488]" />
                     </button>
                     <button
                       onClick={exportEnquiriesCSV}
-                      className="w-full p-2.5 bg-[#F4F7F8] hover:bg-[#DDF8F6] rounded-xl text-left font-semibold text-[#102A43] transition-colors flex items-center justify-between cursor-pointer"
+                      className="w-full p-2.5 bg-[#FAFAFA] hover:bg-[#F0FDFA] rounded-xl text-left font-semibold text-[#0F172A] transition-colors flex items-center justify-between cursor-pointer"
                     >
                       <span>Download lead records (CSV)</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#00CFC1]" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#0D9488]" />
                     </button>
                     <button
                       onClick={() => setActiveTab('guide')}
-                      className="w-full p-2.5 bg-[#F4F7F8] hover:bg-[#DDF8F6] rounded-xl text-left font-semibold text-[#102A43] transition-colors flex items-center justify-between cursor-pointer"
+                      className="w-full p-2.5 bg-[#FAFAFA] hover:bg-[#F0FDFA] rounded-xl text-left font-semibold text-[#0F172A] transition-colors flex items-center justify-between cursor-pointer"
                     >
                       <span>Read Administrator Guide</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#00CFC1]" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#0D9488]" />
                     </button>
                   </div>
                 </div>
@@ -832,7 +832,7 @@ export function AdminPage() {
         {activeTab === 'leads' && (
           <div className="space-y-6">
             {/* Search and Filters Bar */}
-            <div className="bg-white p-5 rounded-2xl border border-[#E5EAEE] shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
+            <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="relative w-full md:w-96">
                 <Search className="w-4 h-4 text-[#667085] absolute left-3.5 top-3.5" />
                 <input
@@ -840,7 +840,7 @@ export function AdminPage() {
                   value={leadSearch}
                   onChange={(e) => setLeadSearch(e.target.value)}
                   placeholder="Search name, phone, shop name, city..."
-                  className="w-full pl-10 pr-4 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-xl text-xs text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-xl text-xs text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all"
                 />
               </div>
 
@@ -851,7 +851,7 @@ export function AdminPage() {
                   <select
                     value={leadStatusFilter}
                     onChange={(e) => setLeadStatusFilter(e.target.value)}
-                    className="px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                    className="px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-xs font-semibold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                   >
                     <option value="all">All Statuses ({enquiries.length})</option>
                     <option value="New">New</option>
@@ -868,7 +868,7 @@ export function AdminPage() {
                   <select
                     value={leadTypeFilter}
                     onChange={(e) => setLeadTypeFilter(e.target.value)}
-                    className="px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                    className="px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-xs font-semibold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                   >
                     <option value="all">All Buyer Types</option>
                     <option value="Distributor">Distributor</option>
@@ -881,20 +881,20 @@ export function AdminPage() {
 
                 <button
                   onClick={exportEnquiriesCSV}
-                  className="px-3.5 py-2 bg-[#F4F7F8] hover:bg-[#DDF8F6] text-[#102A43] border border-[#E5EAEE] rounded-lg text-xs font-bold transition-colors flex items-center gap-1.5 cursor-pointer ml-auto"
+                  className="px-3.5 py-2 bg-[#FAFAFA] hover:bg-[#F0FDFA] text-[#0F172A] border border-[#E2E8F0] rounded-lg text-xs font-bold transition-colors flex items-center gap-1.5 cursor-pointer ml-auto"
                 >
-                  <FileSpreadsheet className="w-3.5 h-3.5 text-[#00CFC1]" />
+                  <FileSpreadsheet className="w-3.5 h-3.5 text-[#0D9488]" />
                   Export CSV
                 </button>
               </div>
             </div>
 
             {/* Leads Table */}
-            <div className="bg-white rounded-2xl border border-[#E5EAEE] shadow-sm overflow-hidden">
+            <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm overflow-hidden">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="bg-[#102A43] text-white text-[11px] uppercase tracking-wider font-bold">
+                    <tr className="bg-[#0F172A] text-white text-[11px] uppercase tracking-wider font-bold">
                       <th className="py-3.5 px-4">Lead ID & Date</th>
                       <th className="py-3.5 px-4">Dealer / Business</th>
                       <th className="py-3.5 px-4">Phone / City</th>
@@ -904,7 +904,7 @@ export function AdminPage() {
                       <th className="py-3.5 px-4 text-right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E5EAEE] text-xs">
+                  <tbody className="divide-y divide-[#E2E8F0] text-xs">
                     {filteredLeads.length === 0 ? (
                       <tr>
                         <td colSpan={7} className="py-12 text-center text-[#667085]">
@@ -916,11 +916,11 @@ export function AdminPage() {
                       filteredLeads.map((lead) => (
                         <tr
                           key={lead.id}
-                          className="hover:bg-[#F4F7F8] transition-colors cursor-pointer group"
+                          className="hover:bg-[#FAFAFA] transition-colors cursor-pointer group"
                           onClick={() => handleOpenLead(lead)}
                         >
                           <td className="py-3.5 px-4">
-                            <span className="font-mono font-bold text-[#102A43] block">
+                            <span className="font-mono font-bold text-[#0F172A] block">
                               {lead.id}
                             </span>
                             <span className="text-[10px] text-[#667085]">
@@ -934,7 +934,7 @@ export function AdminPage() {
                           </td>
 
                           <td className="py-3.5 px-4">
-                            <span className="font-bold text-[#102A43] block">
+                            <span className="font-bold text-[#0F172A] block">
                               {lead.fullName}
                             </span>
                             <span className="text-[#667085] text-[11px]">
@@ -943,7 +943,7 @@ export function AdminPage() {
                           </td>
 
                           <td className="py-3.5 px-4">
-                            <span className="font-mono text-[#102A43] font-semibold block">
+                            <span className="font-mono text-[#0F172A] font-semibold block">
                               {lead.phone}
                             </span>
                             <span className="text-[11px] text-[#667085]">
@@ -952,14 +952,14 @@ export function AdminPage() {
                           </td>
 
                           <td className="py-3.5 px-4">
-                            <span className="px-2 py-0.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded text-[11px] font-semibold text-[#102A43]">
+                            <span className="px-2 py-0.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded text-[11px] font-semibold text-[#0F172A]">
                               {lead.businessType}
                             </span>
                           </td>
 
                           <td className="py-3.5 px-4 max-w-xs">
                             {lead.productName ? (
-                              <span className="font-semibold text-[#102A43] block truncate">
+                              <span className="font-semibold text-[#0F172A] block truncate">
                                 {lead.productName} ({lead.productCode})
                               </span>
                             ) : (
@@ -994,7 +994,7 @@ export function AdminPage() {
                               <a
                                 href={`tel:${lead.phone.startsWith('+') ? lead.phone : '+' + lead.phone}`}
                                 title="Click to Call"
-                                className="w-8 h-8 rounded-lg bg-[#DDF8F6] hover:bg-[#00CFC1] text-[#102A43] flex items-center justify-center transition-colors"
+                                className="w-8 h-8 rounded-lg bg-[#F0FDFA] hover:bg-[#0D9488] text-[#0F172A] flex items-center justify-center transition-colors"
                               >
                                 <Phone className="w-3.5 h-3.5" />
                               </a>
@@ -1012,7 +1012,7 @@ export function AdminPage() {
                               <button
                                 onClick={() => handleOpenLead(lead)}
                                 title="View Lead Details"
-                                className="w-8 h-8 rounded-lg bg-white hover:bg-[#F4F7F8] border border-[#E5EAEE] text-[#102A43] flex items-center justify-center transition-colors cursor-pointer"
+                                className="w-8 h-8 rounded-lg bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] text-[#0F172A] flex items-center justify-center transition-colors cursor-pointer"
                               >
                                 <Eye className="w-3.5 h-3.5" />
                               </button>
@@ -1029,17 +1029,17 @@ export function AdminPage() {
             {/* Lead Details Drawer / Modal */}
             {selectedLead && (
               <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
-                <div className="bg-white rounded-2xl shadow-2xl border border-[#E5EAEE] max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                <div className="bg-white rounded-2xl shadow-2xl border border-[#E2E8F0] max-w-2xl w-full max-h-[90vh] overflow-y-auto">
                   {/* Modal Header */}
-                  <div className="p-6 bg-[#102A43] text-white flex items-center justify-between rounded-t-2xl">
+                  <div className="p-6 bg-[#0F172A] text-white flex items-center justify-between rounded-t-2xl">
                     <div>
-                      <div className="text-[10px] text-[#00CFC1] font-bold uppercase tracking-wider">
+                      <div className="text-[10px] text-[#0D9488] font-bold uppercase tracking-wider">
                         Trade Lead Record: {selectedLead.id}
                       </div>
                       <h3 className="text-xl font-black text-white">
                         {selectedLead.fullName}
                       </h3>
-                      <p className="text-xs text-[#DDF8F6]/80">
+                      <p className="text-xs text-[#F0FDFA]/80">
                         {selectedLead.businessName} • {selectedLead.city}, {selectedLead.state}
                       </p>
                     </div>
@@ -1051,21 +1051,21 @@ export function AdminPage() {
                     </button>
                   </div>
 
-                  <div className="p-6 space-y-6 text-xs text-[#102A43]">
+                  <div className="p-6 space-y-6 text-xs text-[#0F172A]">
                     {/* Quick Action Contact Strip */}
-                    <div className="bg-[#DDF8F6]/50 border border-[#00CFC1]/30 p-4 rounded-xl flex flex-wrap items-center justify-between gap-3">
+                    <div className="bg-[#F0FDFA]/50 border border-[#0D9488]/30 p-4 rounded-xl flex flex-wrap items-center justify-between gap-3">
                       <div>
                         <span className="text-[10px] text-[#667085] block uppercase font-bold">
                           Direct Contact Channel:
                         </span>
-                        <span className="text-sm font-black text-[#102A43]">
+                        <span className="text-sm font-black text-[#0F172A]">
                           {selectedLead.phone}
                         </span>
                       </div>
                       <div className="flex items-center gap-2">
                         <a
                           href={`tel:${selectedLead.phone.startsWith('+') ? selectedLead.phone : '+' + selectedLead.phone}`}
-                          className="px-4 py-2 bg-white hover:bg-[#00CFC1] text-[#102A43] font-bold rounded-lg border border-[#00CFC1] transition-colors flex items-center gap-1.5"
+                          className="px-4 py-2 bg-white hover:bg-[#0D9488] text-[#0F172A] font-bold rounded-lg border border-[#0D9488] transition-colors flex items-center gap-1.5"
                         >
                           <Phone className="w-3.5 h-3.5" />
                           Call Now
@@ -1076,7 +1076,7 @@ export function AdminPage() {
                           )}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="px-4 py-2 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] font-black rounded-lg transition-colors flex items-center gap-1.5"
+                          className="px-4 py-2 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] font-black rounded-lg transition-colors flex items-center gap-1.5"
                         >
                           <MessageCircle className="w-3.5 h-3.5" />
                           WhatsApp Quote
@@ -1098,8 +1098,8 @@ export function AdminPage() {
                               onClick={() => handleLeadStatusChange(status)}
                               className={`py-2 px-3 rounded-lg text-xs font-bold transition-all border cursor-pointer ${
                                 selectedLead.status === status
-                                  ? 'bg-[#102A43] text-white border-[#102A43] shadow-xs'
-                                  : 'bg-white hover:bg-[#F4F7F8] text-[#667085] border-[#E5EAEE]'
+                                  ? 'bg-[#0F172A] text-white border-[#0F172A] shadow-xs'
+                                  : 'bg-white hover:bg-[#FAFAFA] text-[#667085] border-[#E2E8F0]'
                               }`}
                             >
                               {status}
@@ -1110,12 +1110,12 @@ export function AdminPage() {
                     </div>
 
                     {/* Enquiry Details Grid */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE]">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0]">
                       <div>
                         <span className="text-[#667085] block text-[10px] uppercase font-bold">
                           Buyer Business Type
                         </span>
-                        <span className="font-bold text-[#102A43]">
+                        <span className="font-bold text-[#0F172A]">
                           {selectedLead.businessType}
                         </span>
                       </div>
@@ -1123,7 +1123,7 @@ export function AdminPage() {
                         <span className="text-[#667085] block text-[10px] uppercase font-bold">
                           Submission Date
                         </span>
-                        <span className="font-semibold text-[#102A43]">
+                        <span className="font-semibold text-[#0F172A]">
                           {new Date(selectedLead.createdAt).toLocaleString('en-IN')}
                         </span>
                       </div>
@@ -1132,7 +1132,7 @@ export function AdminPage() {
                           <span className="text-[#667085] block text-[10px] uppercase font-bold">
                             Enquired Product
                           </span>
-                          <span className="font-bold text-[#00CFC1] text-sm">
+                          <span className="font-bold text-[#0D9488] text-sm">
                             {selectedLead.productName} ({selectedLead.productCode})
                           </span>
                         </div>
@@ -1146,7 +1146,7 @@ export function AdminPage() {
                             {selectedLead.selectedCategories.map((c) => (
                               <span
                                 key={c}
-                                className="px-2 py-0.5 bg-white border border-[#E5EAEE] rounded text-[11px] font-semibold text-[#102A43]"
+                                className="px-2 py-0.5 bg-white border border-[#E2E8F0] rounded text-[11px] font-semibold text-[#0F172A]"
                               >
                                 {c}
                               </span>
@@ -1159,7 +1159,7 @@ export function AdminPage() {
                           <span className="text-[#667085] block text-[10px] uppercase font-bold">
                             Dealer Message / Requirement
                           </span>
-                          <p className="mt-1 bg-white p-3 rounded-lg border border-[#E5EAEE] text-xs text-[#263238] whitespace-pre-wrap">
+                          <p className="mt-1 bg-white p-3 rounded-lg border border-[#E2E8F0] text-xs text-[#263238] whitespace-pre-wrap">
                             {selectedLead.message}
                           </p>
                         </div>
@@ -1183,7 +1183,7 @@ export function AdminPage() {
                         value={leadNotesInput}
                         onChange={(e) => setLeadNotesInput(e.target.value)}
                         placeholder="Log call updates, negotiated carton rates, samples requested, follow-up dates..."
-                        className="w-full p-3 bg-white border border-[#E5EAEE] rounded-xl text-xs text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                        className="w-full p-3 bg-white border border-[#E2E8F0] rounded-xl text-xs text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                       />
                       <div className="mt-2 flex justify-between items-center">
                         <button
@@ -1202,9 +1202,9 @@ export function AdminPage() {
                         <button
                           type="button"
                           onClick={handleSaveLeadNotes}
-                          className="px-4 py-2 bg-[#102A43] hover:bg-[#1a3b5c] text-white font-bold rounded-lg text-xs transition-colors flex items-center gap-1.5 cursor-pointer"
+                          className="px-4 py-2 bg-[#0F172A] hover:bg-[#1a3b5c] text-white font-bold rounded-lg text-xs transition-colors flex items-center gap-1.5 cursor-pointer"
                         >
-                          <Save className="w-3.5 h-3.5 text-[#00CFC1]" />
+                          <Save className="w-3.5 h-3.5 text-[#0D9488]" />
                           Save Notes
                         </button>
                       </div>
@@ -1222,7 +1222,7 @@ export function AdminPage() {
         {activeTab === 'products' && (
           <div className="space-y-6">
             {/* Search, Filter & Actions */}
-            <div className="bg-white p-5 rounded-2xl border border-[#E5EAEE] shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
+            <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="relative w-full md:w-96">
                 <Search className="w-4 h-4 text-[#667085] absolute left-3.5 top-3.5" />
                 <input
@@ -1230,7 +1230,7 @@ export function AdminPage() {
                   value={productSearch}
                   onChange={(e) => setProductSearch(e.target.value)}
                   placeholder="Search model code (e.g. FX-101), product name..."
-                  className="w-full pl-10 pr-4 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-xl text-xs text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-xl text-xs text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all"
                 />
               </div>
 
@@ -1238,7 +1238,7 @@ export function AdminPage() {
                 <select
                   value={productCollectionFilter}
                   onChange={(e) => setProductCollectionFilter(e.target.value)}
-                  className="px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                  className="px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-xs font-semibold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                 >
                   <option value="all">All Series ({products.length})</option>
                   {COLLECTIONS.map((c) => (
@@ -1251,7 +1251,7 @@ export function AdminPage() {
                 <select
                   value={productCategoryFilter}
                   onChange={(e) => setProductCategoryFilter(e.target.value)}
-                  className="px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-xs font-semibold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                  className="px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-xs font-semibold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                 >
                   <option value="all">All Categories</option>
                   {PRODUCT_CATEGORIES.map((cat) => (
@@ -1263,7 +1263,7 @@ export function AdminPage() {
 
                 <button
                   onClick={handleOpenAddProduct}
-                  className="px-4 py-2 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] rounded-lg text-xs font-black transition-colors flex items-center gap-1.5 cursor-pointer ml-auto"
+                  className="px-4 py-2 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] rounded-lg text-xs font-black transition-colors flex items-center gap-1.5 cursor-pointer ml-auto"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   New Product
@@ -1272,11 +1272,11 @@ export function AdminPage() {
             </div>
 
             {/* Products Grid / Table */}
-            <div className="bg-white rounded-2xl border border-[#E5EAEE] shadow-sm overflow-hidden">
+            <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm overflow-hidden">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="bg-[#102A43] text-white text-[11px] uppercase tracking-wider font-bold">
+                    <tr className="bg-[#0F172A] text-white text-[11px] uppercase tracking-wider font-bold">
                       <th className="py-3.5 px-4">Code</th>
                       <th className="py-3.5 px-4">Product Name</th>
                       <th className="py-3.5 px-4">Series & Category</th>
@@ -1286,7 +1286,7 @@ export function AdminPage() {
                       <th className="py-3.5 px-4 text-right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E5EAEE] text-xs">
+                  <tbody className="divide-y divide-[#E2E8F0] text-xs">
                     {filteredProducts.length === 0 ? (
                       <tr>
                         <td colSpan={7} className="py-12 text-center text-[#667085]">
@@ -1296,12 +1296,12 @@ export function AdminPage() {
                       </tr>
                     ) : (
                       filteredProducts.map((p) => (
-                        <tr key={p.id} className="hover:bg-[#F4F7F8] transition-colors">
-                          <td className="py-3.5 px-4 font-mono font-bold text-[#102A43]">
+                        <tr key={p.id} className="hover:bg-[#FAFAFA] transition-colors">
+                          <td className="py-3.5 px-4 font-mono font-bold text-[#0F172A]">
                             {p.code}
                           </td>
                           <td className="py-3.5 px-4">
-                            <span className="font-bold text-[#102A43] block">
+                            <span className="font-bold text-[#0F172A] block">
                               {p.name}
                             </span>
                             <span className="text-[11px] text-[#667085] truncate block max-w-xs">
@@ -1309,23 +1309,23 @@ export function AdminPage() {
                             </span>
                           </td>
                           <td className="py-3.5 px-4">
-                            <span className="font-semibold text-[#102A43] block">
+                            <span className="font-semibold text-[#0F172A] block">
                               {p.collection}
                             </span>
                             <span className="text-[11px] text-[#667085]">
                               {p.category}
                             </span>
                           </td>
-                          <td className="py-3.5 px-4 font-black text-[#102A43]">
+                          <td className="py-3.5 px-4 font-black text-[#0F172A]">
                             ₹{p.mrp.toLocaleString('en-IN')}
                           </td>
                           <td className="py-3.5 px-4 text-[11px] text-[#667085]">
-                            <div><strong className="text-[#102A43]">Inner:</strong> {p.innerPackaging || '1 Pc'}</div>
-                            <div><strong className="text-[#102A43]">Master:</strong> {p.masterPackaging || 'Standard'}</div>
+                            <div><strong className="text-[#0F172A]">Inner:</strong> {p.innerPackaging || '1 Pc'}</div>
+                            <div><strong className="text-[#0F172A]">Master:</strong> {p.masterPackaging || 'Standard'}</div>
                           </td>
                           <td className="py-3.5 px-4 text-center">
                             {p.isFeatured ? (
-                              <span className="inline-flex px-2 py-0.5 rounded text-[10px] font-bold bg-[#DDF8F6] text-[#00CFC1] border border-[#00CFC1]">
+                              <span className="inline-flex px-2 py-0.5 rounded text-[10px] font-bold bg-[#F0FDFA] text-[#0D9488] border border-[#0D9488]">
                                 Yes
                               </span>
                             ) : (
@@ -1337,7 +1337,7 @@ export function AdminPage() {
                               <button
                                 onClick={() => handleOpenEditProduct(p)}
                                 title="Edit Product"
-                                className="w-8 h-8 rounded-lg bg-white hover:bg-[#DDF8F6] border border-[#E5EAEE] text-[#102A43] flex items-center justify-center transition-colors cursor-pointer"
+                                className="w-8 h-8 rounded-lg bg-white hover:bg-[#F0FDFA] border border-[#E2E8F0] text-[#0F172A] flex items-center justify-center transition-colors cursor-pointer"
                               >
                                 <Edit3 className="w-3.5 h-3.5" />
                               </button>
@@ -1348,7 +1348,7 @@ export function AdminPage() {
                                   }
                                 }}
                                 title="Delete Product"
-                                className="w-8 h-8 rounded-lg bg-white hover:bg-red-50 border border-[#E5EAEE] text-red-500 flex items-center justify-center transition-colors cursor-pointer"
+                                className="w-8 h-8 rounded-lg bg-white hover:bg-red-50 border border-[#E2E8F0] text-red-500 flex items-center justify-center transition-colors cursor-pointer"
                               >
                                 <Trash2 className="w-3.5 h-3.5" />
                               </button>
@@ -1362,7 +1362,7 @@ export function AdminPage() {
               </div>
 
               {/* Bottom reset to factory default button */}
-              <div className="p-4 bg-[#F4F7F8] border-t border-[#E5EAEE] flex items-center justify-between text-xs">
+              <div className="p-4 bg-[#FAFAFA] border-t border-[#E2E8F0] flex items-center justify-between text-xs">
                 <span className="text-[#667085]">
                   Showing {filteredProducts.length} of {products.length} registered products
                 </span>
@@ -1377,7 +1377,7 @@ export function AdminPage() {
                       resetProductsToDefault();
                     }
                   }}
-                  className="text-xs font-semibold text-[#667085] hover:text-[#102A43] flex items-center gap-1.5 cursor-pointer"
+                  className="text-xs font-semibold text-[#667085] hover:text-[#0F172A] flex items-center gap-1.5 cursor-pointer"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
                   Reset to Factory Catalogue
@@ -1388,10 +1388,10 @@ export function AdminPage() {
             {/* Product Add / Edit Modal */}
             {isProductModalOpen && (
               <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
-                <div className="bg-white rounded-2xl shadow-2xl border border-[#E5EAEE] max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-                  <div className="p-6 bg-[#102A43] text-white flex items-center justify-between rounded-t-2xl">
+                <div className="bg-white rounded-2xl shadow-2xl border border-[#E2E8F0] max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                  <div className="p-6 bg-[#0F172A] text-white flex items-center justify-between rounded-t-2xl">
                     <div>
-                      <div className="text-[10px] text-[#00CFC1] font-bold uppercase tracking-wider">
+                      <div className="text-[10px] text-[#0D9488] font-bold uppercase tracking-wider">
                         Catalogue Management
                       </div>
                       <h3 className="text-xl font-black text-white">
@@ -1409,7 +1409,7 @@ export function AdminPage() {
                   <form onSubmit={handleSaveProduct} className="p-6 space-y-4 text-xs">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Product Name *
                         </label>
                         <input
@@ -1418,12 +1418,12 @@ export function AdminPage() {
                           value={productForm.name || ''}
                           onChange={(e) => setProductForm((p) => ({ ...p, name: e.target.value }))}
                           placeholder="e.g. Royal Dual Flow Cistern"
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         />
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Model Code *
                         </label>
                         <input
@@ -1432,12 +1432,12 @@ export function AdminPage() {
                           value={productForm.code || ''}
                           onChange={(e) => setProductForm((p) => ({ ...p, code: e.target.value.toUpperCase() }))}
                           placeholder="e.g. FX-401"
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono font-bold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono font-bold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         />
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Collection / Series *
                         </label>
                         <select
@@ -1450,7 +1450,7 @@ export function AdminPage() {
                               collection: col?.name || 'Royal Series',
                             }));
                           }}
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         >
                           {COLLECTIONS.map((c) => (
                             <option key={c.slug} value={c.slug}>
@@ -1461,7 +1461,7 @@ export function AdminPage() {
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Product Category *
                         </label>
                         <select
@@ -1474,7 +1474,7 @@ export function AdminPage() {
                               category: cat?.name || 'Bib Cocks & Faucets',
                             }));
                           }}
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         >
                           {PRODUCT_CATEGORIES.map((cat) => (
                             <option key={cat.slug} value={cat.slug}>
@@ -1485,7 +1485,7 @@ export function AdminPage() {
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           MRP (₹) *
                         </label>
                         <input
@@ -1493,12 +1493,12 @@ export function AdminPage() {
                           required
                           value={productForm.mrp || 0}
                           onChange={(e) => setProductForm((p) => ({ ...p, mrp: Number(e.target.value) }))}
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-bold text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-bold text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         />
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Inner Packaging
                         </label>
                         <input
@@ -1506,12 +1506,12 @@ export function AdminPage() {
                           value={productForm.innerPackaging || ''}
                           onChange={(e) => setProductForm((p) => ({ ...p, innerPackaging: e.target.value }))}
                           placeholder="e.g. 1 Pc Box or 6 Pcs Box"
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         />
                       </div>
 
                       <div>
-                        <label className="block font-bold text-[#102A43] mb-1">
+                        <label className="block font-bold text-[#0F172A] mb-1">
                           Master Carton Packaging
                         </label>
                         <input
@@ -1519,7 +1519,7 @@ export function AdminPage() {
                           value={productForm.masterPackaging || ''}
                           onChange={(e) => setProductForm((p) => ({ ...p, masterPackaging: e.target.value }))}
                           placeholder="e.g. 40 Pcs Master Carton"
-                          className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                          className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                         />
                       </div>
 
@@ -1529,16 +1529,16 @@ export function AdminPage() {
                           id="isFeatured"
                           checked={Boolean(productForm.isFeatured)}
                           onChange={(e) => setProductForm((p) => ({ ...p, isFeatured: e.target.checked }))}
-                          className="w-4 h-4 text-[#00CFC1] rounded border-[#E5EAEE] focus:ring-[#00CFC1]"
+                          className="w-4 h-4 text-[#0D9488] rounded border-[#E2E8F0] focus:ring-[#0D9488]"
                         />
-                        <label htmlFor="isFeatured" className="font-bold text-[#102A43] cursor-pointer">
+                        <label htmlFor="isFeatured" className="font-bold text-[#0F172A] cursor-pointer">
                           Highlight as Featured Product
                         </label>
                       </div>
                     </div>
 
                     <div>
-                      <label className="block font-bold text-[#102A43] mb-1">
+                      <label className="block font-bold text-[#0F172A] mb-1">
                         Technical Description
                       </label>
                       <textarea
@@ -1546,21 +1546,21 @@ export function AdminPage() {
                         value={productForm.description || ''}
                         onChange={(e) => setProductForm((p) => ({ ...p, description: e.target.value }))}
                         placeholder="Detailed technical & installation description..."
-                        className="w-full px-3 py-2 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1]"
+                        className="w-full px-3 py-2 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]"
                       />
                     </div>
 
-                    <div className="pt-4 flex justify-end gap-3 border-t border-[#E5EAEE]">
+                    <div className="pt-4 flex justify-end gap-3 border-t border-[#E2E8F0]">
                       <button
                         type="button"
                         onClick={() => setIsProductModalOpen(false)}
-                        className="px-4 py-2 bg-white hover:bg-[#F4F7F8] border border-[#E5EAEE] text-[#102A43] font-bold rounded-lg cursor-pointer"
+                        className="px-4 py-2 bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] text-[#0F172A] font-bold rounded-lg cursor-pointer"
                       >
                         Cancel
                       </button>
                       <button
                         type="submit"
-                        className="px-5 py-2 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] font-black rounded-lg transition-colors cursor-pointer"
+                        className="px-5 py-2 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] font-black rounded-lg transition-colors cursor-pointer"
                       >
                         Save Product to Catalogue
                       </button>
@@ -1577,10 +1577,10 @@ export function AdminPage() {
         {/* ----------------------------------------------------------- */}
         {activeTab === 'settings' && (
           <div className="max-w-3xl space-y-6">
-            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-sm">
-              <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E5EAEE]">
+            <div className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-sm">
+              <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E2E8F0]">
                 <div>
-                  <h2 className="text-xl font-black text-[#102A43]">
+                  <h2 className="text-xl font-black text-[#0F172A]">
                     Official Trade Communication Channels
                   </h2>
                   <p className="text-xs text-[#667085]">
@@ -1596,63 +1596,63 @@ export function AdminPage() {
 
               <form onSubmit={handleSaveSettings} className="space-y-6 text-xs">
                 <div className="space-y-4">
-                  <h3 className="font-bold text-sm text-[#102A43] flex items-center gap-2">
-                    <Phone className="w-4 h-4 text-[#00CFC1]" />
+                  <h3 className="font-bold text-sm text-[#0F172A] flex items-center gap-2">
+                    <Phone className="w-4 h-4 text-[#0D9488]" />
                     Verified Telephone Numbers
                   </h3>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block font-bold text-[#102A43] mb-1">
+                      <label className="block font-bold text-[#0F172A] mb-1">
                         Sales WhatsApp & Calling Display
                       </label>
                       <input
                         type="text"
                         value={settingsForm.salesPhone}
                         onChange={(e) => setSettingsForm((s) => ({ ...s, salesPhone: e.target.value }))}
-                        className="w-full px-3.5 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-bold text-[#102A43]"
+                        className="w-full px-3.5 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-bold text-[#0F172A]"
                       />
                     </div>
                     <div>
-                      <label className="block font-bold text-[#102A43] mb-1">
+                      <label className="block font-bold text-[#0F172A] mb-1">
                         Sales Dialer RFC Standard (tel:+91...)
                       </label>
                       <input
                         type="text"
                         value={settingsForm.salesPhoneTel}
                         onChange={(e) => setSettingsForm((s) => ({ ...s, salesPhoneTel: e.target.value }))}
-                        className="w-full px-3.5 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-[#102A43]"
+                        className="w-full px-3.5 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-[#0F172A]"
                       />
                     </div>
 
                     <div>
-                      <label className="block font-bold text-[#102A43] mb-1">
+                      <label className="block font-bold text-[#0F172A] mb-1">
                         Legal & Support Display
                       </label>
                       <input
                         type="text"
                         value={settingsForm.supportPhone}
                         onChange={(e) => setSettingsForm((s) => ({ ...s, supportPhone: e.target.value }))}
-                        className="w-full px-3.5 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-bold text-[#102A43]"
+                        className="w-full px-3.5 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-bold text-[#0F172A]"
                       />
                     </div>
                     <div>
-                      <label className="block font-bold text-[#102A43] mb-1">
+                      <label className="block font-bold text-[#0F172A] mb-1">
                         Legal Dialer RFC Standard (tel:+91...)
                       </label>
                       <input
                         type="text"
                         value={settingsForm.supportPhoneTel}
                         onChange={(e) => setSettingsForm((s) => ({ ...s, supportPhoneTel: e.target.value }))}
-                        className="w-full px-3.5 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-[#102A43]"
+                        className="w-full px-3.5 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-[#0F172A]"
                       />
                     </div>
                   </div>
                 </div>
 
-                <div className="space-y-4 pt-4 border-t border-[#E5EAEE]">
-                  <h3 className="font-bold text-sm text-[#102A43] flex items-center gap-2">
-                    <Mail className="w-4 h-4 text-[#00CFC1]" />
+                <div className="space-y-4 pt-4 border-t border-[#E2E8F0]">
+                  <h3 className="font-bold text-sm text-[#0F172A] flex items-center gap-2">
+                    <Mail className="w-4 h-4 text-[#0D9488]" />
                     General Inquiries Email
                   </h3>
                   <div>
@@ -1660,25 +1660,25 @@ export function AdminPage() {
                       type="email"
                       value={settingsForm.email}
                       onChange={(e) => setSettingsForm((s) => ({ ...s, email: e.target.value }))}
-                      className="w-full sm:w-80 px-3.5 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-[#102A43]"
+                      className="w-full sm:w-80 px-3.5 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-[#0F172A]"
                     />
                   </div>
                 </div>
 
-                <div className="space-y-4 pt-4 border-t border-[#E5EAEE]">
-                  <h3 className="font-bold text-sm text-[#102A43] flex items-center gap-2">
-                    <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                <div className="space-y-4 pt-4 border-t border-[#E2E8F0]">
+                  <h3 className="font-bold text-sm text-[#0F172A] flex items-center gap-2">
+                    <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                     Default WhatsApp Trade Greeting
                   </h3>
                   <textarea
                     rows={2}
                     value={settingsForm.whatsappGreeting}
                     onChange={(e) => setSettingsForm((s) => ({ ...s, whatsappGreeting: e.target.value }))}
-                    className="w-full p-3 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg text-[#102A43]"
+                    className="w-full p-3 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg text-[#0F172A]"
                   />
                 </div>
 
-                <div className="pt-6 border-t border-[#E5EAEE] flex items-center justify-between">
+                <div className="pt-6 border-t border-[#E2E8F0] flex items-center justify-between">
                   <button
                     type="button"
                     onClick={() => {
@@ -1694,7 +1694,7 @@ export function AdminPage() {
                         });
                       }
                     }}
-                    className="text-xs font-semibold text-[#667085] hover:text-[#102A43] flex items-center gap-1.5 cursor-pointer"
+                    className="text-xs font-semibold text-[#667085] hover:text-[#0F172A] flex items-center gap-1.5 cursor-pointer"
                   >
                     <RefreshCw className="w-3.5 h-3.5" />
                     Reset to Default Values
@@ -1702,7 +1702,7 @@ export function AdminPage() {
 
                   <button
                     type="submit"
-                    className="px-6 py-3 bg-[#00CFC1] hover:bg-[#00b5a8] text-[#102A43] font-black rounded-lg transition-colors shadow-sm flex items-center gap-2 cursor-pointer"
+                    className="px-6 py-3 bg-[#0D9488] hover:bg-[#00b5a8] text-[#0F172A] font-black rounded-lg transition-colors shadow-sm flex items-center gap-2 cursor-pointer"
                   >
                     <Save className="w-4 h-4" />
                     Save & Update Live Website
@@ -1712,13 +1712,13 @@ export function AdminPage() {
             </div>
 
             {/* Admin Password & Security Card */}
-            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-sm">
-              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-[#E5EAEE]">
-                <div className="w-12 h-12 bg-[#102A43]/10 rounded-xl flex items-center justify-center text-[#102A43]">
-                  <KeyRound className="w-6 h-6 text-[#102A43]" />
+            <div className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-sm">
+              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-[#E2E8F0]">
+                <div className="w-12 h-12 bg-[#0F172A]/10 rounded-xl flex items-center justify-center text-[#0F172A]">
+                  <KeyRound className="w-6 h-6 text-[#0F172A]" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-black text-[#102A43]">
+                  <h2 className="text-xl font-black text-[#0F172A]">
                     Admin Security & Password
                   </h2>
                   <p className="text-xs text-[#667085]">
@@ -1728,19 +1728,19 @@ export function AdminPage() {
               </div>
 
               <form onSubmit={handleUpdatePassword} className="space-y-6">
-                <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] flex items-center justify-between">
+                <div className="bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0] flex items-center justify-between">
                   <div>
-                    <p className="text-xs font-bold text-[#102A43]">Security Status</p>
+                    <p className="text-xs font-bold text-[#0F172A]">Security Status</p>
                     <p className="text-xs text-[#667085] mt-0.5">Admin access protected by active master key</p>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="font-mono font-bold text-xs bg-white px-3 py-1.5 rounded-lg border border-[#E5EAEE] text-[#102A43]">
+                    <span className="font-mono font-bold text-xs bg-white px-3 py-1.5 rounded-lg border border-[#E2E8F0] text-[#0F172A]">
                       {showMaskedActive ? adminPassword : '••••••••••••'}
                     </span>
                     <button
                       type="button"
                       onClick={() => setShowMaskedActive(!showMaskedActive)}
-                      className="p-1.5 text-[#667085] hover:text-[#102A43] transition-colors rounded hover:bg-white border border-transparent hover:border-[#E5EAEE] cursor-pointer"
+                      className="p-1.5 text-[#667085] hover:text-[#0F172A] transition-colors rounded hover:bg-white border border-transparent hover:border-[#E2E8F0] cursor-pointer"
                       title={showMaskedActive ? "Hide current password" : "Show current password"}
                     >
                       {showMaskedActive ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -1750,7 +1750,7 @@ export function AdminPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                    <label className="block text-xs font-bold text-[#0F172A] mb-1.5 uppercase tracking-wider">
                       Current Password
                     </label>
                     <div className="relative">
@@ -1759,12 +1759,12 @@ export function AdminPage() {
                         value={currentPasswordInput}
                         onChange={(e) => setCurrentPasswordInput(e.target.value)}
                         placeholder="Current password"
-                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all"
                       />
                       <button
                         type="button"
                         onClick={() => setShowCurrentPassword(!showCurrentPassword)}
-                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#0F172A] cursor-pointer"
                         title={showCurrentPassword ? "Hide password" : "Show password"}
                       >
                         {showCurrentPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -1773,7 +1773,7 @@ export function AdminPage() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                    <label className="block text-xs font-bold text-[#0F172A] mb-1.5 uppercase tracking-wider">
                       New Password
                     </label>
                     <div className="relative">
@@ -1782,12 +1782,12 @@ export function AdminPage() {
                         value={newPasswordInput}
                         onChange={(e) => setNewPasswordInput(e.target.value)}
                         placeholder="Min. 6 characters"
-                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all"
                       />
                       <button
                         type="button"
                         onClick={() => setShowNewPassword(!showNewPassword)}
-                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#0F172A] cursor-pointer"
                         title={showNewPassword ? "Hide password" : "Show password"}
                       >
                         {showNewPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -1796,7 +1796,7 @@ export function AdminPage() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#102A43] mb-1.5 uppercase tracking-wider">
+                    <label className="block text-xs font-bold text-[#0F172A] mb-1.5 uppercase tracking-wider">
                       Confirm New Password
                     </label>
                     <div className="relative">
@@ -1805,12 +1805,12 @@ export function AdminPage() {
                         value={confirmPasswordInput}
                         onChange={(e) => setConfirmPasswordInput(e.target.value)}
                         placeholder="Re-enter new password"
-                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#F4F7F8] border border-[#E5EAEE] rounded-lg font-mono text-sm text-[#102A43] focus:outline-none focus:ring-2 focus:ring-[#00CFC1] focus:bg-white transition-all"
+                        className="w-full pl-3.5 pr-10 py-2.5 bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg font-mono text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0D9488] focus:bg-white transition-all"
                       />
                       <button
                         type="button"
                         onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#102A43] cursor-pointer"
+                        className="absolute right-2.5 top-2.5 text-[#667085] hover:text-[#0F172A] cursor-pointer"
                         title={showConfirmPassword ? "Hide password" : "Show password"}
                       >
                         {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -1839,9 +1839,9 @@ export function AdminPage() {
                 <div className="flex justify-end pt-2">
                   <button
                     type="submit"
-                    className="px-6 py-2.5 bg-[#102A43] hover:bg-[#1b3d5e] text-white font-bold text-xs rounded-lg transition-colors shadow-xs flex items-center gap-2 cursor-pointer"
+                    className="px-6 py-2.5 bg-[#0F172A] hover:bg-[#1b3d5e] text-white font-bold text-xs rounded-lg transition-colors shadow-xs flex items-center gap-2 cursor-pointer"
                   >
-                    <ShieldCheck className="w-4 h-4 text-[#00CFC1]" />
+                    <ShieldCheck className="w-4 h-4 text-[#0D9488]" />
                     Update Admin Password
                   </button>
                 </div>
@@ -1855,13 +1855,13 @@ export function AdminPage() {
         {/* ----------------------------------------------------------- */}
         {activeTab === 'guide' && (
           <div className="max-w-4xl space-y-8">
-            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-sm">
-              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-[#E5EAEE]">
-                <div className="w-12 h-12 bg-[#00CFC1]/20 rounded-xl flex items-center justify-center text-[#00CFC1]">
-                  <BookOpen className="w-6 h-6 text-[#102A43]" />
+            <div className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-sm">
+              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-[#E2E8F0]">
+                <div className="w-12 h-12 bg-[#0D9488]/20 rounded-xl flex items-center justify-center text-[#0D9488]">
+                  <BookOpen className="w-6 h-6 text-[#0F172A]" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-black text-[#102A43]">
+                  <h2 className="text-xl font-black text-[#0F172A]">
                     FAUCIX Bathware Admin Guide
                   </h2>
                   <p className="text-xs text-[#667085]">
@@ -1873,15 +1873,15 @@ export function AdminPage() {
               <div className="space-y-8 text-xs text-[#263238] leading-relaxed">
                 {/* Section 1 */}
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-sm font-black text-[#102A43]">
-                    <span className="w-6 h-6 rounded-full bg-[#102A43] text-white flex items-center justify-center text-xs">
+                  <div className="flex items-center gap-2 text-sm font-black text-[#0F172A]">
+                    <span className="w-6 h-6 rounded-full bg-[#0F172A] text-white flex items-center justify-center text-xs">
                       1
                     </span>
                     <span>Accessing the Admin Portal</span>
                   </div>
-                  <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] space-y-2">
+                  <div className="bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0] space-y-2">
                     <p>
-                      • <strong>URL Navigation:</strong> Navigate to <code className="bg-white px-2 py-0.5 rounded font-mono font-bold text-[#102A43] border border-[#E5EAEE]">/admin</code> in your web browser.
+                      • <strong>URL Navigation:</strong> Navigate to <code className="bg-white px-2 py-0.5 rounded font-mono font-bold text-[#0F172A] border border-[#E2E8F0]">/admin</code> in your web browser.
                     </p>
                     <p>
                       • <strong>Footer Link:</strong> You can also click the discreet <strong>"Admin Portal"</strong> link located at the bottom of the public website footer.
@@ -1894,19 +1894,19 @@ export function AdminPage() {
 
                 {/* Section 2 */}
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-sm font-black text-[#102A43]">
-                    <span className="w-6 h-6 rounded-full bg-[#102A43] text-white flex items-center justify-center text-xs">
+                  <div className="flex items-center gap-2 text-sm font-black text-[#0F172A]">
+                    <span className="w-6 h-6 rounded-full bg-[#0F172A] text-white flex items-center justify-center text-xs">
                       2
                     </span>
                     <span>Managing Dealer Enquiries & CRM</span>
                   </div>
-                  <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] space-y-2">
+                  <div className="bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0] space-y-2">
                     <p>
                       • <strong>Automatic Ingestion:</strong> Whenever a dealer, wholesaler, or project buyer submits the Dealer Enquiry Form or Quick Product Enquiry modal on the live website, their details are instantly captured in this CRM.
                     </p>
                     <p>
                       • <strong>Instant Response Buttons:</strong>
-                      In the CRM table or lead detail drawer, click <strong>"Call Now"</strong> to dial <code className="font-mono text-[#102A43]">+91...</code> directly, or <strong>"WhatsApp Quote"</strong> to open a pre-formatted chat with the dealer's name and enquiry ID.
+                      In the CRM table or lead detail drawer, click <strong>"Call Now"</strong> to dial <code className="font-mono text-[#0F172A]">+91...</code> directly, or <strong>"WhatsApp Quote"</strong> to open a pre-formatted chat with the dealer's name and enquiry ID.
                     </p>
                     <p>
                       • <strong>Pipeline Tracking:</strong> Update the lead status across <em>New → Contacted → Quotation Sent → In Discussion → Converted → Archived</em> to monitor deal progression.
@@ -1922,13 +1922,13 @@ export function AdminPage() {
 
                 {/* Section 3 */}
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-sm font-black text-[#102A43]">
-                    <span className="w-6 h-6 rounded-full bg-[#102A43] text-white flex items-center justify-center text-xs">
+                  <div className="flex items-center gap-2 text-sm font-black text-[#0F172A]">
+                    <span className="w-6 h-6 rounded-full bg-[#0F172A] text-white flex items-center justify-center text-xs">
                       3
                     </span>
                     <span>Product Catalogue Management</span>
                   </div>
-                  <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] space-y-2">
+                  <div className="bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0] space-y-2">
                     <p>
                       • <strong>Adding a New Product:</strong> Click the <strong>"+ Add Product"</strong> button. Fill in the Product Name, Model Code (e.g. FX-501), Collection (Royal, Matrix, Curvy, Florentine, etc.), Category, MRP (₹), Inner Box Packing, and Master Carton size.
                     </p>
@@ -1936,7 +1936,7 @@ export function AdminPage() {
                       • <strong>Instant Live Sync:</strong> Any product added or edited here automatically appears on the public website under <code>/products</code>, collection pages, and search filters.
                     </p>
                     <p>
-                      • <strong>Modifying Prices & Specifications:</strong> Click the edit icon (<Edit3 className="w-3.5 h-3.5 inline text-[#102A43]" />) next to any product to update wholesale carton packings, MRPs, or features.
+                      • <strong>Modifying Prices & Specifications:</strong> Click the edit icon (<Edit3 className="w-3.5 h-3.5 inline text-[#0F172A]" />) next to any product to update wholesale carton packings, MRPs, or features.
                     </p>
                     <p>
                       • <strong>Factory Reset:</strong> If you ever need to restore the official verified catalogue, click <em>"Reset to Factory Catalogue"</em> at the bottom of the products table.
@@ -1946,18 +1946,18 @@ export function AdminPage() {
 
                 {/* Section 4 */}
                 <div className="space-y-3">
-                  <div className="flex items-center gap-2 text-sm font-black text-[#102A43]">
-                    <span className="w-6 h-6 rounded-full bg-[#102A43] text-white flex items-center justify-center text-xs">
+                  <div className="flex items-center gap-2 text-sm font-black text-[#0F172A]">
+                    <span className="w-6 h-6 rounded-full bg-[#0F172A] text-white flex items-center justify-center text-xs">
                       4
                     </span>
                     <span>Updating Sales & Legal Contact Numbers</span>
                   </div>
-                  <div className="bg-[#F4F7F8] p-4 rounded-xl border border-[#E5EAEE] space-y-2">
+                  <div className="bg-[#FAFAFA] p-4 rounded-xl border border-[#E2E8F0] space-y-2">
                     <p>
                       • In the <strong>"Brand & Contact Settings"</strong> tab, you can update the sales phone, support phone, or info email.
                     </p>
                     <p>
-                      • <strong>Standard RFC Dialer Format:</strong> The dialer numbers are configured with the international <code className="font-mono text-[#102A43] font-bold">+91</code> prefix so that mobile phones dial <code className="font-mono text-[#102A43]">+919630899231</code> directly without dropping the country code.
+                      • <strong>Standard RFC Dialer Format:</strong> The dialer numbers are configured with the international <code className="font-mono text-[#0F172A] font-bold">+91</code> prefix so that mobile phones dial <code className="font-mono text-[#0F172A]">+919630899231</code> directly without dropping the country code.
                     </p>
                   </div>
                 </div>

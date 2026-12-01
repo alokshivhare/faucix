@@ -40,21 +40,21 @@ export function ProductImage({
   if (!src || imageError) {
     return (
       <div
-        className={`w-full h-full bg-[#F4F7F8] border border-dashed border-[#E5EAEE] rounded-xl flex flex-col items-center justify-center p-6 text-center select-none ${containerClassName}`}
+        className={`w-full h-full bg-[#FAFAFA] border border-dashed border-[#E2E8F0] rounded-xl flex flex-col items-center justify-center p-6 text-center select-none ${containerClassName}`}
         aria-label={`Placeholder for ${alt}`}
       >
-        <div className="w-12 h-12 rounded-xl bg-white border border-[#E5EAEE] flex items-center justify-center mb-3 shadow-2xs">
-          <Icon className="w-6 h-6 text-[#102A43]/40" />
+        <div className="w-12 h-12 rounded-xl bg-white border border-[#E2E8F0] flex items-center justify-center mb-3 shadow-2xs">
+          <Icon className="w-6 h-6 text-[#0F172A]/40" />
         </div>
         {code && (
-          <span className="text-[10px] font-mono font-bold text-[#102A43] bg-white px-2 py-0.5 rounded border border-[#E5EAEE] mb-1">
+          <span className="text-[10px] font-mono font-bold text-[#0F172A] bg-white px-2 py-0.5 rounded border border-[#E2E8F0] mb-1">
             CODE: {code}
           </span>
         )}
-        <span className="text-xs font-semibold text-[#102A43] line-clamp-1 max-w-[85%]">
+        <span className="text-xs font-semibold text-[#0F172A] line-clamp-1 max-w-[85%]">
           {alt}
         </span>
-        <span className="text-[10px] text-[#667085] mt-1">
+        <span className="text-[10px] text-[#64748B] mt-1">
           Authentic photo pending update
         </span>
       </div>

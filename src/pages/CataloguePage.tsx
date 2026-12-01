@@ -64,7 +64,7 @@ export function CataloguePage() {
   ];
 
   return (
-    <div className="w-full bg-[#F4F7F8] min-h-screen">
+    <div className="w-full bg-white text-[#1E293B] min-h-screen">
       <SEOHead
         title="Official Bathware Product Catalogue 2026 (PDF) | FAUCIX"
         description="Download or view the official 2026 FAUCIX Bathware product catalogue. Specifications, carton quantities, and technical details for flushing cisterns and taps."
@@ -72,16 +72,16 @@ export function CataloguePage() {
         structuredData={breadcrumbsSchema}
       />
       {/* Top Banner */}
-      <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
+      <section className="bg-white py-14 lg:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               OFFICIAL PRODUCT CATALOGUE
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] mb-4">
               FAUCIX 2026 Buyer's Guide
             </h1>
-            <p className="text-base sm:text-lg text-[#DDF8F6]/80 leading-relaxed mb-8">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed mb-8">
               Download the official 17-page FAUCIX Bathware catalogue with comprehensive product codes, MRP listings, inner packaging, and master carton quantities.
             </p>
 
@@ -90,10 +90,10 @@ export function CataloguePage() {
                 href={BRAND_CONFIG.assets.cataloguePdf}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-[#102A43] bg-[#00CFC1] hover:bg-[#00CFC1]/90 rounded-lg transition-colors shadow-xs"
+                className="inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors shadow-xs"
               >
-                <Download className="w-4 h-4" />
-                <span>Open & Download PDF (Direct File)</span>
+                <Download className="w-4 h-4 text-[#0D9488]" />
+                <span>Open & Download PDF</span>
               </a>
 
               <a
@@ -102,9 +102,9 @@ export function CataloguePage() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-[#0F172A] bg-[#FAFAFA] hover:bg-white border border-[#E2E8F0] rounded-lg transition-colors"
               >
-                <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                 <span>Request on WhatsApp</span>
               </a>
             </div>
@@ -116,17 +116,17 @@ export function CataloguePage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Left Column: Catalogue Table of Contents */}
-          <div className="lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl border border-[#E5EAEE] shadow-xs">
-            <div className="flex items-center justify-between mb-8 pb-4 border-b border-[#E5EAEE]">
+          <div className="lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl border border-[#E2E8F0] shadow-2xs">
+            <div className="flex items-center justify-between mb-8 pb-4 border-b border-[#E2E8F0]">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block">
                   DOCUMENT BREAKDOWN
                 </span>
-                <h2 className="text-xl sm:text-2xl font-bold text-[#102A43] mt-1">
+                <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mt-1">
                   Catalogue Index & Sections
                 </h2>
               </div>
-              <span className="text-xs font-mono font-semibold text-[#667085] bg-[#F4F7F8] px-3 py-1.5 rounded-lg border border-[#E5EAEE]">
+              <span className="text-xs font-mono font-semibold text-[#64748B] bg-[#FAFAFA] px-3 py-1.5 rounded-lg border border-[#E2E8F0]">
                 17 Pages · Full Color
               </span>
             </div>
@@ -135,26 +135,26 @@ export function CataloguePage() {
               {sectionsIndex.map((sec, idx) => (
                 <div
                   key={idx}
-                  className="p-4 rounded-xl border border-[#E5EAEE] bg-[#F4F7F8]/50 hover:bg-[#F4F7F8] hover:border-[#00CFC1]/50 transition-colors flex items-start gap-4"
+                  className="p-4 rounded-xl border border-[#E2E8F0] bg-[#FAFAFA] hover:bg-white hover:border-[#0F172A]/30 transition-colors flex items-start gap-4"
                 >
-                  <div className="text-xs font-mono font-bold text-[#00CFC1] bg-white border border-[#E5EAEE] px-2.5 py-1 rounded shrink-0">
+                  <div className="text-xs font-mono font-bold text-[#0D9488] bg-white border border-[#E2E8F0] px-2.5 py-1 rounded shrink-0 shadow-2xs">
                     {sec.page}
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-[#102A43]">{sec.title}</h4>
-                    <p className="text-xs text-[#667085] mt-1 leading-relaxed">{sec.desc}</p>
+                    <h4 className="text-sm font-bold text-[#0F172A]">{sec.title}</h4>
+                    <p className="text-xs text-[#64748B] mt-1 leading-relaxed">{sec.desc}</p>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="mt-8 pt-6 border-t border-[#E5EAEE] flex items-center justify-between">
-              <span className="text-xs text-[#667085]">
+            <div className="mt-8 pt-6 border-t border-[#E2E8F0] flex items-center justify-between">
+              <span className="text-xs text-[#64748B]">
                 Need high-resolution printed brochures for your showroom?
               </span>
               <a
                 href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
-                className="text-xs font-semibold text-[#102A43] hover:text-[#00CFC1] flex items-center gap-1"
+                className="text-xs font-semibold text-[#0F172A] hover:text-[#0D9488] flex items-center gap-1"
               >
                 <span>Call Sales Desk</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -164,27 +164,27 @@ export function CataloguePage() {
 
           {/* Right Column: Request Printed / Digital Copy Form */}
           <div className="lg:col-span-4">
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-[#E5EAEE] shadow-xs sticky top-28">
-              <h3 className="text-base font-bold text-[#102A43] mb-2 flex items-center gap-2">
-                <BookOpen className="w-5 h-5 text-[#00CFC1]" />
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-[#E2E8F0] shadow-2xs sticky top-28">
+              <h3 className="text-base font-bold text-[#0F172A] mb-2 flex items-center gap-2">
+                <BookOpen className="w-5 h-5 text-[#0D9488]" />
                 <span>Request Catalogue Copy</span>
               </h3>
-              <p className="text-xs text-[#667085] mb-6 leading-relaxed">
+              <p className="text-xs text-[#64748B] mb-6 leading-relaxed">
                 Provide your details below to receive the digital catalogue PDF and dealer wholesale terms directly on WhatsApp or Email.
               </p>
 
               {requestSent ? (
-                <div className="bg-[#DDF8F6] border border-[#00CFC1]/40 p-5 rounded-xl text-center">
-                  <CheckCircle2 className="w-8 h-8 text-[#00CFC1] mx-auto mb-2" />
-                  <h4 className="text-sm font-bold text-[#102A43]">Request Received!</h4>
-                  <p className="text-xs text-[#667085] mt-1">
+                <div className="bg-[#F0FDFA] border border-[#0D9488]/30 p-5 rounded-xl text-center">
+                  <CheckCircle2 className="w-8 h-8 text-[#0D9488] mx-auto mb-2" />
+                  <h4 className="text-sm font-bold text-[#0F172A]">Request Received!</h4>
+                  <p className="text-xs text-[#64748B] mt-1">
                     Opening WhatsApp to connect with our catalogue dispatch desk.
                   </p>
                 </div>
               ) : (
                 <form onSubmit={handleWhatsappRequest} className="space-y-4">
                   <div>
-                    <label className="text-xs font-semibold text-[#102A43] block mb-1">
+                    <label className="text-xs font-semibold text-[#0F172A] block mb-1">
                       Your Name / Shop Name *
                     </label>
                     <input
@@ -193,12 +193,12 @@ export function CataloguePage() {
                       placeholder="e.g. Anand Sanitary / Anand"
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                      className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                     />
                   </div>
 
                   <div>
-                    <label className="text-xs font-semibold text-[#102A43] block mb-1">
+                    <label className="text-xs font-semibold text-[#0F172A] block mb-1">
                       WhatsApp Mobile Number *
                     </label>
                     <input
@@ -207,12 +207,12 @@ export function CataloguePage() {
                       placeholder="10-digit mobile"
                       value={mobileNum}
                       onChange={(e) => setMobileNum(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                      className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                     />
                   </div>
 
                   <div>
-                    <label className="text-xs font-semibold text-[#102A43] block mb-1">
+                    <label className="text-xs font-semibold text-[#0F172A] block mb-1">
                       City / Location *
                     </label>
                     <input
@@ -221,30 +221,30 @@ export function CataloguePage() {
                       placeholder="e.g. Gwalior, Indore, Bhopal..."
                       value={city}
                       onChange={(e) => setCity(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                      className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg transition-colors shadow-xs"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors shadow-xs"
                   >
-                    <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                    <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                     <span>Send via WhatsApp</span>
                   </button>
                 </form>
               )}
 
-              <div className="mt-6 pt-5 border-t border-[#E5EAEE] text-[11px] text-[#667085] space-y-2">
+              <div className="mt-6 pt-5 border-t border-[#E2E8F0] text-[11px] text-[#64748B] space-y-2">
                 <div className="flex items-center justify-between">
                   <span>General inquiries:</span>
-                  <a href={`mailto:${BRAND_CONFIG.email}`} className="font-semibold text-[#102A43] hover:underline">
+                  <a href={`mailto:${BRAND_CONFIG.email}`} className="font-semibold text-[#0F172A] hover:underline">
                     {BRAND_CONFIG.email}
                   </a>
                 </div>
                 <div className="flex items-center justify-between">
                   <span>Sales hotline:</span>
-                  <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="font-semibold text-[#102A43] hover:underline">
+                  <a href={`tel:${BRAND_CONFIG.salesPhoneTel}`} className="font-semibold text-[#0F172A] hover:underline">
                     {BRAND_CONFIG.salesPhone}
                   </a>
                 </div>
@@ -254,13 +254,13 @@ export function CataloguePage() {
         </div>
 
         {/* Visual Catalogue Browser Section */}
-        <div className="mt-16 bg-white p-8 sm:p-12 rounded-3xl border border-[#E5EAEE] shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 pb-4 border-b border-[#E5EAEE] gap-4">
+        <div className="mt-16 bg-white p-8 sm:p-12 rounded-3xl border border-[#E2E8F0] shadow-2xs">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 pb-4 border-b border-[#E2E8F0] gap-4">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-1">
                 HIGH-RESOLUTION PAGE VIEWER
               </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-[#102A43]">
+              <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A]">
                 Visual Page-by-Page Gallery
               </h3>
             </div>
@@ -268,9 +268,9 @@ export function CataloguePage() {
               href={BRAND_CONFIG.assets.cataloguePdf}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg transition-colors shadow-xs"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors shadow-xs"
             >
-              <Download className="w-3.5 h-3.5 text-[#00CFC1]" />
+              <Download className="w-3.5 h-3.5 text-[#0D9488]" />
               <span>Download Full 17-Page PDF</span>
             </a>
           </div>
@@ -300,9 +300,9 @@ export function CataloguePage() {
                 href={item.img}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col bg-[#F4F7F8] rounded-xl border border-[#E5EAEE] overflow-hidden hover:border-[#00CFC1] hover:shadow-md transition-all p-2 text-center"
+                className="group flex flex-col bg-[#FAFAFA] rounded-xl border border-[#E2E8F0] overflow-hidden hover:border-[#0F172A]/40 hover:shadow-md transition-all p-2 text-center"
               >
-                <div className="aspect-3/4 w-full bg-white rounded-lg overflow-hidden border border-[#E5EAEE] mb-2 flex items-center justify-center">
+                <div className="aspect-3/4 w-full bg-white rounded-lg overflow-hidden border border-[#E2E8F0] mb-2 flex items-center justify-center">
                   <img
                     src={item.img}
                     alt={`Catalogue Page ${item.page} - ${item.title}`}
@@ -310,10 +310,10 @@ export function CataloguePage() {
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-200"
                   />
                 </div>
-                <div className="text-[10px] font-mono font-bold text-[#00CFC1] uppercase">
+                <div className="text-[10px] font-mono font-bold text-[#0D9488] uppercase">
                   Page {item.page < 10 ? `0${item.page}` : item.page}
                 </div>
-                <div className="text-xs font-semibold text-[#102A43] line-clamp-1 mt-0.5">
+                <div className="text-xs font-semibold text-[#0F172A] line-clamp-1 mt-0.5">
                   {item.title}
                 </div>
               </a>

@@ -25,13 +25,13 @@ export function TestimonialsComponent({ testimonials = [] }: TestimonialsProps) 
   }
 
   return (
-    <section className="py-16 lg:py-24 bg-white border-b border-[#E5EAEE]">
+    <section className="py-16 lg:py-24 bg-white border-b border-[#E2E8F0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-xl mx-auto mb-12">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
-            TRADE PARTNER VOICES
+          <span className="text-xs font-semibold uppercase tracking-wider text-[#0D9488] block mb-2">
+            Trade Partner Voices
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#102A43]">
+          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#0F172A]">
             Verified Partner Feedback
           </h2>
         </div>
@@ -40,14 +40,14 @@ export function TestimonialsComponent({ testimonials = [] }: TestimonialsProps) 
           {testimonials.map((item) => (
             <div
               key={item.id}
-              className="p-6 rounded-xl border border-[#E5EAEE] bg-[#F4F7F8] flex flex-col justify-between"
+              className="p-6 rounded-2xl border border-[#E2E8F0] bg-[#FAFAFA] flex flex-col justify-between"
             >
-              <p className="text-sm text-[#263238] italic leading-relaxed mb-6">
+              <p className="text-sm text-[#1E293B] italic leading-relaxed mb-6">
                 "{item.quote}"
               </p>
-              <div className="border-t border-[#E5EAEE] pt-4">
-                <div className="text-sm font-bold text-[#102A43]">{item.authorName}</div>
-                <div className="text-xs text-[#667085]">
+              <div className="border-t border-[#E2E8F0] pt-4">
+                <div className="text-sm font-bold text-[#0F172A]">{item.authorName}</div>
+                <div className="text-xs text-[#64748B]">
                   {item.authorRole}, {item.businessName} · {item.city}
                 </div>
               </div>

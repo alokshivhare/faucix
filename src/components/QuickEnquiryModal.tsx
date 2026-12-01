@@ -186,13 +186,13 @@ export function QuickEnquiryModal() {
       onClick={closeEnquiryModal}
     >
       <div
-        className="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-[#E5EAEE] overflow-hidden my-8"
+        className="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-[#E2E8F0] overflow-hidden my-8"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="px-6 py-5 bg-[#102A43] text-white flex items-center justify-between">
+        <div className="px-6 py-5 bg-[#0F172A] text-white flex items-center justify-between">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-wider text-[#00CFC1] block">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-[#0D9488] block">
               FAUCIX COMMERCIAL TRADE DESK
             </span>
             <h3 id="enquiry-modal-title" className="text-lg font-bold text-white">
@@ -211,9 +211,9 @@ export function QuickEnquiryModal() {
 
         {/* Selected Product Banner */}
         {selectedEnquiryProduct && (
-          <div className="px-6 py-3 bg-[#DDF8F6]/70 border-b border-[#00CFC1]/30 flex items-center justify-between text-xs">
-            <span className="text-[#667085]">Selected Model:</span>
-            <span className="font-bold text-[#102A43] truncate ml-2">
+          <div className="px-6 py-3 bg-[#FAFAFA] border-b border-[#E2E8F0] flex items-center justify-between text-xs">
+            <span className="text-[#64748B]">Selected Model:</span>
+            <span className="font-bold text-[#0F172A] truncate ml-2">
               {selectedEnquiryProduct}
             </span>
           </div>
@@ -223,33 +223,33 @@ export function QuickEnquiryModal() {
         <div className="p-6">
           {submitted ? (
             <div className="py-2 animate-in fade-in duration-150">
-              <div className="flex items-start gap-3.5 mb-4 p-4 rounded-2xl bg-[#DDF8F6]/50 border border-[#00CFC1]/40">
-                <div className="w-9 h-9 rounded-xl bg-[#00CFC1]/20 flex items-center justify-center shrink-0">
-                  <MessageCircle className="w-5 h-5 text-[#00CFC1]" />
+              <div className="flex items-start gap-3.5 mb-4 p-4 rounded-2xl bg-[#FAFAFA] border border-[#E2E8F0]">
+                <div className="w-9 h-9 rounded-xl bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0">
+                  <MessageCircle className="w-5 h-5 text-[#0D9488]" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-[#102A43]">
+                  <h4 className="text-sm font-bold text-[#0F172A]">
                     WhatsApp Enquiry Window Opened
                   </h4>
-                  <p className="text-xs text-[#667085] mt-0.5 leading-relaxed">
+                  <p className="text-xs text-[#64748B] mt-0.5 leading-relaxed">
                     Your enquiry details were formatted and directed to our sales desk at{' '}
-                    <strong className="text-[#102A43]">{BRAND_CONFIG.salesPhone}</strong>.
+                    <strong className="text-[#0F172A]">{BRAND_CONFIG.salesPhone}</strong>.
                   </p>
                 </div>
               </div>
 
               {/* Prepared Message Preview & Copy Fallback */}
               <div className="mb-4">
-                <div className="flex items-center justify-between text-xs font-semibold text-[#667085] mb-1.5">
+                <div className="flex items-center justify-between text-xs font-semibold text-[#64748B] mb-1.5">
                   <span>Prepared Enquiry Text:</span>
                   <button
                     type="button"
                     onClick={handleCopy}
-                    className="inline-flex items-center gap-1.5 text-[#102A43] hover:text-[#00CFC1] font-bold text-xs"
+                    className="inline-flex items-center gap-1.5 text-[#0F172A] hover:text-[#0D9488] font-bold text-xs"
                   >
                     {copied ? (
                       <>
-                        <Check className="w-3.5 h-3.5 text-[#00CFC1]" />
+                        <Check className="w-3.5 h-3.5 text-[#0D9488]" />
                         <span>Copied!</span>
                       </>
                     ) : (
@@ -261,7 +261,7 @@ export function QuickEnquiryModal() {
                   </button>
                 </div>
 
-                <pre className="p-3.5 rounded-xl bg-[#F4F7F8] border border-[#E5EAEE] text-xs font-mono text-[#263238] whitespace-pre-wrap leading-relaxed max-h-36 overflow-y-auto">
+                <pre className="p-3.5 rounded-xl bg-[#FAFAFA] border border-[#E2E8F0] text-xs font-mono text-[#1E293B] whitespace-pre-wrap leading-relaxed max-h-36 overflow-y-auto">
                   {preparedText}
                 </pre>
               </div>
@@ -272,33 +272,33 @@ export function QuickEnquiryModal() {
                   href={waUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg shadow-xs transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg shadow-xs transition-colors"
                 >
-                  <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                  <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                   <span>Open in WhatsApp</span>
                   <ExternalLink className="w-3.5 h-3.5 opacity-60" />
                 </a>
 
                 <a
                   href={mailUrl}
-                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-semibold text-[#102A43] bg-white hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-semibold text-[#0F172A] bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg transition-colors"
                 >
-                  <Mail className="w-4 h-4 text-[#00CFC1]" />
+                  <Mail className="w-4 h-4 text-[#0D9488]" />
                   <span>Send via Email to info@faucix.com</span>
                 </a>
 
-                <div className="pt-2 flex items-center justify-between text-xs text-[#667085]">
+                <div className="pt-2 flex items-center justify-between text-xs text-[#64748B]">
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="hover:text-[#102A43] underline"
+                    className="hover:text-[#0F172A] underline"
                   >
                     Edit Details
                   </button>
                   <button
                     type="button"
                     onClick={closeEnquiryModal}
-                    className="hover:text-[#102A43] font-semibold"
+                    className="hover:text-[#0F172A] font-semibold"
                   >
                     Close
                   </button>
@@ -317,7 +317,7 @@ export function QuickEnquiryModal() {
               {/* Full Name & Business Name */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label htmlFor="quick-name" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="quick-name" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Your Name <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -331,11 +331,11 @@ export function QuickEnquiryModal() {
                       if (touched.name) setErrors((prev) => ({ ...prev, name: validateField('name', e.target.value) }));
                     }}
                     onBlur={() => handleBlur('name')}
-                    className={`w-full px-3 py-2 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3 py-2 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.name && touched.name
                         ? 'border-red-400 bg-red-50/20'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                    } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                    } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                   />
                   {errors.name && touched.name && (
                     <p className="text-[11px] text-red-600 mt-1 flex items-center gap-1">
@@ -346,7 +346,7 @@ export function QuickEnquiryModal() {
                 </div>
 
                 <div>
-                  <label htmlFor="quick-business" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="quick-business" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Shop / Firm Name
                   </label>
                   <input
@@ -355,7 +355,7 @@ export function QuickEnquiryModal() {
                     placeholder="e.g. Ramesh Traders"
                     value={businessName}
                     onChange={(e) => setBusinessName(e.target.value)}
-                    className="w-full px-3 py-2 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                    className="w-full px-3 py-2 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                   />
                 </div>
               </div>
@@ -363,11 +363,11 @@ export function QuickEnquiryModal() {
               {/* Mobile Number & Location */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label htmlFor="quick-phone" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="quick-phone" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Mobile Number <span className="text-red-500">*</span>
                   </label>
                   <div className="relative">
-                    <span className="absolute left-2.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#667085]">
+                    <span className="absolute left-2.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#64748B]">
                       +91
                     </span>
                     <input
@@ -382,11 +382,11 @@ export function QuickEnquiryModal() {
                         if (touched.phone) setErrors((prev) => ({ ...prev, phone: validateField('phone', e.target.value) }));
                       }}
                       onBlur={() => handleBlur('phone')}
-                      className={`w-full pl-10 pr-3 py-2 text-xs text-[#263238] rounded-lg border transition-colors ${
+                      className={`w-full pl-10 pr-3 py-2 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                         errors.phone && touched.phone
                           ? 'border-red-400 bg-red-50/20'
-                          : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                      } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                      } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                     />
                   </div>
                   {errors.phone && touched.phone && (
@@ -398,7 +398,7 @@ export function QuickEnquiryModal() {
                 </div>
 
                 <div>
-                  <label htmlFor="quick-city" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="quick-city" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     City & State <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -412,11 +412,11 @@ export function QuickEnquiryModal() {
                       if (touched.city) setErrors((prev) => ({ ...prev, city: validateField('city', e.target.value) }));
                     }}
                     onBlur={() => handleBlur('city')}
-                    className={`w-full px-3 py-2 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3 py-2 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.city && touched.city
                         ? 'border-red-400 bg-red-50/20'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                    } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                    } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                   />
                   {errors.city && touched.city && (
                     <p className="text-[11px] text-red-600 mt-1 flex items-center gap-1">
@@ -429,14 +429,14 @@ export function QuickEnquiryModal() {
 
               {/* Enquiry Category */}
               <div>
-                <label htmlFor="quick-category" className="text-xs font-semibold text-[#102A43] block mb-1">
+                <label htmlFor="quick-category" className="text-xs font-semibold text-[#0F172A] block mb-1">
                   Enquiry Category
                 </label>
                 <select
                   id="quick-category"
                   value={enquiryType}
                   onChange={(e) => setEnquiryType(e.target.value)}
-                  className="w-full px-3 py-2 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                  className="w-full px-3 py-2 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                 >
                   <option value="Dealership Opportunity">Dealership / Distributorship</option>
                   <option value="Specific Product Enquiry">Specific Product / Wholesale Quote</option>
@@ -447,7 +447,7 @@ export function QuickEnquiryModal() {
 
               {/* Additional Note */}
               <div>
-                <label htmlFor="quick-message" className="text-xs font-semibold text-[#102A43] block mb-1">
+                <label htmlFor="quick-message" className="text-xs font-semibold text-[#0F172A] block mb-1">
                   Optional Requirements
                 </label>
                 <textarea
@@ -456,17 +456,17 @@ export function QuickEnquiryModal() {
                   placeholder="Estimated quantity, model preference, or shop location..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="w-full px-3 py-2 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                  className="w-full px-3 py-2 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                 />
               </div>
 
               {/* Honest Privacy Notice */}
-              <div className="text-[11px] text-[#667085] leading-relaxed pt-1">
+              <div className="text-[11px] text-[#64748B] leading-relaxed pt-1">
                 Details are used solely by FAUCIX Bathware to reply to your business enquiry. See our{' '}
                 <Link
                   href={BRAND_CONFIG.privacyPolicyUrl}
                   onClick={closeEnquiryModal}
-                  className="text-[#102A43] font-semibold underline hover:text-[#00CFC1]"
+                  className="text-[#0F172A] font-semibold underline hover:text-[#0D9488]"
                 >
                   Privacy Policy
                 </Link>
@@ -477,17 +477,17 @@ export function QuickEnquiryModal() {
               <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <button
                   type="submit"
-                  className="inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg transition-colors shadow-xs"
+                  className="inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors shadow-xs"
                 >
-                  <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                  <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                   <span>Send via WhatsApp</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => handleSubmit('email')}
-                  className="inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-semibold text-[#102A43] bg-[#F4F7F8] hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                  className="inline-flex items-center justify-center gap-2 py-3 px-4 text-xs font-semibold text-[#0F172A] bg-[#FAFAFA] hover:bg-white border border-[#E2E8F0] rounded-lg transition-colors"
                 >
-                  <Mail className="w-4 h-4 text-[#00CFC1]" />
+                  <Mail className="w-4 h-4 text-[#0D9488]" />
                   <span>Send via Email</span>
                 </button>
               </div>

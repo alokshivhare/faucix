@@ -67,7 +67,7 @@ export const BRAND_CONFIG = {
   },
   assets: {
     logo: "/assets/aistudio/Faucix1_b5f36a42.png",
-    cataloguePdf: "/assets/aistudio/FAUCIX_BATHWARE_PVT_LTD_2fe04775.pdf",
+    cataloguePdf: "https://drive.google.com/file/d/1hUSuK6tg1ZwWDkgmgrD8vAe-ml7DJ-6S/view",
     metroPoster: "/assets/catalogue_pages/page_03_metro_poster.png",
     goldenPoster: "/assets/catalogue_pages/page_05_golden_poster.png",
     cisternPoster: "/assets/catalogue_pages/page_11_sanitary_poster.png",
@@ -75,14 +75,14 @@ export const BRAND_CONFIG = {
     cisternProduct: "/assets/products/cistern_401_royal.png",
   },
   colors: {
-    navy: "#102A43",
-    aqua: "#00CFC1",
-    cyan: "#DDF8F6",
-    background: "#FFFFFF",
-    lightNeutral: "#F4F7F8",
-    bodyText: "#263238",
-    mutedText: "#667085",
-    borders: "#E5EAEE",
+    navy: "#0F172A", // refined deep slate-charcoal
+    aqua: "#0D9488", // muted architectural teal accent
+    cyan: "#F0FDFA", // ultra-light clean tint
+    background: "#FFFFFF", // pure crisp white
+    lightNeutral: "#FAFAFA", // soft warm-white / porcelain
+    bodyText: "#1E293B", // crisp modern slate-charcoal
+    mutedText: "#64748B", // neutral slate
+    borders: "#E2E8F0", // clean razor-thin borders
   },
   businessModel: {
     type: "B2B Bathware & Sanitary Fittings Brand",

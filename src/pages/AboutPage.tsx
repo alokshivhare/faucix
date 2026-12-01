@@ -53,7 +53,7 @@ export function AboutPage() {
   ];
 
   return (
-    <div className="w-full">
+    <div className="w-full bg-white text-[#1E293B]">
       <SEOHead
         title="About FAUCIX Bathware | Indian B2B Bathware Brand & Values"
         description="Learn about FAUCIX Bathware — an Indian B2B sanitary brand delivering commercial flushing cisterns, faucets, and plumbing fittings through disciplined OEM sourcing."
@@ -61,17 +61,17 @@ export function AboutPage() {
         structuredData={breadcrumbsSchema}
       />
       {/* Page Header */}
-      <section className="bg-[#102A43] text-white py-16 lg:py-20 border-b border-white/10">
+      <section className="bg-white py-16 lg:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               ABOUT FAUCIX BATHWARE
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight mb-4 text-balance">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] leading-tight mb-4 text-balance">
               Designed for Performance.{' '}
-              <span className="text-[#00CFC1]">Crafted for Elegance.</span>
+              <span className="text-[#0D9488]">Crafted for Elegance.</span>
             </h1>
-            <p className="text-base sm:text-lg text-[#DDF8F6]/80 leading-relaxed">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed">
               FAUCIX Bathware is an Indian B2B bathware, sanitary products, and bathroom fittings brand delivering dependable flushing mechanisms, taps, and plumbing hardware to trade partners across the country.
             </p>
           </div>
@@ -79,17 +79,17 @@ export function AboutPage() {
       </section>
 
       {/* Main Narrative & Business Model */}
-      <section className="py-16 lg:py-20 bg-white border-b border-[#E5EAEE]">
+      <section className="py-16 lg:py-20 bg-white border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
                 OUR BACKGROUND & MODEL
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#102A43] mb-5">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-5">
                 Reliable Bath Fittings Through Dedicated OEM Sourcing
               </h2>
-              <div className="space-y-4 text-sm sm:text-base text-[#667085] leading-relaxed">
+              <div className="space-y-4 text-sm sm:text-base text-[#64748B] leading-relaxed">
                 <p>
                   At FAUCIX Bathware, our business model centers on selecting top-tier OEM production partners to manufacture engineering polymer faucets, flushing cisterns, toilet seat covers, and flexible connection pipes according to our exact design and durability standards.
                 </p>
@@ -101,24 +101,24 @@ export function AboutPage() {
                 </p>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-[#E5EAEE] flex flex-wrap gap-6 text-xs text-[#263238] font-semibold">
+              <div className="mt-8 pt-6 border-t border-[#E2E8F0] flex flex-wrap gap-6 text-xs text-[#1E293B] font-semibold">
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#00CFC1]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0D9488]" />
                   <span>Verified OEM Partners</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#00CFC1]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0D9488]" />
                   <span>Strict Quality Audits</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#00CFC1]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0D9488]" />
                   <span>Direct Trade Dispatch</span>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-5">
-              <div className="rounded-2xl overflow-hidden border border-[#E5EAEE] shadow-sm bg-[#F4F7F8]">
+              <div className="rounded-2xl overflow-hidden border border-[#E2E8F0] shadow-2xs bg-[#FAFAFA]">
                 <img
                   src={BRAND_CONFIG.assets.cisternPoster}
                   alt="FAUCIX Bathroom Solutions"
@@ -131,27 +131,27 @@ export function AboutPage() {
       </section>
 
       {/* Vision & Mission (Official from Page 2 of Buyer's Guide) */}
-      <section className="py-16 bg-[#F4F7F8] border-b border-[#E5EAEE]">
+      <section className="py-16 bg-[#FAFAFA] border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Vision */}
-            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-xs">
-              <div className="w-12 h-12 rounded-xl bg-[#DDF8F6] text-[#102A43] flex items-center justify-center mb-5">
-                <Target className="w-6 h-6 text-[#00CFC1]" />
+            <div className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-2xs">
+              <div className="w-12 h-12 rounded-xl bg-[#FAFAFA] border border-[#E2E8F0] text-[#0F172A] flex items-center justify-center mb-5">
+                <Target className="w-6 h-6 text-[#0D9488]" />
               </div>
-              <h3 className="text-xl font-bold text-[#102A43] mb-3">Our Vision</h3>
-              <p className="text-sm text-[#667085] leading-relaxed">
+              <h3 className="text-xl font-bold text-[#0F172A] mb-3">Our Vision</h3>
+              <p className="text-sm text-[#64748B] leading-relaxed">
                 To be a leading name in the Indian engineering polymer and bathware segment by sourcing world class products that offer delight to the customers and maximize bottom line for all our stakeholders.
               </p>
             </div>
 
             {/* Mission */}
-            <div className="bg-white p-8 rounded-2xl border border-[#E5EAEE] shadow-xs">
-              <div className="w-12 h-12 rounded-xl bg-[#DDF8F6] text-[#102A43] flex items-center justify-center mb-5">
-                <HeartHandshake className="w-6 h-6 text-[#00CFC1]" />
+            <div className="bg-white p-8 rounded-2xl border border-[#E2E8F0] shadow-2xs">
+              <div className="w-12 h-12 rounded-xl bg-[#FAFAFA] border border-[#E2E8F0] text-[#0F172A] flex items-center justify-center mb-5">
+                <HeartHandshake className="w-6 h-6 text-[#0D9488]" />
               </div>
-              <h3 className="text-xl font-bold text-[#102A43] mb-3">Our Mission</h3>
-              <p className="text-sm text-[#667085] leading-relaxed">
+              <h3 className="text-xl font-bold text-[#0F172A] mb-3">Our Mission</h3>
+              <p className="text-sm text-[#64748B] leading-relaxed">
                 To bring innovative solutions in the Indian engineering polymer segment using the latest technology which benefits customers and society, thus creating sustainable and profitable growth for our partner network.
               </p>
             </div>
@@ -160,13 +160,13 @@ export function AboutPage() {
       </section>
 
       {/* Core Values */}
-      <section className="py-16 lg:py-20 bg-white border-b border-[#E5EAEE]">
+      <section className="py-16 lg:py-20 bg-white border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
               GUIDING PRINCIPLES
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#102A43]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A]">
               The Core Values Behind FAUCIX
             </h2>
           </div>
@@ -175,11 +175,11 @@ export function AboutPage() {
             {values.map((item, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-xl border border-[#E5EAEE] bg-[#F4F7F8] hover:border-[#00CFC1]/60 transition-colors"
+                className="p-6 rounded-xl border border-[#E2E8F0] bg-[#FAFAFA] hover:border-[#0F172A]/30 transition-colors"
               >
-                <div className="text-xs font-bold text-[#00CFC1] mb-2">0{idx + 1}</div>
-                <h4 className="text-base font-bold text-[#102A43] mb-2">{item.title}</h4>
-                <p className="text-xs sm:text-sm text-[#667085] leading-relaxed">{item.desc}</p>
+                <div className="text-xs font-bold text-[#0D9488] mb-2">0{idx + 1}</div>
+                <h4 className="text-base font-bold text-[#0F172A] mb-2">{item.title}</h4>
+                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -187,30 +187,30 @@ export function AboutPage() {
       </section>
 
       {/* Quality Policy */}
-      <section className="py-16 bg-[#102A43] text-white">
+      <section className="py-16 bg-[#0F172A] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               OFFICIAL QUALITY POLICY
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
               Continuous Improvement for Customer Delight
             </h2>
-            <p className="text-sm sm:text-base text-[#DDF8F6]/80 leading-relaxed mb-6">
+            <p className="text-sm sm:text-base text-[#94A3B8] leading-relaxed mb-6">
               Continuous improvement for customer delight is the pillar of our quality policy. We at Faucix Bathware have a robust quality policy which continuously strives to be better than our last best by having manufacturing processes aligned to achieve zero-defect products.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10">
               <div className="flex items-center gap-2.5 text-xs font-medium text-white">
-                <Check className="w-4 h-4 text-[#00CFC1]" />
+                <Check className="w-4 h-4 text-[#0D9488]" />
                 <span>Timely dispatch</span>
               </div>
               <div className="flex items-center gap-2.5 text-xs font-medium text-white">
-                <Check className="w-4 h-4 text-[#00CFC1]" />
+                <Check className="w-4 h-4 text-[#0D9488]" />
                 <span>Effective communication with customers</span>
               </div>
               <div className="flex items-center gap-2.5 text-xs font-medium text-white">
-                <Check className="w-4 h-4 text-[#00CFC1]" />
+                <Check className="w-4 h-4 text-[#0D9488]" />
                 <span>Achieving team & partner satisfaction</span>
               </div>
             </div>
@@ -221,18 +221,18 @@ export function AboutPage() {
       {/* CTA Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h3 className="text-2xl font-bold text-[#102A43] mb-3">
+          <h3 className="text-2xl font-bold text-[#0F172A] mb-3">
             Interested in Partnering with FAUCIX?
           </h3>
-          <p className="text-sm text-[#667085] max-w-lg mx-auto mb-6">
+          <p className="text-sm text-[#64748B] max-w-lg mx-auto mb-6">
             Join our expanding network of authorized dealers and distributors across India.
           </p>
           <Link
             href="/dealer-enquiry"
-            className="inline-flex items-center gap-2 px-7 py-3 text-sm font-semibold text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg shadow-xs"
+            className="inline-flex items-center gap-2 px-7 py-3 text-sm font-semibold text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg shadow-xs"
           >
             <span>Apply for Dealership</span>
-            <ArrowRight className="w-4 h-4 text-[#00CFC1]" />
+            <ArrowRight className="w-4 h-4 text-[#0D9488]" />
           </Link>
         </div>
       </section>

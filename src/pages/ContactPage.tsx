@@ -175,7 +175,7 @@ export function ContactPage() {
   };
 
   return (
-    <div className="w-full bg-[#F4F7F8] min-h-screen">
+    <div className="w-full bg-[#FAFAFA] min-h-screen">
       <SEOHead
         title="Contact FAUCIX Bathware | Sales Desk & Gwalior Office"
         description="Contact FAUCIX Bathware sales desk and head office in Gwalior. Phone: +91 96308 99231, Email: info@faucix.com. Dealer enquiries and product support."
@@ -183,16 +183,16 @@ export function ContactPage() {
         structuredData={[breadcrumbsSchema, faqSchema]}
       />
       {/* Header */}
-      <section className="bg-[#102A43] text-white py-14 lg:py-20 border-b border-white/10">
+      <section className="bg-white text-[#1E293B] py-14 lg:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-3">
               GET IN TOUCH
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#0F172A] mb-4">
               Contact FAUCIX Bathware
             </h1>
-            <p className="text-base sm:text-lg text-[#DDF8F6]/80 leading-relaxed">
+            <p className="text-base sm:text-lg text-[#64748B] leading-relaxed">
               Have questions regarding dealership opportunities, wholesale bulk orders, or product specifications? Our commercial desk is ready to assist you.
             </p>
           </div>
@@ -205,44 +205,44 @@ export function ContactPage() {
           {/* Left: Verified Contact Details Cards */}
           <div className="lg:col-span-5 space-y-6">
             {/* Headquarters Card */}
-            <div className="bg-white p-7 rounded-3xl border border-[#E5EAEE] shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <div className="bg-white p-7 rounded-3xl border border-[#E2E8F0] shadow-2xs">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
                 OFFICIAL ADDRESS
               </span>
-              <h3 className="text-lg font-bold text-[#102A43] mb-4">
+              <h3 className="text-lg font-bold text-[#0F172A] mb-4">
                 FAUCIX Bathware Pvt. Ltd.
               </h3>
 
-              <div className="space-y-4 text-xs text-[#263238]">
+              <div className="space-y-4 text-xs text-[#1E293B]">
                 <div className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
-                  <address className="not-italic leading-relaxed text-[#667085]">
+                  <MapPin className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
+                  <address className="not-italic leading-relaxed text-[#64748B]">
                     {BRAND_CONFIG.officeAddress.line1},<br />
                     {BRAND_CONFIG.officeAddress.line2}, {BRAND_CONFIG.officeAddress.city} ({BRAND_CONFIG.officeAddress.pincode}),<br />
                     {BRAND_CONFIG.officeAddress.state}, {BRAND_CONFIG.officeAddress.country}
                   </address>
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-[#E5EAEE]">
-                  <Globe className="w-4 h-4 text-[#00CFC1] shrink-0" />
+                <div className="flex items-center gap-3 pt-3 border-t border-[#E2E8F0]">
+                  <Globe className="w-4 h-4 text-[#0D9488] shrink-0" />
                   <div>
-                    <span className="text-[10px] text-[#667085] block">Official Portal:</span>
+                    <span className="text-[10px] text-[#64748B] block">Official Portal:</span>
                     <a
                       href={BRAND_CONFIG.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold text-[#102A43] hover:text-[#00CFC1]"
+                      className="font-semibold text-[#0F172A] hover:text-[#0D9488]"
                     >
                       faucix.com
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-[#E5EAEE]">
-                  <Clock className="w-4 h-4 text-[#00CFC1] shrink-0" />
+                <div className="flex items-center gap-3 pt-3 border-t border-[#E2E8F0]">
+                  <Clock className="w-4 h-4 text-[#0D9488] shrink-0" />
                   <div>
-                    <span className="text-[10px] text-[#667085] block">Commercial Hours:</span>
-                    <span className="font-semibold text-[#102A43]">
+                    <span className="text-[10px] text-[#64748B] block">Commercial Hours:</span>
+                    <span className="font-semibold text-[#0F172A]">
                       Monday – Saturday: 9:30 AM to 6:30 PM
                     </span>
                   </div>
@@ -251,22 +251,22 @@ export function ContactPage() {
             </div>
 
             {/* Direct Phone Numbers Card */}
-            <div className="bg-[#102A43] text-white p-7 rounded-3xl border border-white/10 shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <div className="bg-[#0F172A] text-white p-7 rounded-3xl border border-white/10 shadow-xs">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
                 DIRECT LINES
               </span>
               <h3 className="text-lg font-bold text-white mb-4">
                 Phone & Support Desks
               </h3>
 
-              <div className="space-y-4 text-xs text-[#DDF8F6]/80">
+              <div className="space-y-4 text-xs text-[#94A3B8]">
                 <div className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-[#00CFC1] shrink-0" />
+                  <Phone className="w-4 h-4 text-[#0D9488] shrink-0" />
                   <div>
-                    <span className="text-[10px] text-[#DDF8F6]/60 block">For Sales & Dealership:</span>
+                    <span className="text-[10px] text-[#94A3B8]/80 block">For Sales & Dealership:</span>
                     <a
                       href={`tel:${BRAND_CONFIG.salesPhoneTel}`}
-                      className="text-base font-bold text-white hover:text-[#00CFC1] transition-colors"
+                      className="text-base font-bold text-white hover:text-[#0D9488] transition-colors"
                     >
                       {BRAND_CONFIG.salesPhone}
                     </a>
@@ -274,7 +274,7 @@ export function ContactPage() {
                       href={`https://wa.me/${BRAND_CONFIG.salesPhoneClean}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-[11px] text-[#00CFC1] mt-0.5 hover:underline"
+                      className="flex items-center gap-1.5 text-[11px] text-[#0D9488] mt-0.5 hover:underline"
                     >
                       <MessageCircle className="w-3.5 h-3.5" />
                       <span>Chat on WhatsApp</span>
@@ -282,26 +282,26 @@ export function ContactPage() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-white/10">
-                  <Phone className="w-4 h-4 text-[#00CFC1] shrink-0" />
+                <div className="pt-3 border-t border-white/10">
+                  <Phone className="w-4 h-4 text-[#0D9488] shrink-0" />
                   <div>
-                    <span className="text-[10px] text-[#DDF8F6]/60 block">Legal and Support:</span>
+                    <span className="text-[10px] text-[#94A3B8]/80 block">Legal and Support:</span>
                     <a
                       href={`tel:${BRAND_CONFIG.supportPhoneTel}`}
-                      className="text-base font-bold text-white hover:text-[#00CFC1] transition-colors"
+                      className="text-base font-bold text-white hover:text-[#0D9488] transition-colors"
                     >
                       {BRAND_CONFIG.supportPhone}
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-white/10">
-                  <Mail className="w-4 h-4 text-[#00CFC1] shrink-0" />
+                <div className="pt-3 border-t border-white/10">
+                  <Mail className="w-4 h-4 text-[#0D9488] shrink-0" />
                   <div>
-                    <span className="text-[10px] text-[#DDF8F6]/60 block">General Enquiries:</span>
+                    <span className="text-[10px] text-[#94A3B8]/80 block">General Enquiries:</span>
                     <a
                       href={`mailto:${BRAND_CONFIG.email}`}
-                      className="text-sm font-semibold text-white hover:text-[#00CFC1] transition-colors"
+                      className="text-sm font-semibold text-white hover:text-[#0D9488] transition-colors"
                     >
                       {BRAND_CONFIG.email}
                     </a>
@@ -312,47 +312,47 @@ export function ContactPage() {
           </div>
 
           {/* Right: Message Form */}
-          <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-[#E5EAEE] shadow-xs">
-            <div className="mb-6 pb-4 border-b border-[#E5EAEE]">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-1">
+          <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-[#E2E8F0] shadow-2xs">
+            <div className="mb-6 pb-4 border-b border-[#E2E8F0]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-1">
                 ONLINE ENQUIRY
               </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#102A43]">
+              <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A]">
                 Send Us a Business Message
               </h2>
-              <p className="text-xs text-[#667085] mt-1">
+              <p className="text-xs text-[#64748B] mt-1">
                 Fill out the form below. Your request will be formatted and opened in WhatsApp with our sales team.
               </p>
             </div>
 
             {submitted ? (
-              <div className="p-6 sm:p-8 rounded-2xl bg-[#F4F7F8] border border-[#00CFC1]/40 animate-in fade-in duration-200">
+              <div className="p-6 sm:p-8 rounded-2xl bg-[#FAFAFA] border border-[#E2E8F0] animate-in fade-in duration-200">
                 <div className="flex items-start gap-3.5 mb-4">
-                  <div className="w-10 h-10 rounded-xl bg-[#00CFC1]/10 flex items-center justify-center shrink-0">
-                    <MessageCircle className="w-6 h-6 text-[#00CFC1]" />
+                  <div className="w-10 h-10 rounded-xl bg-white border border-[#E2E8F0] flex items-center justify-center shrink-0">
+                    <MessageCircle className="w-6 h-6 text-[#0D9488]" />
                   </div>
                   <div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#102A43]">
+                    <h3 className="text-base sm:text-lg font-bold text-[#0F172A]">
                       WhatsApp Enquiry Window Prepared
                     </h3>
-                    <p className="text-xs text-[#667085] mt-1 leading-relaxed">
+                    <p className="text-xs text-[#64748B] mt-1 leading-relaxed">
                       We have prepared your message addressed to{' '}
-                      <strong className="text-[#102A43]">{BRAND_CONFIG.salesPhone}</strong>. If WhatsApp did not launch automatically, use the buttons below:
+                      <strong className="text-[#0F172A]">{BRAND_CONFIG.salesPhone}</strong>. If WhatsApp did not launch automatically, use the buttons below:
                     </p>
                   </div>
                 </div>
 
                 <div className="my-4">
-                  <div className="flex items-center justify-between text-xs font-semibold text-[#667085] mb-1.5">
+                  <div className="flex items-center justify-between text-xs font-semibold text-[#64748B] mb-1.5">
                     <span>Prepared Message Content:</span>
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="inline-flex items-center gap-1.5 text-[#102A43] hover:text-[#00CFC1] font-bold text-xs"
+                      className="inline-flex items-center gap-1.5 text-[#0F172A] hover:text-[#0D9488] font-bold text-xs"
                     >
                       {copied ? (
                         <>
-                          <Check className="w-3.5 h-3.5 text-[#00CFC1]" />
+                          <Check className="w-3.5 h-3.5 text-[#0D9488]" />
                           <span>Copied!</span>
                         </>
                       ) : (
@@ -363,7 +363,7 @@ export function ContactPage() {
                       )}
                     </button>
                   </div>
-                  <pre className="p-4 rounded-xl bg-white border border-[#E5EAEE] text-xs font-mono text-[#263238] whitespace-pre-wrap leading-relaxed max-h-40 overflow-y-auto">
+                  <pre className="p-4 rounded-xl bg-white border border-[#E2E8F0] text-xs font-mono text-[#1E293B] whitespace-pre-wrap leading-relaxed max-h-40 overflow-y-auto">
                     {preparedText}
                   </pre>
                 </div>
@@ -373,25 +373,25 @@ export function ContactPage() {
                     href={waUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg shadow-xs transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg shadow-xs transition-colors"
                   >
-                    <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                    <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                     <span>Open in WhatsApp</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-60" />
                   </a>
 
                   <a
                     href={mailUrl}
-                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold text-[#102A43] bg-white hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold text-[#0F172A] bg-white hover:bg-[#FAFAFA] border border-[#E2E8F0] rounded-lg transition-colors"
                   >
-                    <Mail className="w-4 h-4 text-[#00CFC1]" />
+                    <Mail className="w-4 h-4 text-[#0D9488]" />
                     <span>Send via Email</span>
                   </a>
 
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="text-xs text-[#667085] hover:text-[#102A43] underline ml-auto py-2"
+                    className="text-xs text-[#64748B] hover:text-[#0F172A] underline ml-auto py-2"
                   >
                     Edit Message
                   </button>
@@ -407,7 +407,7 @@ export function ContactPage() {
                 className="space-y-4"
               >
                 <div>
-                  <label htmlFor="contact-name" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="contact-name" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Your Name / Firm Name <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -421,11 +421,11 @@ export function ContactPage() {
                       if (touched.name) setErrors((prev) => ({ ...prev, name: validateField('name', e.target.value) }));
                     }}
                     onBlur={() => handleBlur('name')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.name && touched.name
                         ? 'border-red-400 bg-red-50/20'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                    } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                    } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                   />
                   {errors.name && touched.name && (
                     <p className="text-[11px] text-red-600 mt-1 flex items-center gap-1">
@@ -437,11 +437,11 @@ export function ContactPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="contact-phone" className="text-xs font-semibold text-[#102A43] block mb-1">
+                    <label htmlFor="contact-phone" className="text-xs font-semibold text-[#0F172A] block mb-1">
                       Mobile Number <span className="text-red-500">*</span>
                     </label>
                     <div className="relative">
-                      <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#667085]">
+                      <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-[#64748B]">
                         +91
                       </span>
                       <input
@@ -456,11 +456,11 @@ export function ContactPage() {
                           if (touched.phone) setErrors((prev) => ({ ...prev, phone: validateField('phone', e.target.value) }));
                         }}
                         onBlur={() => handleBlur('phone')}
-                        className={`w-full pl-11 pr-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                        className={`w-full pl-11 pr-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                           errors.phone && touched.phone
                             ? 'border-red-400 bg-red-50/20'
-                            : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                        } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                            : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                        } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                       />
                     </div>
                     {errors.phone && touched.phone && (
@@ -472,7 +472,7 @@ export function ContactPage() {
                   </div>
 
                   <div>
-                    <label htmlFor="contact-email" className="text-xs font-semibold text-[#102A43] block mb-1">
+                    <label htmlFor="contact-email" className="text-xs font-semibold text-[#0F172A] block mb-1">
                       Email Address (Optional)
                     </label>
                     <input
@@ -481,20 +481,20 @@ export function ContactPage() {
                       placeholder="name@email.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                      className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label htmlFor="contact-subject" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="contact-subject" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Enquiry Subject
                   </label>
                   <select
                     id="contact-subject"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="w-full px-3.5 py-2.5 text-xs text-[#263238] bg-[#F4F7F8] rounded-lg border border-[#E5EAEE] focus:bg-white focus:border-[#00CFC1] focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]"
+                    className="w-full px-3.5 py-2.5 text-xs text-[#1E293B] bg-[#FAFAFA] rounded-lg border border-[#E2E8F0] focus:bg-white focus:border-[#0F172A] focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]"
                   >
                     <option value="Dealership & Trade Opportunities">Dealership & Trade Opportunities</option>
                     <option value="Product Specifications & Stock Availability">Product Specifications & Stock Availability</option>
@@ -505,7 +505,7 @@ export function ContactPage() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="text-xs font-semibold text-[#102A43] block mb-1">
+                  <label htmlFor="contact-message" className="text-xs font-semibold text-[#0F172A] block mb-1">
                     Message Details <span className="text-red-500">*</span>
                   </label>
                   <textarea
@@ -519,11 +519,11 @@ export function ContactPage() {
                       if (touched.message) setErrors((prev) => ({ ...prev, message: validateField('message', e.target.value) }));
                     }}
                     onBlur={() => handleBlur('message')}
-                    className={`w-full px-3.5 py-2.5 text-xs text-[#263238] rounded-lg border transition-colors ${
+                    className={`w-full px-3.5 py-2.5 text-xs text-[#1E293B] rounded-lg border transition-colors ${
                       errors.message && touched.message
                         ? 'border-red-400 bg-red-50/20'
-                        : 'border-[#E5EAEE] bg-[#F4F7F8] focus:bg-white focus:border-[#00CFC1]'
-                    } focus:outline-hidden focus:ring-1 focus:ring-[#00CFC1]`}
+                        : 'border-[#E2E8F0] bg-[#FAFAFA] focus:bg-white focus:border-[#0F172A]'
+                    } focus:outline-hidden focus:ring-1 focus:ring-[#0F172A]`}
                   />
                   {errors.message && touched.message && (
                     <p className="text-[11px] text-red-600 mt-1 flex items-center gap-1">
@@ -533,11 +533,11 @@ export function ContactPage() {
                   )}
                 </div>
 
-                <div className="text-[11px] text-[#667085] leading-relaxed pt-1">
+                <div className="text-[11px] text-[#64748B] leading-relaxed pt-1">
                   🔒 Details submitted are strictly used by FAUCIX Bathware to respond to your commercial enquiry. View our{' '}
                   <Link
                     href={BRAND_CONFIG.privacyPolicyUrl}
-                    className="text-[#102A43] font-semibold underline hover:text-[#00CFC1]"
+                    className="text-[#0F172A] font-semibold underline hover:text-[#0D9488]"
                   >
                     Privacy Policy
                   </Link>
@@ -547,18 +547,18 @@ export function ContactPage() {
                 <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <button
                     type="submit"
-                    className="inline-flex items-center justify-center gap-2 py-3 px-6 text-xs font-bold uppercase tracking-wider text-white bg-[#102A43] hover:bg-[#102A43]/90 rounded-lg transition-colors shadow-xs"
+                    className="inline-flex items-center justify-center gap-2 py-3 px-6 text-xs font-bold uppercase tracking-wider text-white bg-[#0F172A] hover:bg-[#1E293B] rounded-lg transition-colors shadow-xs"
                   >
-                    <MessageCircle className="w-4 h-4 text-[#00CFC1]" />
+                    <MessageCircle className="w-4 h-4 text-[#0D9488]" />
                     <span>Send via WhatsApp</span>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => handleSubmit('email')}
-                    className="inline-flex items-center justify-center gap-2 py-3 px-6 text-xs font-semibold text-[#102A43] bg-[#F4F7F8] hover:bg-[#DDF8F6] border border-[#E5EAEE] rounded-lg transition-colors"
+                    className="inline-flex items-center justify-center gap-2 py-3 px-6 text-xs font-semibold text-[#0F172A] bg-[#FAFAFA] hover:bg-white border border-[#E2E8F0] rounded-lg transition-colors"
                   >
-                    <Mail className="w-4 h-4 text-[#00CFC1]" />
+                    <Mail className="w-4 h-4 text-[#0D9488]" />
                     <span>Send via Email</span>
                   </button>
                 </div>
@@ -568,24 +568,24 @@ export function ContactPage() {
         </div>
 
         {/* Trade FAQs Section */}
-        <div className="mt-16 bg-white p-8 sm:p-12 rounded-3xl border border-[#E5EAEE] shadow-xs">
+        <div className="mt-16 bg-white p-8 sm:p-12 rounded-3xl border border-[#E2E8F0] shadow-2xs">
           <div className="max-w-2xl mb-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00CFC1] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488] block mb-2">
               FREQUENTLY ASKED QUESTIONS
             </span>
-            <h3 className="text-xl sm:text-2xl font-bold text-[#102A43]">
+            <h3 className="text-xl sm:text-2xl font-bold text-[#0F172A]">
               Trade & Partnership Inquiries
             </h3>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {faqs.map((faq, idx) => (
-              <div key={idx} className="p-5 rounded-2xl bg-[#F4F7F8] border border-[#E5EAEE]">
-                <h4 className="text-sm font-bold text-[#102A43] mb-2 flex items-start gap-2">
-                  <HelpCircle className="w-4 h-4 text-[#00CFC1] shrink-0 mt-0.5" />
+              <div key={idx} className="p-5 rounded-2xl bg-[#FAFAFA] border border-[#E2E8F0]">
+                <h4 className="text-sm font-bold text-[#0F172A] mb-2 flex items-start gap-2">
+                  <HelpCircle className="w-4 h-4 text-[#0D9488] shrink-0 mt-0.5" />
                   <span>{faq.q}</span>
                 </h4>
-                <p className="text-xs text-[#667085] leading-relaxed pl-6">
+                <p className="text-xs text-[#64748B] leading-relaxed pl-6">
                   {faq.a}
                 </p>
               </div>
