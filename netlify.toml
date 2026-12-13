@@ -1,0 +1,28 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Every public page is prerendered to its own HTML file at build time
+# (see scripts/prerenderSeo.ts), so Netlify serves those directly.
+# The admin portal is client-only and gets the plain SPA shell.
+[[redirects]]
+  from = "/admin/*"
+  to = "/app-shell.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin"
+  to = "/app-shell.html"
+  status = 200
+
+# Anything else is a genuine "not found": render the app's 404 page
+# with a real 404 status so search engines don't index soft-404s.
+[[redirects]]
+  from = "/*"
+  to = "/app-shell.html"
+  status = 404
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
